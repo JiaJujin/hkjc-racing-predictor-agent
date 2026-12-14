@@ -4,7 +4,7 @@ from pathlib import Path
 from datetime import datetime
 from html import unescape
 
-ROOT = Path("C:/Users/86136/Desktop/赌马")
+ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 from hkjc_agent.models import Race, HorseEntry

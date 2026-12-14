@@ -2,7 +2,7 @@
 import sys
 from pathlib import Path
 
-ROOT = Path("C:/Users/86136/Desktop/赌马")
+ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 from hkjc_agent.scrapers.racecard import fetch_race_list, fetch_racecard

@@ -3,7 +3,7 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path("C:/Users/86136/Desktop/赌马")
+ROOT = Path(__file__).resolve().parent.parent
 REVIEW_PATH = ROOT / "data/reviews/2026-11-29_review.json"
 CACHE_DIR = ROOT / "data/cache/results"
 
