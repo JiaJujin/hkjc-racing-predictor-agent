@@ -1,0 +1,1244 @@
+[
+  {
+    "race_no": 1,
+    "results": [
+      {
+        "placing": 1,
+        "horse_no": 4,
+        "horse_name": "INCANTO STAR",
+        "jockey": "B Avdulla",
+        "trainer": "D J Hall",
+        "draw": 6,
+        "lbw": "---",
+        "finish_time": "1:39.41",
+        "win_odds": 8.7
+      },
+      {
+        "placing": 2,
+        "horse_no": 10,
+        "horse_name": "ONLY U",
+        "jockey": "K C Leung",
+        "trainer": "J Cummings",
+        "draw": 1,
+        "lbw": "3/4",
+        "finish_time": "1:39.55",
+        "win_odds": 4.3
+      },
+      {
+        "placing": 3,
+        "horse_no": 5,
+        "horse_name": "CAN'T GO WONG",
+        "jockey": "M F Poon",
+        "trainer": "F C Lor",
+        "draw": 4,
+        "lbw": "2-1/4",
+        "finish_time": "1:39.76",
+        "win_odds": 18.0
+      },
+      {
+        "placing": 4,
+        "horse_no": 8,
+        "horse_name": "DRACO",
+        "jockey": "Z Purton",
+        "trainer": "W K Mo",
+        "draw": 12,
+        "lbw": "2-1/2",
+        "finish_time": "1:39.81",
+        "win_odds": 10.0
+      },
+      {
+        "placing": 5,
+        "horse_no": 2,
+        "horse_name": "EXCELLENT BOY",
+        "jockey": "C L Chau",
+        "trainer": "C W Chang",
+        "draw": 2,
+        "lbw": "2-3/4",
+        "finish_time": "1:39.84",
+        "win_odds": 17.0
+      },
+      {
+        "placing": 6,
+        "horse_no": 3,
+        "horse_name": "WHOWROTETHATSONG",
+        "jockey": "L Ferraris",
+        "trainer": "C H Yip",
+        "draw": 7,
+        "lbw": "3-1/4",
+        "finish_time": "1:39.95",
+        "win_odds": 13.0
+      },
+      {
+        "placing": 7,
+        "horse_no": 7,
+        "horse_name": "SUPER SICARIO",
+        "jockey": "D B McMonagle",
+        "trainer": "C Fownes",
+        "draw": 5,
+        "lbw": "3-1/2",
+        "finish_time": "1:39.96",
+        "win_odds": 5.5
+      },
+      {
+        "placing": 8,
+        "horse_no": 12,
+        "horse_name": "PRINCE ALEX",
+        "jockey": "S Osborne",
+        "trainer": "D J Whyte",
+        "draw": 8,
+        "lbw": "5-3/4",
+        "finish_time": "1:40.33",
+        "win_odds": 24.0
+      },
+      {
+        "placing": 9,
+        "horse_no": 9,
+        "horse_name": "WINNING DIAMOND",
+        "jockey": "R Kingscote",
+        "trainer": "D Eustace",
+        "draw": 9,
+        "lbw": "6",
+        "finish_time": "1:40.39",
+        "win_odds": 3.6
+      },
+      {
+        "placing": 10,
+        "horse_no": 1,
+        "horse_name": "WORD OF KINDNESS",
+        "jockey": "J Orman",
+        "trainer": "Y S Tsui",
+        "draw": 11,
+        "lbw": "7-3/4",
+        "finish_time": "1:40.64",
+        "win_odds": 43.0
+      },
+      {
+        "placing": 11,
+        "horse_no": 11,
+        "horse_name": "TO INFINITY",
+        "jockey": "A Badel",
+        "trainer": "J Richards",
+        "draw": 10,
+        "lbw": "8-1/2",
+        "finish_time": "1:40.78",
+        "win_odds": 47.0
+      },
+      {
+        "placing": 12,
+        "horse_no": 6,
+        "horse_name": "GRAND TURBO",
+        "jockey": "L Hewitson",
+        "trainer": "C S Shum",
+        "draw": 3,
+        "lbw": "16",
+        "finish_time": "1:41.99",
+        "win_odds": 23.0
+      }
+    ],
+    "status": "已从 HKJC Results 读取最新赛果"
+  },
+  {
+    "race_no": 2,
+    "results": [
+      {
+        "placing": 1,
+        "horse_no": 1,
+        "horse_name": "FORZA LEADER",
+        "jockey": "Z Purton",
+        "trainer": "Y S Tsui",
+        "draw": 5,
+        "lbw": "---",
+        "finish_time": "1:09.80",
+        "win_odds": 3.2
+      },
+      {
+        "placing": 2,
+        "horse_no": 3,
+        "horse_name": "CASA PRIMO",
+        "jockey": "B Avdulla",
+        "trainer": "C W Chang",
+        "draw": 6,
+        "lbw": "SH",
+        "finish_time": "1:09.82",
+        "win_odds": 4.9
+      },
+      {
+        "placing": 3,
+        "horse_no": 4,
+        "horse_name": "HEROIC VANGUARD",
+        "jockey": "R Kingscote",
+        "trainer": "C H Yip",
+        "draw": 8,
+        "lbw": "2-1/4",
+        "finish_time": "1:10.16",
+        "win_odds": 66.0
+      },
+      {
+        "placing": 4,
+        "horse_no": 2,
+        "horse_name": "LOVING VIBES",
+        "jockey": "H Y Yuen",
+        "trainer": "M Newnham",
+        "draw": 7,
+        "lbw": "3",
+        "finish_time": "1:10.29",
+        "win_odds": 6.6
+      },
+      {
+        "placing": 5,
+        "horse_no": 11,
+        "horse_name": "RISING ELITE",
+        "jockey": "K C Leung",
+        "trainer": "W K Mo",
+        "draw": 1,
+        "lbw": "3",
+        "finish_time": "1:10.30",
+        "win_odds": 9.6
+      },
+      {
+        "placing": 6,
+        "horse_no": 7,
+        "horse_name": "MAJESTIC DELIGHT",
+        "jockey": "A Atzeni",
+        "trainer": "D Eustace",
+        "draw": 10,
+        "lbw": "3-1/4",
+        "finish_time": "1:10.32",
+        "win_odds": 29.0
+      },
+      {
+        "placing": 7,
+        "horse_no": 8,
+        "horse_name": "AUTUMN VIBES",
+        "jockey": "C Y Ho",
+        "trainer": "B Crawford",
+        "draw": 2,
+        "lbw": "3-1/2",
+        "finish_time": "1:10.37",
+        "win_odds": 7.3
+      },
+      {
+        "placing": 8,
+        "horse_no": 5,
+        "horse_name": "LAKESHORE HERO",
+        "jockey": "C L Chau",
+        "trainer": "D J Hall",
+        "draw": 9,
+        "lbw": "4-1/2",
+        "finish_time": "1:10.51",
+        "win_odds": 9.4
+      },
+      {
+        "placing": 9,
+        "horse_no": 9,
+        "horse_name": "ICONICAL",
+        "jockey": "J Orman",
+        "trainer": "J Richards",
+        "draw": 3,
+        "lbw": "4-3/4",
+        "finish_time": "1:10.54",
+        "win_odds": 14.0
+      },
+      {
+        "placing": 10,
+        "horse_no": 10,
+        "horse_name": "JOLLY COMPANION",
+        "jockey": "D B McMonagle",
+        "trainer": "K L Man",
+        "draw": 11,
+        "lbw": "6-1/2",
+        "finish_time": "1:10.85",
+        "win_odds": 21.0
+      },
+      {
+        "placing": 11,
+        "horse_no": 12,
+        "horse_name": "SOLAR RIVER",
+        "jockey": "L Ferraris",
+        "trainer": "K H Ting",
+        "draw": 12,
+        "lbw": "8-3/4",
+        "finish_time": "1:11.20",
+        "win_odds": 34.0
+      },
+      {
+        "placing": 12,
+        "horse_no": 6,
+        "horse_name": "SMILING CHAMPION",
+        "jockey": "L Hewitson",
+        "trainer": "D J Whyte",
+        "draw": 4,
+        "lbw": "12-1/2",
+        "finish_time": "1:11.80",
+        "win_odds": 92.0
+      }
+    ],
+    "status": "已从 HKJC Results 读取最新赛果"
+  },
+  {
+    "race_no": 3,
+    "results": [
+      {
+        "placing": 1,
+        "horse_no": 8,
+        "horse_name": "KINGLY DEMEANOR",
+        "jockey": "H Y Yuen",
+        "trainer": "A S Cruz",
+        "draw": 9,
+        "lbw": "---",
+        "finish_time": "1:49.40",
+        "win_odds": 5.3
+      },
+      {
+        "placing": 2,
+        "horse_no": 2,
+        "horse_name": "KYRUS TREASURE",
+        "jockey": "C L Chau",
+        "trainer": "D Eustace",
+        "draw": 10,
+        "lbw": "1-3/4",
+        "finish_time": "1:49.66",
+        "win_odds": 11.0
+      },
+      {
+        "placing": 3,
+        "horse_no": 10,
+        "horse_name": "SUPERB KID",
+        "jockey": "M L Yeung",
+        "trainer": "Y S Tsui",
+        "draw": 4,
+        "lbw": "2-1/2",
+        "finish_time": "1:49.77",
+        "win_odds": 82.0
+      },
+      {
+        "placing": 4,
+        "horse_no": 4,
+        "horse_name": "JUMBO STEPS",
+        "jockey": "C Y Ho",
+        "trainer": "P C Ng",
+        "draw": 1,
+        "lbw": "2-1/2",
+        "finish_time": "1:49.79",
+        "win_odds": 6.5
+      },
+      {
+        "placing": 5,
+        "horse_no": 11,
+        "horse_name": "AUTOMATED",
+        "jockey": "R Kingscote",
+        "trainer": "W Y So",
+        "draw": 5,
+        "lbw": "2-1/2",
+        "finish_time": "1:49.79",
+        "win_odds": 6.3
+      },
+      {
+        "placing": 6,
+        "horse_no": 5,
+        "horse_name": "TAKE ACTION",
+        "jockey": "A Atzeni",
+        "trainer": "J Size",
+        "draw": 7,
+        "lbw": "2-1/2",
+        "finish_time": "1:49.80",
+        "win_odds": 26.0
+      },
+      {
+        "placing": 7,
+        "horse_no": 6,
+        "horse_name": "BEST WORLD",
+        "jockey": "B Avdulla",
+        "trainer": "D A Hayes",
+        "draw": 3,
+        "lbw": "2-3/4",
+        "finish_time": "1:49.84",
+        "win_odds": 7.6
+      },
+      {
+        "placing": 8,
+        "horse_no": 1,
+        "horse_name": "SUGAR GOODSON",
+        "jockey": "Z Purton",
+        "trainer": "C S Shum",
+        "draw": 6,
+        "lbw": "3",
+        "finish_time": "1:49.87",
+        "win_odds": 9.1
+      },
+      {
+        "placing": 9,
+        "horse_no": 12,
+        "horse_name": "FAMILY FORTUNE",
+        "jockey": "A Badel",
+        "trainer": "C Fownes",
+        "draw": 11,
+        "lbw": "3-1/4",
+        "finish_time": "1:49.93",
+        "win_odds": 12.0
+      },
+      {
+        "placing": 10,
+        "horse_no": 3,
+        "horse_name": "CASA ROCHESTER",
+        "jockey": "L Ferraris",
+        "trainer": "M Newnham",
+        "draw": 2,
+        "lbw": "4",
+        "finish_time": "1:50.05",
+        "win_odds": 8.9
+      },
+      {
+        "placing": 11,
+        "horse_no": 9,
+        "horse_name": "KING OF SELECTION",
+        "jockey": "M F Poon",
+        "trainer": "D J Hall",
+        "draw": 8,
+        "lbw": "4",
+        "finish_time": "1:50.05",
+        "win_odds": 8.6
+      },
+      {
+        "placing": 12,
+        "horse_no": 7,
+        "horse_name": "ROMANTIC FANTASY",
+        "jockey": "S Osborne",
+        "trainer": "J Richards",
+        "draw": 12,
+        "lbw": "4-3/4",
+        "finish_time": "1:50.14",
+        "win_odds": 43.0
+      }
+    ],
+    "status": "已从 HKJC Results 读取最新赛果"
+  },
+  {
+    "race_no": 4,
+    "results": [
+      {
+        "placing": 1,
+        "horse_no": 7,
+        "horse_name": "COPARTNER FLEET",
+        "jockey": "C Y Ho",
+        "trainer": "K W Lui",
+        "draw": 10,
+        "lbw": "---",
+        "finish_time": "1:10.04",
+        "win_odds": 15.0
+      },
+      {
+        "placing": 2,
+        "horse_no": 4,
+        "horse_name": "DRAGON FOUR SEAS",
+        "jockey": "H Y Yuen",
+        "trainer": "J Richards",
+        "draw": 5,
+        "lbw": "3/4",
+        "finish_time": "1:10.17",
+        "win_odds": 12.0
+      },
+      {
+        "placing": 3,
+        "horse_no": 1,
+        "horse_name": "THUNDER ACTION",
+        "jockey": "M L Yeung",
+        "trainer": "W Y So",
+        "draw": 4,
+        "lbw": "1",
+        "finish_time": "1:10.22",
+        "win_odds": 9.2
+      },
+      {
+        "placing": 4,
+        "horse_no": 6,
+        "horse_name": "THE PERFECT MATCH",
+        "jockey": "C L Chau",
+        "trainer": "C S Shum",
+        "draw": 12,
+        "lbw": "2-1/2",
+        "finish_time": "1:10.45",
+        "win_odds": 27.0
+      },
+      {
+        "placing": 5,
+        "horse_no": 2,
+        "horse_name": "WORLD HERO",
+        "jockey": "H Bentley",
+        "trainer": "D A Hayes",
+        "draw": 11,
+        "lbw": "2-3/4",
+        "finish_time": "1:10.48",
+        "win_odds": 10.0
+      },
+      {
+        "placing": 6,
+        "horse_no": 9,
+        "horse_name": "BITS SUPERSTAR",
+        "jockey": "Z Purton",
+        "trainer": "D J Hall",
+        "draw": 1,
+        "lbw": "3",
+        "finish_time": "1:10.51",
+        "win_odds": 3.5
+      },
+      {
+        "placing": 7,
+        "horse_no": 3,
+        "horse_name": "CROSSBORDERDUDE",
+        "jockey": "A Atzeni",
+        "trainer": "J Size",
+        "draw": 8,
+        "lbw": "3-1/4",
+        "finish_time": "1:10.56",
+        "win_odds": 18.0
+      },
+      {
+        "placing": 8,
+        "horse_no": 12,
+        "horse_name": "LIGHTNESS OF BEING",
+        "jockey": "A Badel",
+        "trainer": "A S Cruz",
+        "draw": 9,
+        "lbw": "4",
+        "finish_time": "1:10.69",
+        "win_odds": 12.0
+      },
+      {
+        "placing": 9,
+        "horse_no": 8,
+        "horse_name": "FLASH CURRENT",
+        "jockey": "D B McMonagle",
+        "trainer": "J Cummings",
+        "draw": 6,
+        "lbw": "4",
+        "finish_time": "1:10.69",
+        "win_odds": 3.2
+      },
+      {
+        "placing": 10,
+        "horse_no": 11,
+        "horse_name": "ULTRA BOLT",
+        "jockey": "R Kingscote",
+        "trainer": "C H Yip",
+        "draw": 3,
+        "lbw": "4-1/2",
+        "finish_time": "1:10.77",
+        "win_odds": 85.0
+      },
+      {
+        "placing": 11,
+        "horse_no": 10,
+        "horse_name": "VIGOR HAPPINESS",
+        "jockey": "H T Mo",
+        "trainer": "Y S Tsui",
+        "draw": 7,
+        "lbw": "6",
+        "finish_time": "1:11.00",
+        "win_odds": 85.0
+      },
+      {
+        "placing": 12,
+        "horse_no": 5,
+        "horse_name": "SOMELOVEFROMABOVE",
+        "jockey": "E C W Wong",
+        "trainer": "C Fownes",
+        "draw": 2,
+        "lbw": "8-1/4",
+        "finish_time": "1:11.36",
+        "win_odds": 13.0
+      }
+    ],
+    "status": "已从 HKJC Results 读取最新赛果"
+  },
+  {
+    "race_no": 5,
+    "results": [
+      {
+        "placing": 1,
+        "horse_no": 11,
+        "horse_name": "QUICK CONTRIBUTION",
+        "jockey": "C L Chau",
+        "trainer": "D J Hall",
+        "draw": 8,
+        "lbw": "---",
+        "finish_time": "1:10.09",
+        "win_odds": 4.5
+      },
+      {
+        "placing": 2,
+        "horse_no": 9,
+        "horse_name": "JOKER ORBIT",
+        "jockey": "Z Purton",
+        "trainer": "C S Shum",
+        "draw": 1,
+        "lbw": "SH",
+        "finish_time": "1:10.11",
+        "win_odds": 3.8
+      },
+      {
+        "placing": 3,
+        "horse_no": 2,
+        "horse_name": "RUBY THRIVE",
+        "jockey": "C Y Ho",
+        "trainer": "K L Man",
+        "draw": 7,
+        "lbw": "N",
+        "finish_time": "1:10.15",
+        "win_odds": 7.9
+      },
+      {
+        "placing": 4,
+        "horse_no": 7,
+        "horse_name": "TOURBILLON GOLFER",
+        "jockey": "H Y Yuen",
+        "trainer": "P F Yiu",
+        "draw": 9,
+        "lbw": "1-1/4",
+        "finish_time": "1:10.30",
+        "win_odds": 7.2
+      },
+      {
+        "placing": 5,
+        "horse_no": 1,
+        "horse_name": "CAVAMAZING",
+        "jockey": "M L Yeung",
+        "trainer": "W Y So",
+        "draw": 2,
+        "lbw": "1-1/2",
+        "finish_time": "1:10.31",
+        "win_odds": 6.5
+      },
+      {
+        "placing": 6,
+        "horse_no": 5,
+        "horse_name": "CYCLOTRON",
+        "jockey": "K C Leung",
+        "trainer": "K H Ting",
+        "draw": 3,
+        "lbw": "1-3/4",
+        "finish_time": "1:10.38",
+        "win_odds": 40.0
+      },
+      {
+        "placing": 7,
+        "horse_no": 8,
+        "horse_name": "SAME TO YOU",
+        "jockey": "A Badel",
+        "trainer": "M Newnham",
+        "draw": 12,
+        "lbw": "2-1/4",
+        "finish_time": "1:10.44",
+        "win_odds": 31.0
+      },
+      {
+        "placing": 8,
+        "horse_no": 3,
+        "horse_name": "BEAUTY THUNDER",
+        "jockey": "D B McMonagle",
+        "trainer": "J Cummings",
+        "draw": 6,
+        "lbw": "2-1/2",
+        "finish_time": "1:10.50",
+        "win_odds": 14.0
+      },
+      {
+        "placing": 9,
+        "horse_no": 10,
+        "horse_name": "CHEVAL VICTORIOUS",
+        "jockey": "L Hewitson",
+        "trainer": "D J Whyte",
+        "draw": 11,
+        "lbw": "3-3/4",
+        "finish_time": "1:10.70",
+        "win_odds": 83.0
+      },
+      {
+        "placing": 10,
+        "horse_no": 12,
+        "horse_name": "NOBLE FANS",
+        "jockey": "A Atzeni",
+        "trainer": "J Size",
+        "draw": 5,
+        "lbw": "4-1/4",
+        "finish_time": "1:10.76",
+        "win_odds": 9.5
+      },
+      {
+        "placing": 11,
+        "horse_no": 4,
+        "horse_name": "HEALTHY HEALTHY",
+        "jockey": "J Orman",
+        "trainer": "P C Ng",
+        "draw": 4,
+        "lbw": "5",
+        "finish_time": "1:10.87",
+        "win_odds": 25.0
+      },
+      {
+        "placing": 12,
+        "horse_no": 6,
+        "horse_name": "STARRY SHOW",
+        "jockey": "R Kingscote",
+        "trainer": "D A Hayes",
+        "draw": 10,
+        "lbw": "5-1/2",
+        "finish_time": "1:10.96",
+        "win_odds": 41.0
+      }
+    ],
+    "status": "已从 HKJC Results 读取最新赛果"
+  },
+  {
+    "race_no": 6,
+    "results": [
+      {
+        "placing": 1,
+        "horse_no": 10,
+        "horse_name": "VERMILION TEMPEST",
+        "jockey": "A Badel",
+        "trainer": "C Fownes",
+        "draw": 9,
+        "lbw": "---",
+        "finish_time": "1:39.37",
+        "win_odds": 8.0
+      },
+      {
+        "placing": 2,
+        "horse_no": 9,
+        "horse_name": "LUCK IS BACK",
+        "jockey": "H Y Yuen",
+        "trainer": "P C Ng",
+        "draw": 7,
+        "lbw": "1/2",
+        "finish_time": "1:39.45",
+        "win_odds": 7.0
+      },
+      {
+        "placing": 3,
+        "horse_no": 1,
+        "horse_name": "ACE",
+        "jockey": "K C Leung",
+        "trainer": "M Newnham",
+        "draw": 5,
+        "lbw": "1-1/4",
+        "finish_time": "1:39.55",
+        "win_odds": 9.9
+      },
+      {
+        "placing": 4,
+        "horse_no": 8,
+        "horse_name": "STURDY RUBY",
+        "jockey": "E C W Wong",
+        "trainer": "K L Man",
+        "draw": 2,
+        "lbw": "2",
+        "finish_time": "1:39.70",
+        "win_odds": 44.0
+      },
+      {
+        "placing": 5,
+        "horse_no": 12,
+        "horse_name": "AMAZING AWARD",
+        "jockey": "B Avdulla",
+        "trainer": "D Eustace",
+        "draw": 11,
+        "lbw": "2",
+        "finish_time": "1:39.71",
+        "win_odds": 26.0
+      },
+      {
+        "placing": 6,
+        "horse_no": 2,
+        "horse_name": "EXCEED THE LIMIT",
+        "jockey": "Z Purton",
+        "trainer": "C S Shum",
+        "draw": 1,
+        "lbw": "2-1/4",
+        "finish_time": "1:39.73",
+        "win_odds": 2.7
+      },
+      {
+        "placing": 7,
+        "horse_no": 4,
+        "horse_name": "URANUS STAR",
+        "jockey": "C Y Ho",
+        "trainer": "K W Lui",
+        "draw": 10,
+        "lbw": "5",
+        "finish_time": "1:40.18",
+        "win_odds": 7.7
+      },
+      {
+        "placing": 8,
+        "horse_no": 3,
+        "horse_name": "STORMI",
+        "jockey": "C L Chau",
+        "trainer": "W K Mo",
+        "draw": 8,
+        "lbw": "5-1/4",
+        "finish_time": "1:40.21",
+        "win_odds": 26.0
+      },
+      {
+        "placing": 9,
+        "horse_no": 6,
+        "horse_name": "ENTHRALLED",
+        "jockey": "A Atzeni",
+        "trainer": "J Size",
+        "draw": 4,
+        "lbw": "8-1/2",
+        "finish_time": "1:40.73",
+        "win_odds": 5.1
+      },
+      {
+        "placing": 10,
+        "horse_no": 5,
+        "horse_name": "NIGHT PUROSANGUE",
+        "jockey": "H T Mo",
+        "trainer": "Y S Tsui",
+        "draw": 3,
+        "lbw": "8-3/4",
+        "finish_time": "1:40.76",
+        "win_odds": 53.0
+      },
+      {
+        "placing": 11,
+        "horse_no": 7,
+        "horse_name": "CALIFORNIA MOXIE",
+        "jockey": "L Ferraris",
+        "trainer": "A S Cruz",
+        "draw": 12,
+        "lbw": "9-1/2",
+        "finish_time": "1:40.89",
+        "win_odds": 48.0
+      },
+      {
+        "placing": 12,
+        "horse_no": 11,
+        "horse_name": "PRESTIGE EMPEROR",
+        "jockey": "R Kingscote",
+        "trainer": "C H Yip",
+        "draw": 6,
+        "lbw": "10-1/2",
+        "finish_time": "1:41.05",
+        "win_odds": 81.0
+      }
+    ],
+    "status": "已从 HKJC Results 读取最新赛果"
+  },
+  {
+    "race_no": 7,
+    "results": [
+      {
+        "placing": 1,
+        "horse_no": 10,
+        "horse_name": "HERO MASTERMIND",
+        "jockey": "L Hewitson",
+        "trainer": "M Newnham",
+        "draw": 3,
+        "lbw": "---",
+        "finish_time": "1:09.93",
+        "win_odds": 26.0
+      },
+      {
+        "placing": 2,
+        "horse_no": 8,
+        "horse_name": "WINNING MACHINE",
+        "jockey": "E C W Wong",
+        "trainer": "C Fownes",
+        "draw": 1,
+        "lbw": "HD",
+        "finish_time": "1:09.97",
+        "win_odds": 1.9
+      },
+      {
+        "placing": 3,
+        "horse_no": 1,
+        "horse_name": "INCREDIBLE MOMENT",
+        "jockey": "C Y Ho",
+        "trainer": "P C Ng",
+        "draw": 6,
+        "lbw": "1-3/4",
+        "finish_time": "1:10.21",
+        "win_odds": 6.9
+      },
+      {
+        "placing": 4,
+        "horse_no": 2,
+        "horse_name": "CHARMING BABE",
+        "jockey": "H Y Yuen",
+        "trainer": "P F Yiu",
+        "draw": 5,
+        "lbw": "2",
+        "finish_time": "1:10.25",
+        "win_odds": 24.0
+      },
+      {
+        "placing": 5,
+        "horse_no": 12,
+        "horse_name": "CALL ME SUCCESS",
+        "jockey": "H Bentley",
+        "trainer": "D Eustace",
+        "draw": 2,
+        "lbw": "2-3/4",
+        "finish_time": "1:10.39",
+        "win_odds": 7.1
+      },
+      {
+        "placing": 6,
+        "horse_no": 3,
+        "horse_name": "GOLDEN CHAMP",
+        "jockey": "D B McMonagle",
+        "trainer": "J Cummings",
+        "draw": 9,
+        "lbw": "3",
+        "finish_time": "1:10.42",
+        "win_odds": 12.0
+      },
+      {
+        "placing": 7,
+        "horse_no": 4,
+        "horse_name": "FRIENDS OF SHAJING",
+        "jockey": "C L Chau",
+        "trainer": "W K Mo",
+        "draw": 7,
+        "lbw": "4-1/4",
+        "finish_time": "1:10.61",
+        "win_odds": 15.0
+      },
+      {
+        "placing": 8,
+        "horse_no": 5,
+        "horse_name": "GRAND NOVA",
+        "jockey": "B Avdulla",
+        "trainer": "J Size",
+        "draw": 8,
+        "lbw": "4-1/4",
+        "finish_time": "1:10.62",
+        "win_odds": 25.0
+      },
+      {
+        "placing": 9,
+        "horse_no": 9,
+        "horse_name": "FLYING TING LOK",
+        "jockey": "A Atzeni",
+        "trainer": "Y S Tsui",
+        "draw": 4,
+        "lbw": "5-3/4",
+        "finish_time": "1:10.86",
+        "win_odds": 14.0
+      },
+      {
+        "placing": 10,
+        "horse_no": 7,
+        "horse_name": "WITHOUT RHYME",
+        "jockey": "A Badel",
+        "trainer": "A S Cruz",
+        "draw": 11,
+        "lbw": "6-1/4",
+        "finish_time": "1:10.94",
+        "win_odds": 113.0
+      },
+      {
+        "placing": 11,
+        "horse_no": 11,
+        "horse_name": "ORIGIN OF FORM",
+        "jockey": "M F Poon",
+        "trainer": "F C Lor",
+        "draw": 12,
+        "lbw": "6-3/4",
+        "finish_time": "1:11.02",
+        "win_odds": 73.0
+      },
+      {
+        "placing": 12,
+        "horse_no": 6,
+        "horse_name": "ISLAND BUDDY",
+        "jockey": "L Ferraris",
+        "trainer": "B Crawford",
+        "draw": 10,
+        "lbw": "9-3/4",
+        "finish_time": "1:11.50",
+        "win_odds": 18.0
+      }
+    ],
+    "status": "已从 HKJC Results 读取最新赛果"
+  },
+  {
+    "race_no": 8,
+    "results": [
+      {
+        "placing": 1,
+        "horse_no": 6,
+        "horse_name": "HAPPY BOSS",
+        "jockey": "L Ferraris",
+        "trainer": "D Eustace",
+        "draw": 12,
+        "lbw": "---",
+        "finish_time": "1:39.41",
+        "win_odds": 4.4
+      },
+      {
+        "placing": 2,
+        "horse_no": 8,
+        "horse_name": "MONEY GAMES",
+        "jockey": "K C Leung",
+        "trainer": "M Newnham",
+        "draw": 7,
+        "lbw": "1-1/4",
+        "finish_time": "1:39.60",
+        "win_odds": 6.5
+      },
+      {
+        "placing": 3,
+        "horse_no": 11,
+        "horse_name": "PRECISION TIME",
+        "jockey": "J Orman",
+        "trainer": "Y S Tsui",
+        "draw": 9,
+        "lbw": "1-1/4",
+        "finish_time": "1:39.62",
+        "win_odds": 60.0
+      },
+      {
+        "placing": 4,
+        "horse_no": 2,
+        "horse_name": "FLOW WATER FLOW",
+        "jockey": "Z Purton",
+        "trainer": "J Size",
+        "draw": 1,
+        "lbw": "1-3/4",
+        "finish_time": "1:39.70",
+        "win_odds": 2.6
+      },
+      {
+        "placing": 5,
+        "horse_no": 9,
+        "horse_name": "PASS LINE",
+        "jockey": "A Atzeni",
+        "trainer": "D J Hall",
+        "draw": 4,
+        "lbw": "2-3/4",
+        "finish_time": "1:39.83",
+        "win_odds": 56.0
+      },
+      {
+        "placing": 6,
+        "horse_no": 12,
+        "horse_name": "WIN METHOD",
+        "jockey": "M F Poon",
+        "trainer": "C S Shum",
+        "draw": 11,
+        "lbw": "2-3/4",
+        "finish_time": "1:39.86",
+        "win_odds": 18.0
+      },
+      {
+        "placing": 7,
+        "horse_no": 7,
+        "horse_name": "EMBRACES",
+        "jockey": "C L Chau",
+        "trainer": "W K Mo",
+        "draw": 2,
+        "lbw": "4",
+        "finish_time": "1:40.04",
+        "win_odds": 5.8
+      },
+      {
+        "placing": 8,
+        "horse_no": 4,
+        "horse_name": "CORLEONE",
+        "jockey": "D B McMonagle",
+        "trainer": "C Fownes",
+        "draw": 8,
+        "lbw": "4-1/4",
+        "finish_time": "1:40.08",
+        "win_odds": 20.0
+      },
+      {
+        "placing": 9,
+        "horse_no": 3,
+        "horse_name": "THE BOOM BOX",
+        "jockey": "C Y Ho",
+        "trainer": "W Y So",
+        "draw": 3,
+        "lbw": "4-1/2",
+        "finish_time": "1:40.13",
+        "win_odds": 10.0
+      },
+      {
+        "placing": 10,
+        "horse_no": 1,
+        "horse_name": "FLYING WROTE",
+        "jockey": "H Y Yuen",
+        "trainer": "A S Cruz",
+        "draw": 5,
+        "lbw": "5-1/2",
+        "finish_time": "1:40.27",
+        "win_odds": 39.0
+      },
+      {
+        "placing": 11,
+        "horse_no": 5,
+        "horse_name": "MAKE YOU SMILE",
+        "jockey": "L Hewitson",
+        "trainer": "K W Lui",
+        "draw": 10,
+        "lbw": "10-1/4",
+        "finish_time": "1:41.06",
+        "win_odds": 62.0
+      },
+      {
+        "placing": 12,
+        "horse_no": 10,
+        "horse_name": "SMART OINK",
+        "jockey": "E C W Wong",
+        "trainer": "P F Yiu",
+        "draw": 6,
+        "lbw": "12-1/4",
+        "finish_time": "1:41.35",
+        "win_odds": 80.0
+      }
+    ],
+    "status": "已从 HKJC Results 读取最新赛果"
+  },
+  {
+    "race_no": 9,
+    "results": [
+      {
+        "placing": 1,
+        "horse_no": 3,
+        "horse_name": "CALIFORNIA BLITZ",
+        "jockey": "C L Chau",
+        "trainer": "W K Mo",
+        "draw": 4,
+        "lbw": "---",
+        "finish_time": "1:09.46",
+        "win_odds": 10.0
+      },
+      {
+        "placing": 2,
+        "horse_no": 7,
+        "horse_name": "FOUR STARS ALIGN",
+        "jockey": "Z Purton",
+        "trainer": "A S Cruz",
+        "draw": 11,
+        "lbw": "SH",
+        "finish_time": "1:09.47",
+        "win_odds": 2.4
+      },
+      {
+        "placing": 3,
+        "horse_no": 12,
+        "horse_name": "TOGETHER WE VALUE",
+        "jockey": "M F Poon",
+        "trainer": "C H Yip",
+        "draw": 2,
+        "lbw": "N",
+        "finish_time": "1:09.51",
+        "win_odds": 11.0
+      },
+      {
+        "placing": 4,
+        "horse_no": 5,
+        "horse_name": "DHURANDHAR",
+        "jockey": "B Avdulla",
+        "trainer": "D A Hayes",
+        "draw": 5,
+        "lbw": "2",
+        "finish_time": "1:09.79",
+        "win_odds": 12.0
+      },
+      {
+        "placing": 5,
+        "horse_no": 6,
+        "horse_name": "FLASHING FIGHTER",
+        "jockey": "H Y Yuen",
+        "trainer": "P F Yiu",
+        "draw": 7,
+        "lbw": "2",
+        "finish_time": "1:09.80",
+        "win_odds": 10.0
+      },
+      {
+        "placing": 6,
+        "horse_no": 11,
+        "horse_name": "YOUNG ARROW",
+        "jockey": "A Atzeni",
+        "trainer": "D J Whyte",
+        "draw": 3,
+        "lbw": "3-1/2",
+        "finish_time": "1:10.03",
+        "win_odds": 30.0
+      },
+      {
+        "placing": 7,
+        "horse_no": 2,
+        "horse_name": "ACE CHAMPION",
+        "jockey": "C Y Ho",
+        "trainer": "P C Ng",
+        "draw": 10,
+        "lbw": "4-1/4",
+        "finish_time": "1:10.13",
+        "win_odds": 4.0
+      },
+      {
+        "placing": 8,
+        "horse_no": 1,
+        "horse_name": "BRAVE STAR",
+        "jockey": "H Bentley",
+        "trainer": "K W Lui",
+        "draw": 9,
+        "lbw": "4-1/2",
+        "finish_time": "1:10.20",
+        "win_odds": 47.0
+      },
+      {
+        "placing": 9,
+        "horse_no": 4,
+        "horse_name": "SKY CAP",
+        "jockey": "D B McMonagle",
+        "trainer": "C Fownes",
+        "draw": 12,
+        "lbw": "4-3/4",
+        "finish_time": "1:10.22",
+        "win_odds": 41.0
+      },
+      {
+        "placing": 10,
+        "horse_no": 8,
+        "horse_name": "LIGHTNESS OF MUSIC",
+        "jockey": "E C W Wong",
+        "trainer": "C S Shum",
+        "draw": 6,
+        "lbw": "5-1/4",
+        "finish_time": "1:10.29",
+        "win_odds": 23.0
+      },
+      {
+        "placing": 11,
+        "horse_no": 10,
+        "horse_name": "QUANTUM CLOUD",
+        "jockey": "L Hewitson",
+        "trainer": "B Crawford",
+        "draw": 8,
+        "lbw": "8-1/2",
+        "finish_time": "1:10.81",
+        "win_odds": 16.0
+      },
+      {
+        "placing": 12,
+        "horse_no": 9,
+        "horse_name": "LA FORZA",
+        "jockey": "A Badel",
+        "trainer": "J Richards",
+        "draw": 1,
+        "lbw": "9-1/2",
+        "finish_time": "1:10.99",
+        "win_odds": 89.0
+      }
+    ],
+    "status": "已从 HKJC Results 读取最新赛果"
+  }
+]

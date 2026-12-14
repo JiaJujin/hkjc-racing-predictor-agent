@@ -1,0 +1,46 @@
+{
+  "agent_name": "海鸥 - 赛马分析智能体",
+  "version": "3.0-lg-n8n",
+  "architecture": "opencode(UI) → n8n(orchestration) → LangGraph(reasoning) → Python(compute)",
+  
+  "endpoints": {
+    "analyze_race": {
+      "n8n_webhook": "https://jiajujin.app.n8n.cloud/webhook/analyze",
+      "method": "POST",
+      "body": {
+        "race_date": "2026-11-03",
+        "course": "HV",
+        "race_no": 3,
+        "message": "分析今天跑马地第3场"
+      },
+      "description": "完整赛前分析——返回前四排序+值博信号+投注建议"
+    },
+    "health_check": {
+      "url": "http://localhost:5679/health",
+      "method": "GET",
+      "description": "确认 LangGraph 引擎是否在线"
+    },
+    "graph_structure": {
+      "url": "http://localhost:5679/graph/structure",
+      "method": "GET",
+      "description": "返回 graph 节点和连线结构——面试时展示用"
+    }
+  },
+
+  "workflow": [
+    "1. opencode收到用户消息'分析沙田R3'",
+    "2. opencode POST到n8n webhook",
+    "3. n8n并行读缓存赛卡+赔率",
+    "4. n8n组装数据→POST到LangGraph引擎(5679端口)",
+    "5. LangGraph跑5层分析graph",
+    "6. n8n把结果打包成海鸥渲染格式",
+    "7. n8n返回结构化JSON给opencode",
+    "8. opencode用海鸥风格渲染输出"
+  ],
+
+  "example_usage": {
+    "user_says": "分析今天沙田第3场",
+    "opencode_does": "POST /webhook/analyze → 等n8n跑完 → 渲染结果",
+    "expected_response": "操，沙田R3草地1200米第四班。14匹马，首选3号XXX（胜出82/位置78），同场同程有根据+近况稳定。冷门防守11号（值博72），上仗受阻可原谅。位置Q 3-7-11，单T 3胆拖7,11,4。⚠️不保赛果理性投注。"
+  }
+}

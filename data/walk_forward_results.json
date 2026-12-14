@@ -1,0 +1,474 @@
+{
+  "total_races": 619,
+  "first_won_pct": 31.3,
+  "first_top3_pct": 44.3,
+  "first_top4_pct": 50.1,
+  "top3_any_pct": 75.9,
+  "win_roi_pct": 2877.0,
+  "place_roi_pct": 804.4,
+  "by_venue": {
+    "沙田": {
+      "races": 396,
+      "win_pct": 31.8,
+      "top3_pct": 46.0
+    },
+    "跑马地": {
+      "races": 223,
+      "win_pct": 30.5,
+      "top3_pct": 41.3
+    }
+  },
+  "by_distance": {
+    "中": {
+      "races": 232,
+      "win_pct": 27.2,
+      "top3_pct": 39.7
+    },
+    "短": {
+      "races": 331,
+      "win_pct": 33.2,
+      "top3_pct": 47.4
+    },
+    "长": {
+      "races": 56,
+      "win_pct": 37.5,
+      "top3_pct": 44.6
+    }
+  },
+  "by_date": [
+    {
+      "date": "2026-01-01",
+      "races": 11,
+      "first_won_pct": 18.2,
+      "first_top3_pct": 27.3,
+      "win_roi_pct": 500.0
+    },
+    {
+      "date": "2026-01-04",
+      "races": 11,
+      "first_won_pct": 45.5,
+      "first_top3_pct": 54.5,
+      "win_roi_pct": 2254.5
+    },
+    {
+      "date": "2026-01-07",
+      "races": 9,
+      "first_won_pct": 22.2,
+      "first_top3_pct": 33.3,
+      "win_roi_pct": 1427.8
+    },
+    {
+      "date": "2026-01-11",
+      "races": 11,
+      "first_won_pct": 36.4,
+      "first_top3_pct": 54.5,
+      "win_roi_pct": 2663.6
+    },
+    {
+      "date": "2026-01-14",
+      "races": 9,
+      "first_won_pct": 11.1,
+      "first_top3_pct": 22.2,
+      "win_roi_pct": 388.9
+    },
+    {
+      "date": "2026-01-18",
+      "races": 11,
+      "first_won_pct": 18.2,
+      "first_top3_pct": 27.3,
+      "win_roi_pct": 677.3
+    },
+    {
+      "date": "2026-01-21",
+      "races": 9,
+      "first_won_pct": 22.2,
+      "first_top3_pct": 66.7,
+      "win_roi_pct": 1100.0
+    },
+    {
+      "date": "2026-01-25",
+      "races": 11,
+      "first_won_pct": 27.3,
+      "first_top3_pct": 36.4,
+      "win_roi_pct": 1263.6
+    },
+    {
+      "date": "2026-01-28",
+      "races": 9,
+      "first_won_pct": 33.3,
+      "first_top3_pct": 44.4,
+      "win_roi_pct": 1644.4
+    },
+    {
+      "date": "2026-02-01",
+      "races": 11,
+      "first_won_pct": 0.0,
+      "first_top3_pct": 18.2,
+      "win_roi_pct": -100.0
+    },
+    {
+      "date": "2026-02-04",
+      "races": 9,
+      "first_won_pct": 33.3,
+      "first_top3_pct": 44.4,
+      "win_roi_pct": 3822.2
+    },
+    {
+      "date": "2026-02-08",
+      "races": 11,
+      "first_won_pct": 27.3,
+      "first_top3_pct": 45.5,
+      "win_roi_pct": 4050.0
+    },
+    {
+      "date": "2026-02-11",
+      "races": 9,
+      "first_won_pct": 33.3,
+      "first_top3_pct": 33.3,
+      "win_roi_pct": 3105.6
+    },
+    {
+      "date": "2026-02-14",
+      "races": 10,
+      "first_won_pct": 20.0,
+      "first_top3_pct": 30.0,
+      "win_roi_pct": 420.0
+    },
+    {
+      "date": "2026-02-19",
+      "races": 11,
+      "first_won_pct": 18.2,
+      "first_top3_pct": 36.4,
+      "win_roi_pct": 1972.7
+    },
+    {
+      "date": "2026-02-22",
+      "races": 11,
+      "first_won_pct": 18.2,
+      "first_top3_pct": 45.5,
+      "win_roi_pct": 154.5
+    },
+    {
+      "date": "2026-02-25",
+      "races": 9,
+      "first_won_pct": 11.1,
+      "first_top3_pct": 11.1,
+      "win_roi_pct": 316.7
+    },
+    {
+      "date": "2026-03-01",
+      "races": 11,
+      "first_won_pct": 9.1,
+      "first_top3_pct": 9.1,
+      "win_roi_pct": 881.8
+    },
+    {
+      "date": "2026-03-04",
+      "races": 9,
+      "first_won_pct": 22.2,
+      "first_top3_pct": 33.3,
+      "win_roi_pct": 666.7
+    },
+    {
+      "date": "2026-03-08",
+      "races": 11,
+      "first_won_pct": 18.2,
+      "first_top3_pct": 45.5,
+      "win_roi_pct": 759.1
+    },
+    {
+      "date": "2026-03-11",
+      "races": 9,
+      "first_won_pct": 22.2,
+      "first_top3_pct": 33.3,
+      "win_roi_pct": 2616.7
+    },
+    {
+      "date": "2026-03-15",
+      "races": 11,
+      "first_won_pct": 45.5,
+      "first_top3_pct": 45.5,
+      "win_roi_pct": 4481.8
+    },
+    {
+      "date": "2026-03-18",
+      "races": 9,
+      "first_won_pct": 22.2,
+      "first_top3_pct": 33.3,
+      "win_roi_pct": 738.9
+    },
+    {
+      "date": "2026-03-22",
+      "races": 10,
+      "first_won_pct": 20.0,
+      "first_top3_pct": 50.0,
+      "win_roi_pct": 2545.0
+    },
+    {
+      "date": "2026-03-25",
+      "races": 9,
+      "first_won_pct": 33.3,
+      "first_top3_pct": 44.4,
+      "win_roi_pct": 2622.2
+    },
+    {
+      "date": "2026-03-29",
+      "races": 11,
+      "first_won_pct": 0.0,
+      "first_top3_pct": 9.1,
+      "win_roi_pct": -100.0
+    },
+    {
+      "date": "2026-04-01",
+      "races": 9,
+      "first_won_pct": 33.3,
+      "first_top3_pct": 55.6,
+      "win_roi_pct": 3577.8
+    },
+    {
+      "date": "2026-04-06",
+      "races": 11,
+      "first_won_pct": 9.1,
+      "first_top3_pct": 18.2,
+      "win_roi_pct": 581.8
+    },
+    {
+      "date": "2026-04-08",
+      "races": 9,
+      "first_won_pct": 33.3,
+      "first_top3_pct": 55.6,
+      "win_roi_pct": 1083.3
+    },
+    {
+      "date": "2026-04-12",
+      "races": 11,
+      "first_won_pct": 36.4,
+      "first_top3_pct": 45.5,
+      "win_roi_pct": 2990.9
+    },
+    {
+      "date": "2026-04-15",
+      "races": 9,
+      "first_won_pct": 0.0,
+      "first_top3_pct": 0.0,
+      "win_roi_pct": -100.0
+    },
+    {
+      "date": "2026-04-19",
+      "races": 11,
+      "first_won_pct": 63.6,
+      "first_top3_pct": 72.7,
+      "win_roi_pct": 7200.0
+    },
+    {
+      "date": "2026-04-22",
+      "races": 9,
+      "first_won_pct": 33.3,
+      "first_top3_pct": 44.4,
+      "win_roi_pct": 1372.2
+    },
+    {
+      "date": "2026-04-26",
+      "races": 11,
+      "first_won_pct": 18.2,
+      "first_top3_pct": 36.4,
+      "win_roi_pct": 677.3
+    },
+    {
+      "date": "2026-04-29",
+      "races": 9,
+      "first_won_pct": 33.3,
+      "first_top3_pct": 55.6,
+      "win_roi_pct": 10744.4
+    },
+    {
+      "date": "2026-05-03",
+      "races": 11,
+      "first_won_pct": 45.5,
+      "first_top3_pct": 63.6,
+      "win_roi_pct": 2250.0
+    },
+    {
+      "date": "2026-05-06",
+      "races": 8,
+      "first_won_pct": 12.5,
+      "first_top3_pct": 50.0,
+      "win_roi_pct": 1287.5
+    },
+    {
+      "date": "2026-05-09",
+      "races": 11,
+      "first_won_pct": 27.3,
+      "first_top3_pct": 54.5,
+      "win_roi_pct": 3245.5
+    },
+    {
+      "date": "2026-05-13",
+      "races": 9,
+      "first_won_pct": 0.0,
+      "first_top3_pct": 11.1,
+      "win_roi_pct": -100.0
+    },
+    {
+      "date": "2026-05-17",
+      "races": 11,
+      "first_won_pct": 27.3,
+      "first_top3_pct": 54.5,
+      "win_roi_pct": 1718.2
+    },
+    {
+      "date": "2026-05-20",
+      "races": 9,
+      "first_won_pct": 44.4,
+      "first_top3_pct": 77.8,
+      "win_roi_pct": 7144.4
+    },
+    {
+      "date": "2026-05-24",
+      "races": 11,
+      "first_won_pct": 36.4,
+      "first_top3_pct": 54.5,
+      "win_roi_pct": 3050.0
+    },
+    {
+      "date": "2026-05-27",
+      "races": 9,
+      "first_won_pct": 22.2,
+      "first_top3_pct": 33.3,
+      "win_roi_pct": 1488.9
+    },
+    {
+      "date": "2026-05-31",
+      "races": 11,
+      "first_won_pct": 45.5,
+      "first_top3_pct": 45.5,
+      "win_roi_pct": 8054.5
+    },
+    {
+      "date": "2026-06-03",
+      "races": 9,
+      "first_won_pct": 0.0,
+      "first_top3_pct": 22.2,
+      "win_roi_pct": -100.0
+    },
+    {
+      "date": "2026-06-07",
+      "races": 11,
+      "first_won_pct": 63.6,
+      "first_top3_pct": 63.6,
+      "win_roi_pct": 7700.0
+    },
+    {
+      "date": "2026-06-10",
+      "races": 9,
+      "first_won_pct": 33.3,
+      "first_top3_pct": 55.6,
+      "win_roi_pct": 2555.6
+    },
+    {
+      "date": "2026-06-13",
+      "races": 11,
+      "first_won_pct": 36.4,
+      "first_top3_pct": 45.5,
+      "win_roi_pct": 1631.8
+    },
+    {
+      "date": "2026-06-21",
+      "races": 11,
+      "first_won_pct": 36.4,
+      "first_top3_pct": 63.6,
+      "win_roi_pct": 6795.5
+    },
+    {
+      "date": "2026-06-24",
+      "races": 9,
+      "first_won_pct": 55.6,
+      "first_top3_pct": 55.6,
+      "win_roi_pct": 4683.3
+    },
+    {
+      "date": "2026-06-27",
+      "races": 11,
+      "first_won_pct": 36.4,
+      "first_top3_pct": 36.4,
+      "win_roi_pct": 6418.2
+    },
+    {
+      "date": "2026-07-01",
+      "races": 11,
+      "first_won_pct": 36.4,
+      "first_top3_pct": 45.5,
+      "win_roi_pct": 2000.0
+    },
+    {
+      "date": "2026-07-04",
+      "races": 11,
+      "first_won_pct": 63.6,
+      "first_top3_pct": 63.6,
+      "win_roi_pct": 5172.7
+    },
+    {
+      "date": "2026-07-08",
+      "races": 9,
+      "first_won_pct": 22.2,
+      "first_top3_pct": 33.3,
+      "win_roi_pct": 1172.2
+    },
+    {
+      "date": "2026-07-12",
+      "races": 11,
+      "first_won_pct": 54.5,
+      "first_top3_pct": 54.5,
+      "win_roi_pct": 5613.6
+    },
+    {
+      "date": "2026-07-15",
+      "races": 9,
+      "first_won_pct": 55.6,
+      "first_top3_pct": 66.7,
+      "win_roi_pct": 7788.9
+    },
+    {
+      "date": "2026-09-06",
+      "races": 10,
+      "first_won_pct": 40.0,
+      "first_top3_pct": 60.0,
+      "win_roi_pct": 3620.0
+    },
+    {
+      "date": "2026-09-09",
+      "races": 8,
+      "first_won_pct": 62.5,
+      "first_top3_pct": 62.5,
+      "win_roi_pct": 8712.5
+    },
+    {
+      "date": "2026-09-13",
+      "races": 10,
+      "first_won_pct": 40.0,
+      "first_top3_pct": 50.0,
+      "win_roi_pct": 4485.0
+    },
+    {
+      "date": "2026-09-16",
+      "races": 8,
+      "first_won_pct": 75.0,
+      "first_top3_pct": 75.0,
+      "win_roi_pct": 4737.5
+    },
+    {
+      "date": "2026-09-23",
+      "races": 9,
+      "first_won_pct": 55.6,
+      "first_top3_pct": 55.6,
+      "win_roi_pct": 3500.0
+    },
+    {
+      "date": "2026-09-27",
+      "races": 11,
+      "first_won_pct": 63.6,
+      "first_top3_pct": 72.7,
+      "win_roi_pct": 4795.5
+    }
+  ]
+}

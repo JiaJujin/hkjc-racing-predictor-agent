@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Environment
+.env
+
+# Node
+node_modules/
+
+# Logs
+server-*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# pytest
+pytest-cache-files-*/
+.pytest_cache/
+
+# SQLite WAL
+*.db-shm
+*.db-wal
+
+# Cache & runtime outputs
+data/cache/
+data/predictions/
+data/reviews/
+data/cache_latest_racecard_debug.html
+
+# Temp files
+_*.html
+_*.json
+_*.txt
+
+# Archived experiments
+_archived/

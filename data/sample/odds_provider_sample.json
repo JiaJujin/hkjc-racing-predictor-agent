@@ -1,0 +1,7 @@
+{
+  "odds": [
+    { "horse_no": 1, "win_odds": 5.2, "place_odds": 1.8 },
+    { "horse_no": 2, "win_odds": 12, "place_odds": 3.1 },
+    { "horse_no": 3, "win_odds": 2.8, "place_odds": 1.3 }
+  ]
+}

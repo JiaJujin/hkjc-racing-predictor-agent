@@ -1,0 +1,93 @@
+{
+  "generated_from": "4 scenarios",
+  "scenarios": {
+    "沙田|草地|mid|good": {
+      "中置": {
+        "total": 38,
+        "top4": 16,
+        "hit_rate": 0.421
+      },
+      "留后": {
+        "total": 23,
+        "top4": 8,
+        "hit_rate": 0.348
+      },
+      "放头": {
+        "total": 16,
+        "top4": 7,
+        "hit_rate": 0.438
+      },
+      "跟前": {
+        "total": 12,
+        "top4": 2,
+        "hit_rate": 0.167
+      }
+    },
+    "沙田|草地|short|good": {
+      "放头": {
+        "total": 13,
+        "top4": 3,
+        "hit_rate": 0.231
+      },
+      "跟前": {
+        "total": 9,
+        "top4": 2,
+        "hit_rate": 0.222
+      },
+      "中置": {
+        "total": 9,
+        "top4": 5,
+        "hit_rate": 0.556
+      },
+      "留后": {
+        "total": 5,
+        "top4": 1,
+        "hit_rate": 0.2
+      }
+    },
+    "沙田|全天候泥地|short|good": {
+      "中置": {
+        "total": 18,
+        "top4": 8,
+        "hit_rate": 0.444
+      },
+      "放头": {
+        "total": 18,
+        "top4": 6,
+        "hit_rate": 0.333
+      },
+      "跟前": {
+        "total": 14,
+        "top4": 2,
+        "hit_rate": 0.143
+      },
+      "留后": {
+        "total": 3,
+        "top4": 1,
+        "hit_rate": 0.333
+      }
+    },
+    "沙田|全天候泥地|mid|good": {
+      "留后": {
+        "total": 11,
+        "top4": 5,
+        "hit_rate": 0.455
+      },
+      "放头": {
+        "total": 10,
+        "top4": 4,
+        "hit_rate": 0.4
+      },
+      "中置": {
+        "total": 12,
+        "top4": 3,
+        "hit_rate": 0.25
+      },
+      "跟前": {
+        "total": 4,
+        "top4": 0,
+        "hit_rate": 0.0
+      }
+    }
+  }
+}

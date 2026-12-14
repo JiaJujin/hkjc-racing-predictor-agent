@@ -1,0 +1,9569 @@
+{
+  "source": "298 CSV files, 35749 entries",
+  "combos": {
+    "何澤堯|蘇偉賢": {
+      "races": 89,
+      "win_rate": 0.135,
+      "place_rate": 0.191
+    },
+    "潘頓|賀賢": {
+      "races": 163,
+      "win_rate": 0.209,
+      "place_rate": 0.503
+    },
+    "田泰安|文家良": {
+      "races": 47,
+      "win_rate": 0.106,
+      "place_rate": 0.298
+    },
+    "嘉里|鄭俊偉": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蘇兆輝|黎昭昇": {
+      "races": 10,
+      "win_rate": 0.2,
+      "place_rate": 0.5
+    },
+    "賀銘年|呂健威": {
+      "races": 21,
+      "win_rate": 0.0,
+      "place_rate": 0.095
+    },
+    "馬雅|高伯新": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.111
+    },
+    "班德禮|葉楚航": {
+      "races": 96,
+      "win_rate": 0.052,
+      "place_rate": 0.219
+    },
+    "布文|徐雨石": {
+      "races": 32,
+      "win_rate": 0.062,
+      "place_rate": 0.375
+    },
+    "黃皓楠|沈集成": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "楊明綸|鄭俊偉": {
+      "races": 169,
+      "win_rate": 0.036,
+      "place_rate": 0.148
+    },
+    "巫顯東|徐雨石": {
+      "races": 142,
+      "win_rate": 0.007,
+      "place_rate": 0.028
+    },
+    "梁家俊|姚本輝": {
+      "races": 123,
+      "win_rate": 0.033,
+      "place_rate": 0.236
+    },
+    "周俊樂|容天鵬": {
+      "races": 380,
+      "win_rate": 0.063,
+      "place_rate": 0.2
+    },
+    "潘頓|丁冠豪": {
+      "races": 27,
+      "win_rate": 0.444,
+      "place_rate": 0.63
+    },
+    "霍宏聲|鄭俊偉": {
+      "races": 12,
+      "win_rate": 0.083,
+      "place_rate": 0.333
+    },
+    "嘉里|蘇偉賢": {
+      "races": 12,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "田泰安|苗禮德": {
+      "races": 34,
+      "win_rate": 0.088,
+      "place_rate": 0.206
+    },
+    "楊明綸|文家良": {
+      "races": 87,
+      "win_rate": 0.034,
+      "place_rate": 0.184
+    },
+    "梁家俊|文家良": {
+      "races": 206,
+      "win_rate": 0.083,
+      "place_rate": 0.165
+    },
+    "潘明輝|沈集成": {
+      "races": 160,
+      "win_rate": 0.062,
+      "place_rate": 0.2
+    },
+    "何澤堯|賀賢": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.125
+    },
+    "黃俊|徐雨石": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "鍾易禮|高伯新": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.182
+    },
+    "賀銘年|葉楚航": {
+      "races": 89,
+      "win_rate": 0.022,
+      "place_rate": 0.09
+    },
+    "蘇兆輝|伍鵬志": {
+      "races": 19,
+      "win_rate": 0.053,
+      "place_rate": 0.316
+    },
+    "賀銘年|伍鵬志": {
+      "races": 58,
+      "win_rate": 0.052,
+      "place_rate": 0.19
+    },
+    "蘇兆輝|葉楚航": {
+      "races": 25,
+      "win_rate": 0.0,
+      "place_rate": 0.16
+    },
+    "田泰安|告東尼": {
+      "races": 68,
+      "win_rate": 0.074,
+      "place_rate": 0.25
+    },
+    "霍宏聲|方嘉柏": {
+      "races": 80,
+      "win_rate": 0.062,
+      "place_rate": 0.312
+    },
+    "嘉里|大衛希斯": {
+      "races": 44,
+      "win_rate": 0.0,
+      "place_rate": 0.068
+    },
+    "梁家俊|黎昭昇": {
+      "races": 54,
+      "win_rate": 0.056,
+      "place_rate": 0.13
+    },
+    "楊明綸|丁冠豪": {
+      "races": 110,
+      "win_rate": 0.018,
+      "place_rate": 0.145
+    },
+    "周俊樂|文家良": {
+      "races": 78,
+      "win_rate": 0.051,
+      "place_rate": 0.103
+    },
+    "鍾易禮|文家良": {
+      "races": 54,
+      "win_rate": 0.037,
+      "place_rate": 0.111
+    },
+    "布文|沈集成": {
+      "races": 150,
+      "win_rate": 0.167,
+      "place_rate": 0.353
+    },
+    "班德禮|容天鵬": {
+      "races": 33,
+      "win_rate": 0.0,
+      "place_rate": 0.121
+    },
+    "潘頓|蔡約翰": {
+      "races": 272,
+      "win_rate": 0.217,
+      "place_rate": 0.54
+    },
+    "田泰安|方嘉柏": {
+      "races": 65,
+      "win_rate": 0.046,
+      "place_rate": 0.246
+    },
+    "布文|賀賢": {
+      "races": 178,
+      "win_rate": 0.146,
+      "place_rate": 0.376
+    },
+    "班德禮|韋達": {
+      "races": 227,
+      "win_rate": 0.088,
+      "place_rate": 0.3
+    },
+    "鍾易禮|告東尼": {
+      "races": 786,
+      "win_rate": 0.069,
+      "place_rate": 0.209
+    },
+    "賀銘年|姚本輝": {
+      "races": 67,
+      "win_rate": 0.134,
+      "place_rate": 0.254
+    },
+    "梁家俊|大衛希斯": {
+      "races": 119,
+      "win_rate": 0.059,
+      "place_rate": 0.21
+    },
+    "嘉里|黎昭昇": {
+      "races": 21,
+      "win_rate": 0.0,
+      "place_rate": 0.095
+    },
+    "何澤堯|姚本輝": {
+      "races": 41,
+      "win_rate": 0.098,
+      "place_rate": 0.293
+    },
+    "黃皓楠|呂健威": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "霍宏聲|蘇偉賢": {
+      "races": 41,
+      "win_rate": 0.024,
+      "place_rate": 0.244
+    },
+    "鍾易禮|葉楚航": {
+      "races": 107,
+      "win_rate": 0.084,
+      "place_rate": 0.168
+    },
+    "潘明輝|賀賢": {
+      "races": 228,
+      "win_rate": 0.048,
+      "place_rate": 0.18
+    },
+    "陳嘉熙|方嘉柏": {
+      "races": 71,
+      "win_rate": 0.056,
+      "place_rate": 0.183
+    },
+    "周俊樂|伍鵬志": {
+      "races": 95,
+      "win_rate": 0.053,
+      "place_rate": 0.147
+    },
+    "布文|大衛希斯": {
+      "races": 109,
+      "win_rate": 0.11,
+      "place_rate": 0.33
+    },
+    "潘頓|容天鵬": {
+      "races": 70,
+      "win_rate": 0.186,
+      "place_rate": 0.5
+    },
+    "梁家俊|徐雨石": {
+      "races": 39,
+      "win_rate": 0.026,
+      "place_rate": 0.051
+    },
+    "賀銘年|丁冠豪": {
+      "races": 42,
+      "win_rate": 0.048,
+      "place_rate": 0.143
+    },
+    "霍宏聲|賀賢": {
+      "races": 107,
+      "win_rate": 0.056,
+      "place_rate": 0.206
+    },
+    "田泰安|容天鵬": {
+      "races": 30,
+      "win_rate": 0.133,
+      "place_rate": 0.433
+    },
+    "周俊樂|鄭俊偉": {
+      "races": 45,
+      "win_rate": 0.044,
+      "place_rate": 0.111
+    },
+    "楊明綸|大衛希斯": {
+      "races": 196,
+      "win_rate": 0.036,
+      "place_rate": 0.153
+    },
+    "班德禮|方嘉柏": {
+      "races": 125,
+      "win_rate": 0.08,
+      "place_rate": 0.208
+    },
+    "馬雅|沈集成": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "鍾易禮|羅富全": {
+      "races": 55,
+      "win_rate": 0.036,
+      "place_rate": 0.127
+    },
+    "何澤堯|呂健威": {
+      "races": 443,
+      "win_rate": 0.131,
+      "place_rate": 0.309
+    },
+    "黃俊|葉楚航": {
+      "races": 14,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "楊明綸|呂健威": {
+      "races": 70,
+      "win_rate": 0.057,
+      "place_rate": 0.2
+    },
+    "何澤堯|羅富全": {
+      "races": 83,
+      "win_rate": 0.084,
+      "place_rate": 0.301
+    },
+    "蘇兆輝|蔡約翰": {
+      "races": 14,
+      "win_rate": 0.0,
+      "place_rate": 0.214
+    },
+    "霍宏聲|文家良": {
+      "races": 36,
+      "win_rate": 0.083,
+      "place_rate": 0.139
+    },
+    "潘明輝|蘇偉賢": {
+      "races": 13,
+      "win_rate": 0.0,
+      "place_rate": 0.077
+    },
+    "潘頓|文家良": {
+      "races": 110,
+      "win_rate": 0.291,
+      "place_rate": 0.573
+    },
+    "蘇兆輝|羅富全": {
+      "races": 26,
+      "win_rate": 0.154,
+      "place_rate": 0.423
+    },
+    "班德禮|告東尼": {
+      "races": 63,
+      "win_rate": 0.079,
+      "place_rate": 0.317
+    },
+    "布文|告東尼": {
+      "races": 108,
+      "win_rate": 0.139,
+      "place_rate": 0.343
+    },
+    "田泰安|蔡約翰": {
+      "races": 173,
+      "win_rate": 0.098,
+      "place_rate": 0.301
+    },
+    "何澤堯|大衛希斯": {
+      "races": 34,
+      "win_rate": 0.088,
+      "place_rate": 0.235
+    },
+    "巫顯東|姚本輝": {
+      "races": 53,
+      "win_rate": 0.057,
+      "place_rate": 0.113
+    },
+    "班德禮|伍鵬志": {
+      "races": 78,
+      "win_rate": 0.013,
+      "place_rate": 0.154
+    },
+    "田泰安|羅富全": {
+      "races": 144,
+      "win_rate": 0.083,
+      "place_rate": 0.312
+    },
+    "潘明輝|伍鵬志": {
+      "races": 122,
+      "win_rate": 0.033,
+      "place_rate": 0.189
+    },
+    "潘頓|呂健威": {
+      "races": 119,
+      "win_rate": 0.303,
+      "place_rate": 0.655
+    },
+    "蘇兆輝|文家良": {
+      "races": 40,
+      "win_rate": 0.125,
+      "place_rate": 0.275
+    },
+    "布文|羅富全": {
+      "races": 69,
+      "win_rate": 0.116,
+      "place_rate": 0.362
+    },
+    "賀銘年|韋達": {
+      "races": 46,
+      "win_rate": 0.065,
+      "place_rate": 0.13
+    },
+    "霍宏聲|告東尼": {
+      "races": 46,
+      "win_rate": 0.022,
+      "place_rate": 0.348
+    },
+    "梁家俊|羅富全": {
+      "races": 310,
+      "win_rate": 0.094,
+      "place_rate": 0.239
+    },
+    "潘明輝|黎昭昇": {
+      "races": 16,
+      "win_rate": 0.0,
+      "place_rate": 0.062
+    },
+    "田泰安|姚本輝": {
+      "races": 113,
+      "win_rate": 0.124,
+      "place_rate": 0.398
+    },
+    "霍宏聲|韋達": {
+      "races": 127,
+      "win_rate": 0.118,
+      "place_rate": 0.26
+    },
+    "潘頓|大衛希斯": {
+      "races": 212,
+      "win_rate": 0.226,
+      "place_rate": 0.495
+    },
+    "巫顯東|何良": {
+      "races": 25,
+      "win_rate": 0.04,
+      "place_rate": 0.08
+    },
+    "楊明綸|方嘉柏": {
+      "races": 55,
+      "win_rate": 0.055,
+      "place_rate": 0.182
+    },
+    "霍宏聲|苗禮德": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.182
+    },
+    "波健士|蔡約翰": {
+      "races": 20,
+      "win_rate": 0.1,
+      "place_rate": 0.3
+    },
+    "鍾易禮|丁冠豪": {
+      "races": 38,
+      "win_rate": 0.105,
+      "place_rate": 0.158
+    },
+    "希威森|蘇偉賢": {
+      "races": 91,
+      "win_rate": 0.077,
+      "place_rate": 0.132
+    },
+    "陳嘉熙|鄭俊偉": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "馬雅|黎昭昇": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "班德禮|丁冠豪": {
+      "races": 135,
+      "win_rate": 0.067,
+      "place_rate": 0.17
+    },
+    "布文|文家良": {
+      "races": 92,
+      "win_rate": 0.12,
+      "place_rate": 0.315
+    },
+    "蘇兆輝|沈集成": {
+      "races": 8,
+      "win_rate": 0.125,
+      "place_rate": 0.125
+    },
+    "田泰安|徐雨石": {
+      "races": 125,
+      "win_rate": 0.08,
+      "place_rate": 0.2
+    },
+    "梁家俊|蘇偉賢": {
+      "races": 24,
+      "win_rate": 0.042,
+      "place_rate": 0.042
+    },
+    "希威森|容天鵬": {
+      "races": 111,
+      "win_rate": 0.027,
+      "place_rate": 0.207
+    },
+    "潘頓|沈集成": {
+      "races": 152,
+      "win_rate": 0.289,
+      "place_rate": 0.52
+    },
+    "鍾易禮|姚本輝": {
+      "races": 26,
+      "win_rate": 0.038,
+      "place_rate": 0.115
+    },
+    "潘明輝|呂健威": {
+      "races": 31,
+      "win_rate": 0.032,
+      "place_rate": 0.129
+    },
+    "希威森|伍鵬志": {
+      "races": 46,
+      "win_rate": 0.0,
+      "place_rate": 0.022
+    },
+    "蘇兆輝|高伯新": {
+      "races": 9,
+      "win_rate": 0.111,
+      "place_rate": 0.111
+    },
+    "田泰安|韋達": {
+      "races": 137,
+      "win_rate": 0.109,
+      "place_rate": 0.255
+    },
+    "黃皓楠|丁冠豪": {
+      "races": 12,
+      "win_rate": 0.0,
+      "place_rate": 0.083
+    },
+    "周俊樂|沈集成": {
+      "races": 166,
+      "win_rate": 0.096,
+      "place_rate": 0.265
+    },
+    "梁家俊|何良": {
+      "races": 22,
+      "win_rate": 0.045,
+      "place_rate": 0.091
+    },
+    "何澤堯|黎昭昇": {
+      "races": 66,
+      "win_rate": 0.076,
+      "place_rate": 0.273
+    },
+    "鍾易禮|伍鵬志": {
+      "races": 118,
+      "win_rate": 0.093,
+      "place_rate": 0.195
+    },
+    "楊明綸|容天鵬": {
+      "races": 26,
+      "win_rate": 0.0,
+      "place_rate": 0.077
+    },
+    "波健士|丁冠豪": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "蘇兆輝|呂健威": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "馬雅|姚本輝": {
+      "races": 22,
+      "win_rate": 0.045,
+      "place_rate": 0.091
+    },
+    "何澤堯|方嘉柏": {
+      "races": 287,
+      "win_rate": 0.118,
+      "place_rate": 0.383
+    },
+    "賀銘年|黎昭昇": {
+      "races": 99,
+      "win_rate": 0.051,
+      "place_rate": 0.111
+    },
+    "希威森|葉楚航": {
+      "races": 22,
+      "win_rate": 0.0,
+      "place_rate": 0.045
+    },
+    "馬雅|葉楚航": {
+      "races": 22,
+      "win_rate": 0.045,
+      "place_rate": 0.136
+    },
+    "波健士|姚本輝": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "霍宏聲|黎昭昇": {
+      "races": 20,
+      "win_rate": 0.0,
+      "place_rate": 0.05
+    },
+    "布文|苗禮德": {
+      "races": 10,
+      "win_rate": 0.1,
+      "place_rate": 0.6
+    },
+    "嘉里|賀賢": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "波健士|韋達": {
+      "races": 16,
+      "win_rate": 0.0,
+      "place_rate": 0.062
+    },
+    "布文|容天鵬": {
+      "races": 48,
+      "win_rate": 0.042,
+      "place_rate": 0.208
+    },
+    "楊明綸|何良": {
+      "races": 27,
+      "win_rate": 0.074,
+      "place_rate": 0.259
+    },
+    "黃俊|姚本輝": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "波健士|高伯新": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "鍾易禮|大衛希斯": {
+      "races": 13,
+      "win_rate": 0.0,
+      "place_rate": 0.077
+    },
+    "布文|方嘉柏": {
+      "races": 237,
+      "win_rate": 0.148,
+      "place_rate": 0.405
+    },
+    "潘頓|羅富全": {
+      "races": 158,
+      "win_rate": 0.165,
+      "place_rate": 0.405
+    },
+    "希威森|大衛希斯": {
+      "races": 222,
+      "win_rate": 0.059,
+      "place_rate": 0.239
+    },
+    "巫顯東|賀賢": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布文|高伯新": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "班德禮|徐雨石": {
+      "races": 21,
+      "win_rate": 0.0,
+      "place_rate": 0.095
+    },
+    "希威森|韋達": {
+      "races": 268,
+      "win_rate": 0.056,
+      "place_rate": 0.231
+    },
+    "田泰安|鄭俊偉": {
+      "races": 82,
+      "win_rate": 0.073,
+      "place_rate": 0.317
+    },
+    "霍宏聲|丁冠豪": {
+      "races": 124,
+      "win_rate": 0.081,
+      "place_rate": 0.202
+    },
+    "馬雅|苗禮德": {
+      "races": 20,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "潘明輝|文家良": {
+      "races": 147,
+      "win_rate": 0.02,
+      "place_rate": 0.095
+    },
+    "潘頓|伍鵬志": {
+      "races": 169,
+      "win_rate": 0.201,
+      "place_rate": 0.432
+    },
+    "巴度|方嘉柏": {
+      "races": 134,
+      "win_rate": 0.067,
+      "place_rate": 0.201
+    },
+    "馬雅|呂健威": {
+      "races": 11,
+      "win_rate": 0.091,
+      "place_rate": 0.182
+    },
+    "鍾易禮|徐雨石": {
+      "races": 112,
+      "win_rate": 0.08,
+      "place_rate": 0.259
+    },
+    "潘明輝|告東尼": {
+      "races": 52,
+      "win_rate": 0.058,
+      "place_rate": 0.212
+    },
+    "巴度|容天鵬": {
+      "races": 29,
+      "win_rate": 0.069,
+      "place_rate": 0.138
+    },
+    "田泰安|蘇偉賢": {
+      "races": 97,
+      "win_rate": 0.052,
+      "place_rate": 0.309
+    },
+    "希威森|姚本輝": {
+      "races": 27,
+      "win_rate": 0.074,
+      "place_rate": 0.148
+    },
+    "布文|韋達": {
+      "races": 143,
+      "win_rate": 0.126,
+      "place_rate": 0.357
+    },
+    "希威森|沈集成": {
+      "races": 119,
+      "win_rate": 0.092,
+      "place_rate": 0.269
+    },
+    "波健士|葉楚航": {
+      "races": 20,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "蘇兆輝|丁冠豪": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "賀銘年|苗禮德": {
+      "races": 13,
+      "win_rate": 0.0,
+      "place_rate": 0.077
+    },
+    "賀銘年|高伯新": {
+      "races": 26,
+      "win_rate": 0.115,
+      "place_rate": 0.192
+    },
+    "鍾易禮|呂健威": {
+      "races": 29,
+      "win_rate": 0.103,
+      "place_rate": 0.207
+    },
+    "嘉里|蔡約翰": {
+      "races": 58,
+      "win_rate": 0.034,
+      "place_rate": 0.086
+    },
+    "蘇兆輝|鄭俊偉": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "波健士|告東尼": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "梁家俊|容天鵬": {
+      "races": 56,
+      "win_rate": 0.054,
+      "place_rate": 0.268
+    },
+    "蘇兆輝|姚本輝": {
+      "races": 26,
+      "win_rate": 0.269,
+      "place_rate": 0.5
+    },
+    "何澤堯|沈集成": {
+      "races": 54,
+      "win_rate": 0.111,
+      "place_rate": 0.389
+    },
+    "黃皓楠|伍鵬志": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蘇兆輝|大衛希斯": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巴度|高伯新": {
+      "races": 21,
+      "win_rate": 0.048,
+      "place_rate": 0.333
+    },
+    "賀銘年|告東尼": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "何澤堯|韋達": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "田泰安|黎昭昇": {
+      "races": 74,
+      "win_rate": 0.068,
+      "place_rate": 0.216
+    },
+    "潘頓|何良": {
+      "races": 10,
+      "win_rate": 0.1,
+      "place_rate": 0.3
+    },
+    "梁家俊|丁冠豪": {
+      "races": 105,
+      "win_rate": 0.076,
+      "place_rate": 0.19
+    },
+    "布文|蔡約翰": {
+      "races": 229,
+      "win_rate": 0.122,
+      "place_rate": 0.445
+    },
+    "希威森|苗禮德": {
+      "races": 14,
+      "win_rate": 0.0,
+      "place_rate": 0.071
+    },
+    "黃皓楠|徐雨石": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘明輝|何良": {
+      "races": 20,
+      "win_rate": 0.05,
+      "place_rate": 0.1
+    },
+    "陳嘉熙|文家良": {
+      "races": 8,
+      "win_rate": 0.125,
+      "place_rate": 0.25
+    },
+    "潘頓|告東尼": {
+      "races": 118,
+      "win_rate": 0.186,
+      "place_rate": 0.492
+    },
+    "希威森|黎昭昇": {
+      "races": 80,
+      "win_rate": 0.05,
+      "place_rate": 0.2
+    },
+    "鍾易禮|方嘉柏": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.455
+    },
+    "霍宏聲|高伯新": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "希威森|賀賢": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巴度|黎昭昇": {
+      "races": 103,
+      "win_rate": 0.087,
+      "place_rate": 0.272
+    },
+    "潘明輝|羅富全": {
+      "races": 191,
+      "win_rate": 0.052,
+      "place_rate": 0.188
+    },
+    "霍宏聲|徐雨石": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "梁家俊|伍鵬志": {
+      "races": 74,
+      "win_rate": 0.0,
+      "place_rate": 0.081
+    },
+    "何澤堯|告東尼": {
+      "races": 25,
+      "win_rate": 0.08,
+      "place_rate": 0.36
+    },
+    "希威森|呂健威": {
+      "races": 281,
+      "win_rate": 0.1,
+      "place_rate": 0.338
+    },
+    "黃皓楠|蘇偉賢": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "波健士|羅富全": {
+      "races": 6,
+      "win_rate": 0.167,
+      "place_rate": 0.167
+    },
+    "陳嘉熙|葉楚航": {
+      "races": 17,
+      "win_rate": 0.0,
+      "place_rate": 0.118
+    },
+    "巴度|苗禮德": {
+      "races": 11,
+      "win_rate": 0.091,
+      "place_rate": 0.455
+    },
+    "巫顯東|鄭俊偉": {
+      "races": 76,
+      "win_rate": 0.0,
+      "place_rate": 0.053
+    },
+    "巴度|沈集成": {
+      "races": 52,
+      "win_rate": 0.038,
+      "place_rate": 0.212
+    },
+    "黎海榮|羅富全": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布文|伍鵬志": {
+      "races": 38,
+      "win_rate": 0.0,
+      "place_rate": 0.289
+    },
+    "班德禮|大衛希斯": {
+      "races": 149,
+      "win_rate": 0.087,
+      "place_rate": 0.248
+    },
+    "希威森|高伯新": {
+      "races": 8,
+      "win_rate": 0.125,
+      "place_rate": 0.5
+    },
+    "潘頓|黎昭昇": {
+      "races": 202,
+      "win_rate": 0.218,
+      "place_rate": 0.436
+    },
+    "布文|呂健威": {
+      "races": 57,
+      "win_rate": 0.175,
+      "place_rate": 0.509
+    },
+    "巴度|葉楚航": {
+      "races": 101,
+      "win_rate": 0.04,
+      "place_rate": 0.129
+    },
+    "鍾易禮|賀賢": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.25
+    },
+    "潘頓|鄭俊偉": {
+      "races": 34,
+      "win_rate": 0.176,
+      "place_rate": 0.441
+    },
+    "周俊樂|苗禮德": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "梁家俊|高伯新": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘明輝|徐雨石": {
+      "races": 46,
+      "win_rate": 0.022,
+      "place_rate": 0.196
+    },
+    "蘇兆輝|告東尼": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "班德禮|苗禮德": {
+      "races": 19,
+      "win_rate": 0.0,
+      "place_rate": 0.158
+    },
+    "賀銘年|蔡約翰": {
+      "races": 126,
+      "win_rate": 0.048,
+      "place_rate": 0.278
+    },
+    "班德禮|呂健威": {
+      "races": 36,
+      "win_rate": 0.194,
+      "place_rate": 0.306
+    },
+    "黃俊|黎昭昇": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "楊明綸|韋達": {
+      "races": 45,
+      "win_rate": 0.0,
+      "place_rate": 0.067
+    },
+    "潘頓|姚本輝": {
+      "races": 59,
+      "win_rate": 0.288,
+      "place_rate": 0.525
+    },
+    "巴度|蔡約翰": {
+      "races": 195,
+      "win_rate": 0.056,
+      "place_rate": 0.19
+    },
+    "班德禮|姚本輝": {
+      "races": 80,
+      "win_rate": 0.1,
+      "place_rate": 0.3
+    },
+    "布文|鄭俊偉": {
+      "races": 17,
+      "win_rate": 0.059,
+      "place_rate": 0.118
+    },
+    "周俊樂|呂健威": {
+      "races": 91,
+      "win_rate": 0.077,
+      "place_rate": 0.286
+    },
+    "田泰安|何良": {
+      "races": 23,
+      "win_rate": 0.0,
+      "place_rate": 0.348
+    },
+    "賀銘年|羅富全": {
+      "races": 22,
+      "win_rate": 0.0,
+      "place_rate": 0.182
+    },
+    "波健士|容天鵬": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "陳嘉熙|賀賢": {
+      "races": 19,
+      "win_rate": 0.0,
+      "place_rate": 0.211
+    },
+    "嘉里|丁冠豪": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "鍾易禮|韋達": {
+      "races": 31,
+      "win_rate": 0.097,
+      "place_rate": 0.355
+    },
+    "田泰安|大衛希斯": {
+      "races": 251,
+      "win_rate": 0.1,
+      "place_rate": 0.323
+    },
+    "田泰安|伍鵬志": {
+      "races": 216,
+      "win_rate": 0.097,
+      "place_rate": 0.306
+    },
+    "巴度|伍鵬志": {
+      "races": 145,
+      "win_rate": 0.083,
+      "place_rate": 0.207
+    },
+    "班德禮|蘇偉賢": {
+      "races": 99,
+      "win_rate": 0.111,
+      "place_rate": 0.313
+    },
+    "田泰安|葉楚航": {
+      "races": 84,
+      "win_rate": 0.06,
+      "place_rate": 0.179
+    },
+    "巴度|丁冠豪": {
+      "races": 27,
+      "win_rate": 0.074,
+      "place_rate": 0.222
+    },
+    "賀銘年|蘇偉賢": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.111
+    },
+    "何澤堯|葉楚航": {
+      "races": 36,
+      "win_rate": 0.111,
+      "place_rate": 0.25
+    },
+    "潘明輝|大衛希斯": {
+      "races": 25,
+      "win_rate": 0.0,
+      "place_rate": 0.16
+    },
+    "鍾易禮|鄭俊偉": {
+      "races": 25,
+      "win_rate": 0.08,
+      "place_rate": 0.24
+    },
+    "巴度|賀賢": {
+      "races": 165,
+      "win_rate": 0.042,
+      "place_rate": 0.236
+    },
+    "蘇兆輝|韋達": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.4
+    },
+    "巴度|羅富全": {
+      "races": 161,
+      "win_rate": 0.087,
+      "place_rate": 0.311
+    },
+    "巴度|蘇偉賢": {
+      "races": 58,
+      "win_rate": 0.086,
+      "place_rate": 0.31
+    },
+    "潘明輝|苗禮德": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黎海榮|蘇偉賢": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巴度|告東尼": {
+      "races": 130,
+      "win_rate": 0.054,
+      "place_rate": 0.246
+    },
+    "巴度|姚本輝": {
+      "races": 88,
+      "win_rate": 0.091,
+      "place_rate": 0.352
+    },
+    "陳嘉熙|蘇偉賢": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布文|蘇偉賢": {
+      "races": 24,
+      "win_rate": 0.0,
+      "place_rate": 0.167
+    },
+    "波健士|徐雨石": {
+      "races": 12,
+      "win_rate": 0.083,
+      "place_rate": 0.167
+    },
+    "巴度|大衛希斯": {
+      "races": 22,
+      "win_rate": 0.0,
+      "place_rate": 0.182
+    },
+    "波健士|方嘉柏": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "希威森|鄭俊偉": {
+      "races": 74,
+      "win_rate": 0.081,
+      "place_rate": 0.243
+    },
+    "賀銘年|容天鵬": {
+      "races": 32,
+      "win_rate": 0.0,
+      "place_rate": 0.125
+    },
+    "陳嘉熙|丁冠豪": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巫顯東|告東尼": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巴度|文家良": {
+      "races": 86,
+      "win_rate": 0.07,
+      "place_rate": 0.291
+    },
+    "周俊樂|黎昭昇": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.091
+    },
+    "波健士|蘇偉賢": {
+      "races": 14,
+      "win_rate": 0.0,
+      "place_rate": 0.286
+    },
+    "蘇兆輝|何良": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "周俊樂|大衛希斯": {
+      "races": 30,
+      "win_rate": 0.1,
+      "place_rate": 0.233
+    },
+    "周俊樂|羅富全": {
+      "races": 46,
+      "win_rate": 0.065,
+      "place_rate": 0.239
+    },
+    "賀銘年|方嘉柏": {
+      "races": 16,
+      "win_rate": 0.125,
+      "place_rate": 0.25
+    },
+    "巴度|韋達": {
+      "races": 46,
+      "win_rate": 0.043,
+      "place_rate": 0.239
+    },
+    "潘頓|蘇偉賢": {
+      "races": 115,
+      "win_rate": 0.13,
+      "place_rate": 0.461
+    },
+    "梁家俊|葉楚航": {
+      "races": 34,
+      "win_rate": 0.029,
+      "place_rate": 0.147
+    },
+    "何澤堯|鄭俊偉": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.273
+    },
+    "潘頓|高伯新": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.167
+    },
+    "陳嘉熙|沈集成": {
+      "races": 19,
+      "win_rate": 0.158,
+      "place_rate": 0.316
+    },
+    "潘頓|徐雨石": {
+      "races": 14,
+      "win_rate": 0.071,
+      "place_rate": 0.214
+    },
+    "賀銘年|鄭俊偉": {
+      "races": 65,
+      "win_rate": 0.062,
+      "place_rate": 0.215
+    },
+    "蘇兆輝|苗禮德": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.286
+    },
+    "田泰安|丁冠豪": {
+      "races": 29,
+      "win_rate": 0.034,
+      "place_rate": 0.207
+    },
+    "梁家俊|告東尼": {
+      "races": 13,
+      "win_rate": 0.0,
+      "place_rate": 0.308
+    },
+    "班德禮|羅富全": {
+      "races": 63,
+      "win_rate": 0.111,
+      "place_rate": 0.27
+    },
+    "班德禮|黎昭昇": {
+      "races": 42,
+      "win_rate": 0.0,
+      "place_rate": 0.19
+    },
+    "麥道朗|黎昭昇": {
+      "races": 16,
+      "win_rate": 0.25,
+      "place_rate": 0.438
+    },
+    "潘明輝|丁冠豪": {
+      "races": 40,
+      "win_rate": 0.025,
+      "place_rate": 0.15
+    },
+    "苗傑美|方嘉柏": {
+      "races": 2,
+      "win_rate": 0.5,
+      "place_rate": 0.5
+    },
+    "莫雅|蔡約翰": {
+      "races": 28,
+      "win_rate": 0.179,
+      "place_rate": 0.429
+    },
+    "田泰安|沈集成": {
+      "races": 65,
+      "win_rate": 0.138,
+      "place_rate": 0.308
+    },
+    "苗傑美|姚本輝": {
+      "races": 5,
+      "win_rate": 0.2,
+      "place_rate": 0.4
+    },
+    "麥道朗|羅富全": {
+      "races": 12,
+      "win_rate": 0.0,
+      "place_rate": 0.167
+    },
+    "嘉里|方嘉柏": {
+      "races": 35,
+      "win_rate": 0.057,
+      "place_rate": 0.086
+    },
+    "布文|姚本輝": {
+      "races": 77,
+      "win_rate": 0.234,
+      "place_rate": 0.506
+    },
+    "苗傑美|羅富全": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.667
+    },
+    "麥道朗|蔡約翰": {
+      "races": 41,
+      "win_rate": 0.195,
+      "place_rate": 0.512
+    },
+    "巴度|何良": {
+      "races": 9,
+      "win_rate": 0.111,
+      "place_rate": 0.222
+    },
+    "陳嘉熙|大衛希斯": {
+      "races": 11,
+      "win_rate": 0.091,
+      "place_rate": 0.091
+    },
+    "周俊樂|蘇偉賢": {
+      "races": 34,
+      "win_rate": 0.029,
+      "place_rate": 0.059
+    },
+    "布文|黎昭昇": {
+      "races": 71,
+      "win_rate": 0.099,
+      "place_rate": 0.38
+    },
+    "希威森|徐雨石": {
+      "races": 54,
+      "win_rate": 0.056,
+      "place_rate": 0.13
+    },
+    "蘇兆輝|賀賢": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "楊明綸|徐雨石": {
+      "races": 103,
+      "win_rate": 0.019,
+      "place_rate": 0.097
+    },
+    "潘頓|葉楚航": {
+      "races": 80,
+      "win_rate": 0.225,
+      "place_rate": 0.425
+    },
+    "嘉里|高伯新": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巫顯東|容天鵬": {
+      "races": 25,
+      "win_rate": 0.04,
+      "place_rate": 0.08
+    },
+    "黎海榮|徐雨石": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.273
+    },
+    "布文|葉楚航": {
+      "races": 51,
+      "win_rate": 0.137,
+      "place_rate": 0.373
+    },
+    "蔡明紹|告東尼": {
+      "races": 225,
+      "win_rate": 0.071,
+      "place_rate": 0.262
+    },
+    "黃俊|容天鵬": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "蔡明紹|羅富全": {
+      "races": 168,
+      "win_rate": 0.054,
+      "place_rate": 0.167
+    },
+    "潘明輝|葉楚航": {
+      "races": 88,
+      "win_rate": 0.023,
+      "place_rate": 0.136
+    },
+    "蘇兆輝|方嘉柏": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蔡明紹|蘇偉賢": {
+      "races": 201,
+      "win_rate": 0.045,
+      "place_rate": 0.209
+    },
+    "周俊樂|丁冠豪": {
+      "races": 40,
+      "win_rate": 0.175,
+      "place_rate": 0.325
+    },
+    "梁家俊|呂健威": {
+      "races": 21,
+      "win_rate": 0.0,
+      "place_rate": 0.143
+    },
+    "蔡明紹|高伯新": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.286
+    },
+    "周俊樂|徐雨石": {
+      "races": 28,
+      "win_rate": 0.036,
+      "place_rate": 0.214
+    },
+    "霍宏聲|姚本輝": {
+      "races": 61,
+      "win_rate": 0.131,
+      "place_rate": 0.197
+    },
+    "黃俊|方嘉柏": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "何澤堯|伍鵬志": {
+      "races": 111,
+      "win_rate": 0.117,
+      "place_rate": 0.306
+    },
+    "班德禮|賀賢": {
+      "races": 21,
+      "win_rate": 0.095,
+      "place_rate": 0.19
+    },
+    "蔡明紹|呂健威": {
+      "races": 33,
+      "win_rate": 0.061,
+      "place_rate": 0.182
+    },
+    "嘉里|韋達": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蔡明紹|賀賢": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蔡明紹|文家良": {
+      "races": 147,
+      "win_rate": 0.054,
+      "place_rate": 0.204
+    },
+    "巫顯東|苗禮德": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃俊|鄭俊偉": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.091
+    },
+    "蔡明紹|徐雨石": {
+      "races": 69,
+      "win_rate": 0.072,
+      "place_rate": 0.174
+    },
+    "何澤堯|徐雨石": {
+      "races": 22,
+      "win_rate": 0.045,
+      "place_rate": 0.227
+    },
+    "蔡明紹|姚本輝": {
+      "races": 65,
+      "win_rate": 0.046,
+      "place_rate": 0.215
+    },
+    "班德禮|高伯新": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蔡明紹|大衛希斯": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "梁家俊|鄭俊偉": {
+      "races": 127,
+      "win_rate": 0.094,
+      "place_rate": 0.244
+    },
+    "潘明輝|容天鵬": {
+      "races": 12,
+      "win_rate": 0.0,
+      "place_rate": 0.083
+    },
+    "蔡明紹|何良": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "周俊樂|告東尼": {
+      "races": 29,
+      "win_rate": 0.103,
+      "place_rate": 0.379
+    },
+    "蔡明紹|苗禮德": {
+      "races": 9,
+      "win_rate": 0.111,
+      "place_rate": 0.111
+    },
+    "波健士|伍鵬志": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "梁家俊|蔡約翰": {
+      "races": 15,
+      "win_rate": 0.0,
+      "place_rate": 0.133
+    },
+    "黃俊|大衛希斯": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "周俊樂|葉楚航": {
+      "races": 114,
+      "win_rate": 0.053,
+      "place_rate": 0.114
+    },
+    "鍾易禮|黎昭昇": {
+      "races": 34,
+      "win_rate": 0.0,
+      "place_rate": 0.088
+    },
+    "蔡明紹|韋達": {
+      "races": 90,
+      "win_rate": 0.033,
+      "place_rate": 0.178
+    },
+    "鍾易禮|蘇偉賢": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "蘇兆輝|徐雨石": {
+      "races": 9,
+      "win_rate": 0.111,
+      "place_rate": 0.444
+    },
+    "蔡明紹|葉楚航": {
+      "races": 101,
+      "win_rate": 0.05,
+      "place_rate": 0.198
+    },
+    "蔡明紹|方嘉柏": {
+      "races": 36,
+      "win_rate": 0.0,
+      "place_rate": 0.111
+    },
+    "田泰安|呂健威": {
+      "races": 37,
+      "win_rate": 0.054,
+      "place_rate": 0.324
+    },
+    "班德禮|文家良": {
+      "races": 15,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "賀銘年|賀賢": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.222
+    },
+    "楊明綸|伍鵬志": {
+      "races": 34,
+      "win_rate": 0.059,
+      "place_rate": 0.235
+    },
+    "蔡明紹|鄭俊偉": {
+      "races": 64,
+      "win_rate": 0.031,
+      "place_rate": 0.203
+    },
+    "陳嘉熙|告東尼": {
+      "races": 8,
+      "win_rate": 0.125,
+      "place_rate": 0.5
+    },
+    "班德禮|何良": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蔡明紹|伍鵬志": {
+      "races": 46,
+      "win_rate": 0.043,
+      "place_rate": 0.348
+    },
+    "班德禮|蔡約翰": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃皓楠|羅富全": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "馬雅|韋達": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘明輝|方嘉柏": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蔡明紹|容天鵬": {
+      "races": 26,
+      "win_rate": 0.0,
+      "place_rate": 0.115
+    },
+    "黃皓楠|鄭俊偉": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蔡明紹|丁冠豪": {
+      "races": 28,
+      "win_rate": 0.036,
+      "place_rate": 0.179
+    },
+    "希威森|告東尼": {
+      "races": 24,
+      "win_rate": 0.042,
+      "place_rate": 0.25
+    },
+    "潘明輝|蔡約翰": {
+      "races": 25,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "薛恩|賀賢": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.667
+    },
+    "蘇兆輝|蘇偉賢": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "連達文|姚本輝": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "鍾易禮|沈集成": {
+      "races": 91,
+      "win_rate": 0.055,
+      "place_rate": 0.176
+    },
+    "莫雅|伍鵬志": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "薛恩|方嘉柏": {
+      "races": 15,
+      "win_rate": 0.133,
+      "place_rate": 0.267
+    },
+    "麥道朗|沈集成": {
+      "races": 67,
+      "win_rate": 0.239,
+      "place_rate": 0.388
+    },
+    "霍宏聲|大衛希斯": {
+      "races": 86,
+      "win_rate": 0.081,
+      "place_rate": 0.186
+    },
+    "薛恩|大衛希斯": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.286
+    },
+    "連達文|蔡約翰": {
+      "races": 2,
+      "win_rate": 0.5,
+      "place_rate": 0.5
+    },
+    "周俊樂|姚本輝": {
+      "races": 67,
+      "win_rate": 0.134,
+      "place_rate": 0.448
+    },
+    "莫雅|蘇偉賢": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥道朗|文家良": {
+      "races": 6,
+      "win_rate": 0.333,
+      "place_rate": 0.5
+    },
+    "麥道朗|告東尼": {
+      "races": 17,
+      "win_rate": 0.059,
+      "place_rate": 0.412
+    },
+    "莫雅|羅富全": {
+      "races": 3,
+      "win_rate": 0.333,
+      "place_rate": 0.333
+    },
+    "麥道朗|賀賢": {
+      "races": 16,
+      "win_rate": 0.0,
+      "place_rate": 0.25
+    },
+    "田泰安|賀賢": {
+      "races": 117,
+      "win_rate": 0.068,
+      "place_rate": 0.248
+    },
+    "潘頓|韋達": {
+      "races": 47,
+      "win_rate": 0.234,
+      "place_rate": 0.596
+    },
+    "蔡明紹|黎昭昇": {
+      "races": 50,
+      "win_rate": 0.02,
+      "place_rate": 0.16
+    },
+    "黎海榮|何良": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "希威森|何良": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巴度|呂健威": {
+      "races": 24,
+      "win_rate": 0.0,
+      "place_rate": 0.083
+    },
+    "霍宏聲|容天鵬": {
+      "races": 44,
+      "win_rate": 0.136,
+      "place_rate": 0.25
+    },
+    "霍宏聲|羅富全": {
+      "races": 73,
+      "win_rate": 0.068,
+      "place_rate": 0.164
+    },
+    "嘉里|羅富全": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "田泰安|高伯新": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "何澤堯|丁冠豪": {
+      "races": 15,
+      "win_rate": 0.133,
+      "place_rate": 0.2
+    },
+    "賀銘年|何良": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "梁家俊|苗禮德": {
+      "races": 12,
+      "win_rate": 0.083,
+      "place_rate": 0.167
+    },
+    "波健士|沈集成": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巫顯東|呂健威": {
+      "races": 47,
+      "win_rate": 0.064,
+      "place_rate": 0.191
+    },
+    "布文|丁冠豪": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.222
+    },
+    "賀銘年|沈集成": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "梁家俊|賀賢": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "霍宏聲|伍鵬志": {
+      "races": 81,
+      "win_rate": 0.049,
+      "place_rate": 0.148
+    },
+    "嘉里|苗禮德": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘明輝|鄭俊偉": {
+      "races": 82,
+      "win_rate": 0.085,
+      "place_rate": 0.171
+    },
+    "霍宏聲|呂健威": {
+      "races": 68,
+      "win_rate": 0.088,
+      "place_rate": 0.368
+    },
+    "巫顯東|丁冠豪": {
+      "races": 22,
+      "win_rate": 0.0,
+      "place_rate": 0.091
+    },
+    "莫雷拉|方嘉柏": {
+      "races": 177,
+      "win_rate": 0.164,
+      "place_rate": 0.305
+    },
+    "馬昆|伍鵬志": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "馬昆|姚本輝": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "馬昆|韋達": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "莫雷拉|羅富全": {
+      "races": 9,
+      "win_rate": 0.222,
+      "place_rate": 0.333
+    },
+    "馬昆|郗國思": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "麥道朗|大衛希斯": {
+      "races": 22,
+      "win_rate": 0.136,
+      "place_rate": 0.273
+    },
+    "艾道拿|姚本輝": {
+      "races": 52,
+      "win_rate": 0.019,
+      "place_rate": 0.212
+    },
+    "艾道拿|方嘉柏": {
+      "races": 55,
+      "win_rate": 0.036,
+      "place_rate": 0.273
+    },
+    "黃智弘|方嘉柏": {
+      "races": 306,
+      "win_rate": 0.121,
+      "place_rate": 0.268
+    },
+    "艾道拿|蘇偉賢": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "梁家俊|沈集成": {
+      "races": 46,
+      "win_rate": 0.065,
+      "place_rate": 0.174
+    },
+    "艾道拿|徐雨石": {
+      "races": 17,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃俊|丁冠豪": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "陳嘉熙|伍鵬志": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "艾道拿|容天鵬": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.286
+    },
+    "艾道拿|呂健威": {
+      "races": 18,
+      "win_rate": 0.056,
+      "place_rate": 0.333
+    },
+    "黃智弘|大衛希斯": {
+      "races": 87,
+      "win_rate": 0.069,
+      "place_rate": 0.299
+    },
+    "黃智弘|伍鵬志": {
+      "races": 41,
+      "win_rate": 0.049,
+      "place_rate": 0.171
+    },
+    "班德禮|鄭俊偉": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.3
+    },
+    "艾道拿|賀賢": {
+      "races": 126,
+      "win_rate": 0.071,
+      "place_rate": 0.183
+    },
+    "艾道拿|黎昭昇": {
+      "races": 127,
+      "win_rate": 0.031,
+      "place_rate": 0.189
+    },
+    "艾道拿|蔡約翰": {
+      "races": 361,
+      "win_rate": 0.094,
+      "place_rate": 0.31
+    },
+    "艾道拿|鄭俊偉": {
+      "races": 24,
+      "win_rate": 0.042,
+      "place_rate": 0.208
+    },
+    "潘明輝|姚本輝": {
+      "races": 207,
+      "win_rate": 0.087,
+      "place_rate": 0.222
+    },
+    "戴文高|大衛希斯": {
+      "races": 16,
+      "win_rate": 0.062,
+      "place_rate": 0.25
+    },
+    "楊明綸|葉楚航": {
+      "races": 18,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "艾道拿|告東尼": {
+      "races": 229,
+      "win_rate": 0.074,
+      "place_rate": 0.223
+    },
+    "希威森|丁冠豪": {
+      "races": 11,
+      "win_rate": 0.091,
+      "place_rate": 0.364
+    },
+    "艾道拿|大衛希斯": {
+      "races": 110,
+      "win_rate": 0.118,
+      "place_rate": 0.318
+    },
+    "黃智弘|呂健威": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.143
+    },
+    "戴文高|賀賢": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃智弘|葉楚航": {
+      "races": 52,
+      "win_rate": 0.058,
+      "place_rate": 0.192
+    },
+    "戴文高|苗禮德": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "戴文高|伍鵬志": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.4
+    },
+    "希威森|方嘉柏": {
+      "races": 37,
+      "win_rate": 0.027,
+      "place_rate": 0.297
+    },
+    "戴文高|沈集成": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "戴文高|蔡約翰": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "艾道拿|丁冠豪": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "艾道拿|沈集成": {
+      "races": 54,
+      "win_rate": 0.056,
+      "place_rate": 0.204
+    },
+    "戴文高|葉楚航": {
+      "races": 7,
+      "win_rate": 0.143,
+      "place_rate": 0.143
+    },
+    "霍宏聲|沈集成": {
+      "races": 38,
+      "win_rate": 0.0,
+      "place_rate": 0.053
+    },
+    "戴文高|何良": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "艾道拿|文家良": {
+      "races": 53,
+      "win_rate": 0.075,
+      "place_rate": 0.302
+    },
+    "黃智弘|姚本輝": {
+      "races": 49,
+      "win_rate": 0.041,
+      "place_rate": 0.163
+    },
+    "何澤堯|蔡約翰": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "戴文高|容天鵬": {
+      "races": 9,
+      "win_rate": 0.111,
+      "place_rate": 0.111
+    },
+    "戴文高|韋達": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "艾道拿|韋達": {
+      "races": 54,
+      "win_rate": 0.019,
+      "place_rate": 0.167
+    },
+    "楊明綸|黎昭昇": {
+      "races": 58,
+      "win_rate": 0.017,
+      "place_rate": 0.103
+    },
+    "戴文高|告東尼": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.125
+    },
+    "戴文高|鄭俊偉": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "戴文高|文家良": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "戴文高|羅富全": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃智弘|容天鵬": {
+      "races": 9,
+      "win_rate": 0.222,
+      "place_rate": 0.444
+    },
+    "楊明綸|姚本輝": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.143
+    },
+    "戴文高|呂健威": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "楊明綸|告東尼": {
+      "races": 55,
+      "win_rate": 0.127,
+      "place_rate": 0.218
+    },
+    "戴文高|姚本輝": {
+      "races": 7,
+      "win_rate": 0.143,
+      "place_rate": 0.286
+    },
+    "陳嘉熙|何良": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃智弘|韋達": {
+      "races": 18,
+      "win_rate": 0.167,
+      "place_rate": 0.389
+    },
+    "黃智弘|鄭俊偉": {
+      "races": 17,
+      "win_rate": 0.059,
+      "place_rate": 0.059
+    },
+    "黃智弘|沈集成": {
+      "races": 82,
+      "win_rate": 0.085,
+      "place_rate": 0.232
+    },
+    "黃智弘|丁冠豪": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.125
+    },
+    "戴文高|丁冠豪": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蔡明紹|沈集成": {
+      "races": 12,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃智弘|賀賢": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.25
+    },
+    "黎海榮|鄭俊偉": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "楊明綸|羅富全": {
+      "races": 36,
+      "win_rate": 0.083,
+      "place_rate": 0.194
+    },
+    "鍾易禮|容天鵬": {
+      "races": 13,
+      "win_rate": 0.0,
+      "place_rate": 0.077
+    },
+    "戴文高|黎昭昇": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黎海榮|呂健威": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "班德禮|沈集成": {
+      "races": 80,
+      "win_rate": 0.062,
+      "place_rate": 0.15
+    },
+    "楊明綸|蘇偉賢": {
+      "races": 164,
+      "win_rate": 0.073,
+      "place_rate": 0.195
+    },
+    "梁家俊|韋達": {
+      "races": 18,
+      "win_rate": 0.0,
+      "place_rate": 0.056
+    },
+    "艾兆禮|羅富全": {
+      "races": 87,
+      "win_rate": 0.115,
+      "place_rate": 0.23
+    },
+    "董明朗|方嘉柏": {
+      "races": 35,
+      "win_rate": 0.114,
+      "place_rate": 0.229
+    },
+    "艾兆禮|姚本輝": {
+      "races": 137,
+      "win_rate": 0.109,
+      "place_rate": 0.358
+    },
+    "董明朗|賀賢": {
+      "races": 68,
+      "win_rate": 0.044,
+      "place_rate": 0.206
+    },
+    "艾兆禮|告東尼": {
+      "races": 53,
+      "win_rate": 0.075,
+      "place_rate": 0.358
+    },
+    "董明朗|姚本輝": {
+      "races": 32,
+      "win_rate": 0.0,
+      "place_rate": 0.156
+    },
+    "艾兆禮|蘇偉賢": {
+      "races": 85,
+      "win_rate": 0.059,
+      "place_rate": 0.176
+    },
+    "董明朗|韋達": {
+      "races": 77,
+      "win_rate": 0.039,
+      "place_rate": 0.182
+    },
+    "艾兆禮|韋達": {
+      "races": 59,
+      "win_rate": 0.017,
+      "place_rate": 0.102
+    },
+    "艾兆禮|大衛希斯": {
+      "races": 70,
+      "win_rate": 0.043,
+      "place_rate": 0.286
+    },
+    "希威森|廖康銘": {
+      "races": 201,
+      "win_rate": 0.095,
+      "place_rate": 0.244
+    },
+    "霍宏聲|廖康銘": {
+      "races": 333,
+      "win_rate": 0.09,
+      "place_rate": 0.288
+    },
+    "梁家俊|巫偉傑": {
+      "races": 211,
+      "win_rate": 0.109,
+      "place_rate": 0.246
+    },
+    "艾兆禮|鄭俊偉": {
+      "races": 43,
+      "win_rate": 0.047,
+      "place_rate": 0.14
+    },
+    "巴度|廖康銘": {
+      "races": 107,
+      "win_rate": 0.121,
+      "place_rate": 0.336
+    },
+    "董明朗|呂健威": {
+      "races": 65,
+      "win_rate": 0.031,
+      "place_rate": 0.231
+    },
+    "艾兆禮|徐雨石": {
+      "races": 12,
+      "win_rate": 0.083,
+      "place_rate": 0.25
+    },
+    "梁家俊|廖康銘": {
+      "races": 16,
+      "win_rate": 0.0,
+      "place_rate": 0.125
+    },
+    "艾兆禮|方嘉柏": {
+      "races": 29,
+      "win_rate": 0.069,
+      "place_rate": 0.241
+    },
+    "布文|廖康銘": {
+      "races": 54,
+      "win_rate": 0.167,
+      "place_rate": 0.315
+    },
+    "艾兆禮|黎昭昇": {
+      "races": 88,
+      "win_rate": 0.045,
+      "place_rate": 0.148
+    },
+    "艾兆禮|葉楚航": {
+      "races": 69,
+      "win_rate": 0.087,
+      "place_rate": 0.217
+    },
+    "潘頓|廖康銘": {
+      "races": 73,
+      "win_rate": 0.26,
+      "place_rate": 0.507
+    },
+    "潘頓|巫偉傑": {
+      "races": 41,
+      "win_rate": 0.073,
+      "place_rate": 0.512
+    },
+    "董明朗|鄭俊偉": {
+      "races": 45,
+      "win_rate": 0.044,
+      "place_rate": 0.267
+    },
+    "鍾易禮|巫偉傑": {
+      "races": 48,
+      "win_rate": 0.021,
+      "place_rate": 0.146
+    },
+    "董明朗|黎昭昇": {
+      "races": 35,
+      "win_rate": 0.0,
+      "place_rate": 0.143
+    },
+    "布文|巫偉傑": {
+      "races": 39,
+      "win_rate": 0.077,
+      "place_rate": 0.333
+    },
+    "賀銘年|廖康銘": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "賀銘年|巫偉傑": {
+      "races": 36,
+      "win_rate": 0.083,
+      "place_rate": 0.25
+    },
+    "蔡明紹|廖康銘": {
+      "races": 81,
+      "win_rate": 0.074,
+      "place_rate": 0.296
+    },
+    "董明朗|伍鵬志": {
+      "races": 15,
+      "win_rate": 0.0,
+      "place_rate": 0.267
+    },
+    "希威森|文家良": {
+      "races": 21,
+      "win_rate": 0.143,
+      "place_rate": 0.286
+    },
+    "巴度|巫偉傑": {
+      "races": 52,
+      "win_rate": 0.058,
+      "place_rate": 0.288
+    },
+    "田泰安|巫偉傑": {
+      "races": 84,
+      "win_rate": 0.131,
+      "place_rate": 0.321
+    },
+    "艾道拿|廖康銘": {
+      "races": 45,
+      "win_rate": 0.067,
+      "place_rate": 0.222
+    },
+    "霍宏聲|巫偉傑": {
+      "races": 24,
+      "win_rate": 0.125,
+      "place_rate": 0.208
+    },
+    "艾兆禮|廖康銘": {
+      "races": 104,
+      "win_rate": 0.125,
+      "place_rate": 0.317
+    },
+    "艾兆禮|伍鵬志": {
+      "races": 241,
+      "win_rate": 0.133,
+      "place_rate": 0.253
+    },
+    "蔡明紹|巫偉傑": {
+      "races": 278,
+      "win_rate": 0.058,
+      "place_rate": 0.255
+    },
+    "董明朗|葉楚航": {
+      "races": 21,
+      "win_rate": 0.0,
+      "place_rate": 0.048
+    },
+    "艾兆禮|蔡約翰": {
+      "races": 265,
+      "win_rate": 0.113,
+      "place_rate": 0.306
+    },
+    "董明朗|容天鵬": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "艾兆禮|沈集成": {
+      "races": 42,
+      "win_rate": 0.119,
+      "place_rate": 0.286
+    },
+    "董明朗|大衛希斯": {
+      "races": 18,
+      "win_rate": 0.056,
+      "place_rate": 0.056
+    },
+    "鍾易禮|廖康銘": {
+      "races": 20,
+      "win_rate": 0.0,
+      "place_rate": 0.05
+    },
+    "楊明綸|巫偉傑": {
+      "races": 26,
+      "win_rate": 0.0,
+      "place_rate": 0.038
+    },
+    "希威森|羅富全": {
+      "races": 32,
+      "win_rate": 0.031,
+      "place_rate": 0.219
+    },
+    "董明朗|告東尼": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "董明朗|蘇偉賢": {
+      "races": 162,
+      "win_rate": 0.08,
+      "place_rate": 0.185
+    },
+    "董明朗|徐雨石": {
+      "races": 20,
+      "win_rate": 0.0,
+      "place_rate": 0.15
+    },
+    "董明朗|文家良": {
+      "races": 16,
+      "win_rate": 0.0,
+      "place_rate": 0.062
+    },
+    "艾兆禮|呂健威": {
+      "races": 79,
+      "win_rate": 0.076,
+      "place_rate": 0.253
+    },
+    "艾兆禮|丁冠豪": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.167
+    },
+    "巴度|徐雨石": {
+      "races": 42,
+      "win_rate": 0.071,
+      "place_rate": 0.262
+    },
+    "艾兆禮|文家良": {
+      "races": 51,
+      "win_rate": 0.137,
+      "place_rate": 0.294
+    },
+    "艾道拿|葉楚航": {
+      "races": 39,
+      "win_rate": 0.0,
+      "place_rate": 0.154
+    },
+    "霍宏聲|葉楚航": {
+      "races": 22,
+      "win_rate": 0.045,
+      "place_rate": 0.091
+    },
+    "艾兆禮|賀賢": {
+      "races": 68,
+      "win_rate": 0.162,
+      "place_rate": 0.368
+    },
+    "艾道拿|巫偉傑": {
+      "races": 23,
+      "win_rate": 0.0,
+      "place_rate": 0.087
+    },
+    "陳嘉熙|巫偉傑": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃智弘|文家良": {
+      "races": 37,
+      "win_rate": 0.027,
+      "place_rate": 0.216
+    },
+    "巫顯東|羅富全": {
+      "races": 19,
+      "win_rate": 0.105,
+      "place_rate": 0.105
+    },
+    "嘉里|廖康銘": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "董明朗|廖康銘": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃智弘|徐雨石": {
+      "races": 32,
+      "win_rate": 0.094,
+      "place_rate": 0.281
+    },
+    "楊明綸|廖康銘": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥道朗|姚本輝": {
+      "races": 30,
+      "win_rate": 0.333,
+      "place_rate": 0.533
+    },
+    "楊明綸|沈集成": {
+      "races": 25,
+      "win_rate": 0.08,
+      "place_rate": 0.2
+    },
+    "麥道朗|蘇偉賢": {
+      "races": 18,
+      "win_rate": 0.056,
+      "place_rate": 0.333
+    },
+    "麥道朗|方嘉柏": {
+      "races": 13,
+      "win_rate": 0.077,
+      "place_rate": 0.462
+    },
+    "麥道朗|巫偉傑": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "巴米高|姚本輝": {
+      "races": 7,
+      "win_rate": 0.143,
+      "place_rate": 0.143
+    },
+    "紀仁安|費伯華": {
+      "races": 3,
+      "win_rate": 0.667,
+      "place_rate": 1.0
+    },
+    "莫雅|岳伯仁": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "紀仁安|告東尼": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "莫雷拉|池江泰壽": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "川田將雅|中內田充正": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "蘇銘倫|告東尼": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "莫雷拉|堀宣行": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 1.0
+    },
+    "巴米高|韋達": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥道朗|葉楚航": {
+      "races": 9,
+      "win_rate": 0.111,
+      "place_rate": 0.667
+    },
+    "周俊樂|巫偉傑": {
+      "races": 110,
+      "win_rate": 0.118,
+      "place_rate": 0.255
+    },
+    "楊明綸|賀賢": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥道朗|廖康銘": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "巫顯東|巫偉傑": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥道朗|呂健威": {
+      "races": 6,
+      "win_rate": 0.5,
+      "place_rate": 0.667
+    },
+    "艾道拿|羅富全": {
+      "races": 15,
+      "win_rate": 0.0,
+      "place_rate": 0.133
+    },
+    "黃智弘|蘇偉賢": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "艾兆禮|巫偉傑": {
+      "races": 40,
+      "win_rate": 0.1,
+      "place_rate": 0.2
+    },
+    "董明朗|丁冠豪": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃智弘|羅富全": {
+      "races": 16,
+      "win_rate": 0.0,
+      "place_rate": 0.125
+    },
+    "麥道朗|鄭俊偉": {
+      "races": 5,
+      "win_rate": 0.2,
+      "place_rate": 0.8
+    },
+    "何澤堯|巫偉傑": {
+      "races": 26,
+      "win_rate": 0.115,
+      "place_rate": 0.346
+    },
+    "田泰安|廖康銘": {
+      "races": 26,
+      "win_rate": 0.154,
+      "place_rate": 0.385
+    },
+    "麥道朗|韋達": {
+      "races": 2,
+      "win_rate": 0.5,
+      "place_rate": 0.5
+    },
+    "巴度|鄭俊偉": {
+      "races": 15,
+      "win_rate": 0.267,
+      "place_rate": 0.533
+    },
+    "周俊樂|韋達": {
+      "races": 18,
+      "win_rate": 0.0,
+      "place_rate": 0.278
+    },
+    "潘明輝|巫偉傑": {
+      "races": 76,
+      "win_rate": 0.105,
+      "place_rate": 0.224
+    },
+    "董明朗|羅富全": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "董明朗|沈集成": {
+      "races": 13,
+      "win_rate": 0.077,
+      "place_rate": 0.154
+    },
+    "陳嘉熙|黎昭昇": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巫顯東|文家良": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巫顯東|黎昭昇": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.167
+    },
+    "班德禮|廖康銘": {
+      "races": 42,
+      "win_rate": 0.119,
+      "place_rate": 0.333
+    },
+    "董明朗|巫偉傑": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "希威森|巫偉傑": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.182
+    },
+    "麥道朗|容天鵬": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "苗傑美|呂健威": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "苗傑美|大衛希斯": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃智弘|巫偉傑": {
+      "races": 14,
+      "win_rate": 0.071,
+      "place_rate": 0.357
+    },
+    "苗傑美|伍鵬志": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巴米高|伍鵬志": {
+      "races": 5,
+      "win_rate": 0.2,
+      "place_rate": 0.2
+    },
+    "巴米高|呂健威": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.25
+    },
+    "巴米高|蔡約翰": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "巫顯東|蔡約翰": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "湯普新|葉楚航": {
+      "races": 38,
+      "win_rate": 0.026,
+      "place_rate": 0.053
+    },
+    "湯普新|巫偉傑": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "湯普新|姚本輝": {
+      "races": 24,
+      "win_rate": 0.0,
+      "place_rate": 0.125
+    },
+    "湯普新|文家良": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "湯普新|廖康銘": {
+      "races": 41,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "湯普新|韋達": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "湯普新|蘇偉賢": {
+      "races": 27,
+      "win_rate": 0.037,
+      "place_rate": 0.074
+    },
+    "湯普新|徐雨石": {
+      "races": 19,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃智弘|黎昭昇": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "湯普新|羅富全": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "賀銘年|大衛希斯": {
+      "races": 9,
+      "win_rate": 0.111,
+      "place_rate": 0.111
+    },
+    "湯普新|呂健威": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "湯普新|伍鵬志": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "湯普新|告東尼": {
+      "races": 18,
+      "win_rate": 0.111,
+      "place_rate": 0.222
+    },
+    "湯普新|沈集成": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巫顯東|蘇偉賢": {
+      "races": 24,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "湯普新|蔡約翰": {
+      "races": 33,
+      "win_rate": 0.03,
+      "place_rate": 0.152
+    },
+    "巫顯東|大衛希斯": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "陳嘉熙|容天鵬": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "湯普新|黎昭昇": {
+      "races": 75,
+      "win_rate": 0.04,
+      "place_rate": 0.213
+    },
+    "湯普新|賀賢": {
+      "races": 17,
+      "win_rate": 0.0,
+      "place_rate": 0.059
+    },
+    "湯普新|方嘉柏": {
+      "races": 23,
+      "win_rate": 0.043,
+      "place_rate": 0.087
+    },
+    "艾道拿|伍鵬志": {
+      "races": 34,
+      "win_rate": 0.029,
+      "place_rate": 0.118
+    },
+    "黃智弘|廖康銘": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "湯普新|大衛希斯": {
+      "races": 93,
+      "win_rate": 0.0,
+      "place_rate": 0.108
+    },
+    "湯普新|容天鵬": {
+      "races": 38,
+      "win_rate": 0.026,
+      "place_rate": 0.158
+    },
+    "湯普新|丁冠豪": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "湯普新|鄭俊偉": {
+      "races": 71,
+      "win_rate": 0.085,
+      "place_rate": 0.225
+    },
+    "薛恩|伍鵬志": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "連達文|堀宣行": {
+      "races": 2,
+      "win_rate": 0.5,
+      "place_rate": 0.5
+    },
+    "班德禮|巫偉傑": {
+      "races": 53,
+      "win_rate": 0.094,
+      "place_rate": 0.226
+    },
+    "陳嘉熙|徐雨石": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃寶妮|賀賢": {
+      "races": 63,
+      "win_rate": 0.048,
+      "place_rate": 0.222
+    },
+    "黃寶妮|葉楚航": {
+      "races": 29,
+      "win_rate": 0.0,
+      "place_rate": 0.103
+    },
+    "黃寶妮|文家良": {
+      "races": 113,
+      "win_rate": 0.115,
+      "place_rate": 0.239
+    },
+    "黃寶妮|沈集成": {
+      "races": 22,
+      "win_rate": 0.136,
+      "place_rate": 0.182
+    },
+    "黃寶妮|姚本輝": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃寶妮|羅富全": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.273
+    },
+    "黃寶妮|韋達": {
+      "races": 24,
+      "win_rate": 0.125,
+      "place_rate": 0.25
+    },
+    "黃智弘|告東尼": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃寶妮|伍鵬志": {
+      "races": 37,
+      "win_rate": 0.027,
+      "place_rate": 0.081
+    },
+    "艾兆禮|游達榮": {
+      "races": 86,
+      "win_rate": 0.035,
+      "place_rate": 0.186
+    },
+    "田泰安|游達榮": {
+      "races": 89,
+      "win_rate": 0.056,
+      "place_rate": 0.27
+    },
+    "黃寶妮|徐雨石": {
+      "races": 18,
+      "win_rate": 0.056,
+      "place_rate": 0.056
+    },
+    "何澤堯|游達榮": {
+      "races": 16,
+      "win_rate": 0.0,
+      "place_rate": 0.312
+    },
+    "潘頓|游達榮": {
+      "races": 45,
+      "win_rate": 0.2,
+      "place_rate": 0.489
+    },
+    "布文|游達榮": {
+      "races": 50,
+      "win_rate": 0.1,
+      "place_rate": 0.24
+    },
+    "黃寶妮|大衛希斯": {
+      "races": 30,
+      "win_rate": 0.033,
+      "place_rate": 0.167
+    },
+    "潘明輝|廖康銘": {
+      "races": 30,
+      "win_rate": 0.133,
+      "place_rate": 0.267
+    },
+    "黃寶妮|鄭俊偉": {
+      "races": 18,
+      "win_rate": 0.0,
+      "place_rate": 0.056
+    },
+    "周俊樂|游達榮": {
+      "races": 61,
+      "win_rate": 0.164,
+      "place_rate": 0.361
+    },
+    "蔡明紹|游達榮": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "何澤堯|文家良": {
+      "races": 85,
+      "win_rate": 0.071,
+      "place_rate": 0.235
+    },
+    "潘明輝|游達榮": {
+      "races": 36,
+      "win_rate": 0.083,
+      "place_rate": 0.333
+    },
+    "湯普新|游達榮": {
+      "races": 13,
+      "win_rate": 0.077,
+      "place_rate": 0.154
+    },
+    "班德禮|游達榮": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.111
+    },
+    "黃寶妮|容天鵬": {
+      "races": 5,
+      "win_rate": 0.4,
+      "place_rate": 0.4
+    },
+    "霍宏聲|游達榮": {
+      "races": 89,
+      "win_rate": 0.101,
+      "place_rate": 0.202
+    },
+    "貝知仁|伍鵬志": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "貝知仁|葉楚航": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.222
+    },
+    "貝知仁|韋達": {
+      "races": 23,
+      "win_rate": 0.0,
+      "place_rate": 0.13
+    },
+    "貝知仁|容天鵬": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "艾道拿|游達榮": {
+      "races": 33,
+      "win_rate": 0.091,
+      "place_rate": 0.273
+    },
+    "杜苑欣|葉楚航": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.143
+    },
+    "杜苑欣|韋達": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "杜苑欣|姚本輝": {
+      "races": 9,
+      "win_rate": 0.111,
+      "place_rate": 0.222
+    },
+    "杜苑欣|賀賢": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "簡國能|巫偉傑": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "川田將雅|賀賢": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "杜苑欣|黎昭昇": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "杜苑欣|大衛希斯": {
+      "races": 10,
+      "win_rate": 0.1,
+      "place_rate": 0.2
+    },
+    "金美琪|大衛希斯": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "莫雅|方嘉柏": {
+      "races": 4,
+      "win_rate": 0.25,
+      "place_rate": 0.75
+    },
+    "莫雅|姚本輝": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "麥道朗|伍鵬志": {
+      "races": 15,
+      "win_rate": 0.133,
+      "place_rate": 0.267
+    },
+    "貝知仁|徐雨石": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.25
+    },
+    "貝知仁|沈集成": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.25
+    },
+    "楊明綸|游達榮": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "貝知仁|姚本輝": {
+      "races": 8,
+      "win_rate": 0.125,
+      "place_rate": 0.25
+    },
+    "貝知仁|大衛希斯": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥道朗|游達榮": {
+      "races": 10,
+      "win_rate": 0.3,
+      "place_rate": 0.6
+    },
+    "梁家俊|方嘉柏": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巴度|游達榮": {
+      "races": 19,
+      "win_rate": 0.158,
+      "place_rate": 0.263
+    },
+    "黃寶妮|巫偉傑": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "貝知仁|賀賢": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "貝知仁|蔡約翰": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "貝知仁|羅富全": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃寶妮|廖康銘": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "貝知仁|呂健威": {
+      "races": 12,
+      "win_rate": 0.083,
+      "place_rate": 0.25
+    },
+    "艾兆禮|容天鵬": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "巫顯東|沈集成": {
+      "races": 48,
+      "win_rate": 0.042,
+      "place_rate": 0.125
+    },
+    "希威森|游達榮": {
+      "races": 30,
+      "win_rate": 0.033,
+      "place_rate": 0.167
+    },
+    "黃寶妮|游達榮": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "貝知仁|游達榮": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "貝知仁|告東尼": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "貝知仁|文家良": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "董明朗|游達榮": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "韋紀力|巫偉傑": {
+      "races": 7,
+      "win_rate": 0.286,
+      "place_rate": 0.429
+    },
+    "韋紀力|大衛希斯": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.143
+    },
+    "梁家俊|游達榮": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "薛恩|黎昭昇": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蘇銘倫|葉楚航": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.143
+    },
+    "薛恩|呂健威": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "黃寶妮|呂健威": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.143
+    },
+    "杜苑欣|徐雨石": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "奧爾民|呂健威": {
+      "races": 43,
+      "win_rate": 0.093,
+      "place_rate": 0.302
+    },
+    "杜苑欣|沈集成": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "杜苑欣|巫偉傑": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.25
+    },
+    "金誠剛|呂健威": {
+      "races": 17,
+      "win_rate": 0.0,
+      "place_rate": 0.059
+    },
+    "馬昆|大衛希斯": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "馬昆|呂健威": {
+      "races": 2,
+      "win_rate": 0.5,
+      "place_rate": 0.5
+    },
+    "金誠剛|丁冠豪": {
+      "races": 69,
+      "win_rate": 0.043,
+      "place_rate": 0.362
+    },
+    "薛恩|巫偉傑": {
+      "races": 2,
+      "win_rate": 0.5,
+      "place_rate": 0.5
+    },
+    "金誠剛|姚本輝": {
+      "races": 66,
+      "win_rate": 0.091,
+      "place_rate": 0.394
+    },
+    "奧爾民|羅富全": {
+      "races": 16,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥當能|容天鵬": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥當能|蘇偉賢": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "奧爾民|賀賢": {
+      "races": 100,
+      "win_rate": 0.07,
+      "place_rate": 0.28
+    },
+    "麥當能|沈集成": {
+      "races": 5,
+      "win_rate": 0.2,
+      "place_rate": 0.2
+    },
+    "莫雅|呂健威": {
+      "races": 3,
+      "win_rate": 0.333,
+      "place_rate": 1.0
+    },
+    "蔡明紹|蔡約翰": {
+      "races": 17,
+      "win_rate": 0.059,
+      "place_rate": 0.294
+    },
+    "莫雅|大衛希斯": {
+      "races": 2,
+      "win_rate": 0.5,
+      "place_rate": 0.5
+    },
+    "莫雅|沈集成": {
+      "races": 4,
+      "win_rate": 0.25,
+      "place_rate": 0.25
+    },
+    "奧爾民|姚本輝": {
+      "races": 42,
+      "win_rate": 0.048,
+      "place_rate": 0.262
+    },
+    "賀銘年|游達榮": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.4
+    },
+    "金誠剛|伍鵬志": {
+      "races": 20,
+      "win_rate": 0.05,
+      "place_rate": 0.15
+    },
+    "奧爾民|廖康銘": {
+      "races": 39,
+      "win_rate": 0.051,
+      "place_rate": 0.231
+    },
+    "馬昆|丁冠豪": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "莫雷拉|伍鵬志": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.4
+    },
+    "韋紀力|蔡約翰": {
+      "races": 12,
+      "win_rate": 0.083,
+      "place_rate": 0.417
+    },
+    "莫雷拉|呂健威": {
+      "races": 6,
+      "win_rate": 0.167,
+      "place_rate": 0.333
+    },
+    "韋紀力|呂健威": {
+      "races": 8,
+      "win_rate": 0.25,
+      "place_rate": 0.375
+    },
+    "莫雅|游達榮": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "金誠剛|游達榮": {
+      "races": 61,
+      "win_rate": 0.066,
+      "place_rate": 0.098
+    },
+    "奧爾民|韋達": {
+      "races": 43,
+      "win_rate": 0.023,
+      "place_rate": 0.116
+    },
+    "金誠剛|韋達": {
+      "races": 39,
+      "win_rate": 0.0,
+      "place_rate": 0.077
+    },
+    "莫雅|黎昭昇": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "奧爾民|告東尼": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "奧爾民|葉楚航": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "奧爾民|方嘉柏": {
+      "races": 21,
+      "win_rate": 0.19,
+      "place_rate": 0.476
+    },
+    "奧爾民|文家良": {
+      "races": 20,
+      "win_rate": 0.05,
+      "place_rate": 0.3
+    },
+    "奧爾民|黎昭昇": {
+      "races": 27,
+      "win_rate": 0.074,
+      "place_rate": 0.148
+    },
+    "金誠剛|葉楚航": {
+      "races": 14,
+      "win_rate": 0.0,
+      "place_rate": 0.071
+    },
+    "麥當能|告東尼": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "奧爾民|丁冠豪": {
+      "races": 7,
+      "win_rate": 0.143,
+      "place_rate": 0.143
+    },
+    "麥當能|姚本輝": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "奧爾民|大衛希斯": {
+      "races": 12,
+      "win_rate": 0.083,
+      "place_rate": 0.25
+    },
+    "奧爾民|伍鵬志": {
+      "races": 46,
+      "win_rate": 0.0,
+      "place_rate": 0.152
+    },
+    "奧爾民|蘇偉賢": {
+      "races": 80,
+      "win_rate": 0.075,
+      "place_rate": 0.188
+    },
+    "麥當能|大衛希斯": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥當能|呂健威": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥當能|韋達": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布宜學|巫偉傑": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "莫雷拉|蘇偉賢": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.75
+    },
+    "奧爾民|容天鵬": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "蘇銘倫|沈集成": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "金誠剛|方嘉柏": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "奧爾民|徐雨石": {
+      "races": 73,
+      "win_rate": 0.082,
+      "place_rate": 0.301
+    },
+    "奧爾民|蔡約翰": {
+      "races": 24,
+      "win_rate": 0.0,
+      "place_rate": 0.25
+    },
+    "金誠剛|蔡約翰": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.125
+    },
+    "賀銘年|文家良": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "楊明綸|蔡約翰": {
+      "races": 31,
+      "win_rate": 0.032,
+      "place_rate": 0.161
+    },
+    "黃寶妮|蘇偉賢": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "川田將雅|杉山晴紀": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "蘇銘倫|姚本輝": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "蘇銘倫|葛威法": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.667
+    },
+    "奧爾民|沈集成": {
+      "races": 24,
+      "win_rate": 0.0,
+      "place_rate": 0.083
+    },
+    "鍾易禮|游達榮": {
+      "races": 19,
+      "win_rate": 0.053,
+      "place_rate": 0.263
+    },
+    "奧爾民|鄭俊偉": {
+      "races": 26,
+      "win_rate": 0.038,
+      "place_rate": 0.231
+    },
+    "巫顯東|游達榮": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "奧爾民|游達榮": {
+      "races": 14,
+      "win_rate": 0.071,
+      "place_rate": 0.143
+    },
+    "黃智弘|游達榮": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.222
+    },
+    "田泰安|桂福特": {
+      "races": 172,
+      "win_rate": 0.134,
+      "place_rate": 0.366
+    },
+    "潘大衛|蘇偉賢": {
+      "races": 20,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "金誠剛|徐雨石": {
+      "races": 24,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "金誠剛|蘇偉賢": {
+      "races": 22,
+      "win_rate": 0.0,
+      "place_rate": 0.273
+    },
+    "潘大衛|葉楚航": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "金誠剛|沈集成": {
+      "races": 50,
+      "win_rate": 0.04,
+      "place_rate": 0.14
+    },
+    "潘大衛|大衛希斯": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.125
+    },
+    "潘大衛|游達榮": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘頓|桂福特": {
+      "races": 20,
+      "win_rate": 0.05,
+      "place_rate": 0.55
+    },
+    "潘大衛|方嘉柏": {
+      "races": 26,
+      "win_rate": 0.0,
+      "place_rate": 0.115
+    },
+    "潘大衛|姚本輝": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘大衛|黎昭昇": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘大衛|沈集成": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘大衛|伍鵬志": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "金誠剛|大衛希斯": {
+      "races": 23,
+      "win_rate": 0.043,
+      "place_rate": 0.087
+    },
+    "潘大衛|徐雨石": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘大衛|韋達": {
+      "races": 15,
+      "win_rate": 0.0,
+      "place_rate": 0.2
+    },
+    "希威森|桂福特": {
+      "races": 68,
+      "win_rate": 0.059,
+      "place_rate": 0.162
+    },
+    "金誠剛|羅富全": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "周俊樂|廖康銘": {
+      "races": 36,
+      "win_rate": 0.167,
+      "place_rate": 0.25
+    },
+    "何澤堯|廖康銘": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "潘大衛|廖康銘": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘大衛|呂健威": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃寶妮|丁冠豪": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "梁家俊|桂福特": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "金誠剛|告東尼": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘大衛|蔡約翰": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巴度|桂福特": {
+      "races": 13,
+      "win_rate": 0.154,
+      "place_rate": 0.308
+    },
+    "董明朗|桂福特": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.125
+    },
+    "楊明綸|桂福特": {
+      "races": 21,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "潘大衛|羅富全": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃寶妮|黎昭昇": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.182
+    },
+    "金誠剛|鄭俊偉": {
+      "races": 55,
+      "win_rate": 0.036,
+      "place_rate": 0.091
+    },
+    "周俊樂|桂福特": {
+      "races": 9,
+      "win_rate": 0.111,
+      "place_rate": 0.222
+    },
+    "杜苑欣|羅富全": {
+      "races": 9,
+      "win_rate": 0.111,
+      "place_rate": 0.556
+    },
+    "杜苑欣|伍鵬志": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.375
+    },
+    "杜苑欣|蘇偉賢": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "杜苑欣|丁冠豪": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "杜苑欣|文家良": {
+      "races": 12,
+      "win_rate": 0.167,
+      "place_rate": 0.167
+    },
+    "杜苑欣|告東尼": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "杜苑欣|呂健威": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.167
+    },
+    "紀仁安|伍鵬志": {
+      "races": 26,
+      "win_rate": 0.038,
+      "place_rate": 0.192
+    },
+    "紀仁安|文家良": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "潘大衛|桂福特": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "紀仁安|呂健威": {
+      "races": 18,
+      "win_rate": 0.111,
+      "place_rate": 0.278
+    },
+    "紀仁安|徐雨石": {
+      "races": 31,
+      "win_rate": 0.161,
+      "place_rate": 0.419
+    },
+    "紀仁安|丁冠豪": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.4
+    },
+    "紀仁安|鄭俊偉": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.4
+    },
+    "布文|桂福特": {
+      "races": 9,
+      "win_rate": 0.222,
+      "place_rate": 0.333
+    },
+    "紀仁安|葉楚航": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "紀仁安|韋達": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "紀仁安|大衛希斯": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "紀仁安|姚本輝": {
+      "races": 6,
+      "win_rate": 0.333,
+      "place_rate": 0.5
+    },
+    "李寶利|葉楚航": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "巴米高|黎昭昇": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "莫雷拉|告東尼": {
+      "races": 3,
+      "win_rate": 0.333,
+      "place_rate": 0.333
+    },
+    "李寶利|方嘉柏": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥文堅|游達榮": {
+      "races": 18,
+      "win_rate": 0.056,
+      "place_rate": 0.167
+    },
+    "麥文堅|岳本賢": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "班德禮|桂福特": {
+      "races": 6,
+      "win_rate": 0.167,
+      "place_rate": 0.5
+    },
+    "紀仁安|沈集成": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "紀仁安|方嘉柏": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "紀仁安|蔡約翰": {
+      "races": 13,
+      "win_rate": 0.154,
+      "place_rate": 0.385
+    },
+    "霍宏聲|桂福特": {
+      "races": 14,
+      "win_rate": 0.0,
+      "place_rate": 0.429
+    },
+    "紀仁安|游達榮": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.167
+    },
+    "麥文堅|沈集成": {
+      "races": 12,
+      "win_rate": 0.0,
+      "place_rate": 0.167
+    },
+    "麥文堅|蔡約翰": {
+      "races": 31,
+      "win_rate": 0.097,
+      "place_rate": 0.29
+    },
+    "麥文堅|伍鵬志": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "鍾易禮|桂福特": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥文堅|姚本輝": {
+      "races": 15,
+      "win_rate": 0.2,
+      "place_rate": 0.333
+    },
+    "麥文堅|黎昭昇": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "紀仁安|黎昭昇": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.143
+    },
+    "麥文堅|巫偉傑": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "紀仁安|羅富全": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "麥文堅|徐雨石": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "紀仁安|巫偉傑": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "艾兆禮|桂福特": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.125
+    },
+    "麥文堅|文家良": {
+      "races": 8,
+      "win_rate": 0.125,
+      "place_rate": 0.375
+    },
+    "麥文堅|葉楚航": {
+      "races": 6,
+      "win_rate": 0.167,
+      "place_rate": 0.167
+    },
+    "麥文堅|大衛希斯": {
+      "races": 6,
+      "win_rate": 0.167,
+      "place_rate": 0.167
+    },
+    "麥文堅|廖康銘": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "紀仁安|蘇偉賢": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.667
+    },
+    "麥文堅|蘇偉賢": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥文堅|方嘉柏": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.286
+    },
+    "麥文堅|韋達": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "金誠剛|廖康銘": {
+      "races": 22,
+      "win_rate": 0.091,
+      "place_rate": 0.273
+    },
+    "何澤堯|桂福特": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "奧爾民|桂福特": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "麥文堅|羅富全": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.5
+    },
+    "金誠剛|賀賢": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "袁幸堯|姚本輝": {
+      "races": 50,
+      "win_rate": 0.1,
+      "place_rate": 0.32
+    },
+    "袁幸堯|葉楚航": {
+      "races": 5,
+      "win_rate": 0.4,
+      "place_rate": 0.4
+    },
+    "黃寶妮|告東尼": {
+      "races": 16,
+      "win_rate": 0.188,
+      "place_rate": 0.312
+    },
+    "袁幸堯|羅富全": {
+      "races": 14,
+      "win_rate": 0.071,
+      "place_rate": 0.429
+    },
+    "袁幸堯|丁冠豪": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "袁幸堯|呂健威": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "袁幸堯|韋達": {
+      "races": 10,
+      "win_rate": 0.1,
+      "place_rate": 0.5
+    },
+    "袁幸堯|伍鵬志": {
+      "races": 18,
+      "win_rate": 0.444,
+      "place_rate": 0.556
+    },
+    "周俊樂|賀賢": {
+      "races": 6,
+      "win_rate": 0.167,
+      "place_rate": 0.167
+    },
+    "袁幸堯|巫偉傑": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布浩榮|徐雨石": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布浩榮|巫偉傑": {
+      "races": 8,
+      "win_rate": 0.125,
+      "place_rate": 0.25
+    },
+    "布浩榮|韋達": {
+      "races": 13,
+      "win_rate": 0.0,
+      "place_rate": 0.231
+    },
+    "黃寶妮|桂福特": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "黃智弘|桂福特": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布浩榮|蔡約翰": {
+      "races": 8,
+      "win_rate": 0.375,
+      "place_rate": 0.375
+    },
+    "薛凱華|黎昭昇": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布浩榮|游達榮": {
+      "races": 17,
+      "win_rate": 0.059,
+      "place_rate": 0.176
+    },
+    "布浩榮|賀賢": {
+      "races": 6,
+      "win_rate": 0.167,
+      "place_rate": 0.333
+    },
+    "布浩榮|姚本輝": {
+      "races": 11,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "艾道拿|桂福特": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布浩榮|羅富全": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布浩榮|沈集成": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.1
+    },
+    "袁幸堯|黎昭昇": {
+      "races": 4,
+      "win_rate": 0.75,
+      "place_rate": 0.75
+    },
+    "布浩榮|方嘉柏": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.4
+    },
+    "袁幸堯|蘇偉賢": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "布浩榮|蘇偉賢": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "袁幸堯|文家良": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "袁幸堯|徐雨石": {
+      "races": 6,
+      "win_rate": 0.167,
+      "place_rate": 0.333
+    },
+    "布浩榮|伍鵬志": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "莫雷拉|黎昭昇": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布浩榮|文家良": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.333
+    },
+    "布浩榮|廖康銘": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "袁幸堯|方嘉柏": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "莫雷拉|游達榮": {
+      "races": 5,
+      "win_rate": 0.4,
+      "place_rate": 0.4
+    },
+    "布浩榮|呂健威": {
+      "races": 19,
+      "win_rate": 0.053,
+      "place_rate": 0.316
+    },
+    "布浩榮|葉楚航": {
+      "races": 6,
+      "win_rate": 0.333,
+      "place_rate": 0.333
+    },
+    "袁幸堯|大衛希斯": {
+      "races": 6,
+      "win_rate": 0.167,
+      "place_rate": 0.167
+    },
+    "袁幸堯|鄭俊偉": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "袁幸堯|沈集成": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布浩榮|丁冠豪": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    },
+    "布浩榮|鄭俊偉": {
+      "races": 2,
+      "win_rate": 0.0,
+      "place_rate": 0.0
+    }
+  },
+  "jockeys": {
+    "何澤堯": {
+      "races": 1469,
+      "win_rate": 0.109,
+      "place_rate": 0.305,
+      "courses": {
+        "沙田|1400": {
+          "races": 265,
+          "win_rate": 0.098
+        },
+        "沙田|1000": {
+          "races": 65,
+          "win_rate": 0.092
+        },
+        "沙田|1600": {
+          "races": 107,
+          "win_rate": 0.112
+        },
+        "沙田|1200": {
+          "races": 294,
+          "win_rate": 0.099
+        },
+        "沙田|None": {
+          "races": 61,
+          "win_rate": 0.148
+        },
+        "跑馬地|1650": {
+          "races": 183,
+          "win_rate": 0.131
+        },
+        "跑馬地|1200": {
+          "races": 237,
+          "win_rate": 0.105
+        },
+        "跑馬地|1000": {
+          "races": 60,
+          "win_rate": 0.15
+        },
+        "沙田|1650": {
+          "races": 53,
+          "win_rate": 0.075
+        },
+        "沙田|1800": {
+          "races": 52,
+          "win_rate": 0.096
+        },
+        "跑馬地|1800": {
+          "races": 48,
+          "win_rate": 0.167
+        },
+        "跑馬地|None": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 18,
+          "win_rate": 0.056
+        },
+        "沙田|2000": {
+          "races": 24,
+          "win_rate": 0.083
+        }
+      }
+    },
+    "潘頓": {
+      "races": 2321,
+      "win_rate": 0.218,
+      "place_rate": 0.495,
+      "courses": {
+        "沙田|1400": {
+          "races": 402,
+          "win_rate": 0.206
+        },
+        "沙田|1200": {
+          "races": 473,
+          "win_rate": 0.243
+        },
+        "沙田|1000": {
+          "races": 101,
+          "win_rate": 0.277
+        },
+        "沙田|1600": {
+          "races": 164,
+          "win_rate": 0.232
+        },
+        "沙田|None": {
+          "races": 113,
+          "win_rate": 0.381
+        },
+        "跑馬地|1650": {
+          "races": 267,
+          "win_rate": 0.169
+        },
+        "跑馬地|1200": {
+          "races": 385,
+          "win_rate": 0.21
+        },
+        "跑馬地|1000": {
+          "races": 115,
+          "win_rate": 0.191
+        },
+        "沙田|1800": {
+          "races": 71,
+          "win_rate": 0.183
+        },
+        "沙田|1650": {
+          "races": 82,
+          "win_rate": 0.134
+        },
+        "跑馬地|1800": {
+          "races": 67,
+          "win_rate": 0.179
+        },
+        "跑馬地|2200": {
+          "races": 34,
+          "win_rate": 0.176
+        },
+        "沙田|2000": {
+          "races": 46,
+          "win_rate": 0.174
+        }
+      }
+    },
+    "田泰安": {
+      "races": 2385,
+      "win_rate": 0.091,
+      "place_rate": 0.294,
+      "courses": {
+        "沙田|1400": {
+          "races": 398,
+          "win_rate": 0.065
+        },
+        "沙田|1200": {
+          "races": 503,
+          "win_rate": 0.115
+        },
+        "沙田|1000": {
+          "races": 100,
+          "win_rate": 0.05
+        },
+        "沙田|1600": {
+          "races": 161,
+          "win_rate": 0.075
+        },
+        "沙田|None": {
+          "races": 106,
+          "win_rate": 0.113
+        },
+        "跑馬地|1650": {
+          "races": 279,
+          "win_rate": 0.097
+        },
+        "跑馬地|1200": {
+          "races": 392,
+          "win_rate": 0.087
+        },
+        "跑馬地|1000": {
+          "races": 109,
+          "win_rate": 0.055
+        },
+        "沙田|1650": {
+          "races": 91,
+          "win_rate": 0.099
+        },
+        "沙田|1800": {
+          "races": 85,
+          "win_rate": 0.106
+        },
+        "跑馬地|1800": {
+          "races": 73,
+          "win_rate": 0.096
+        },
+        "跑馬地|None": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 32,
+          "win_rate": 0.344
+        },
+        "沙田|2000": {
+          "races": 52,
+          "win_rate": 0.038
+        }
+      }
+    },
+    "嘉里": {
+      "races": 204,
+      "win_rate": 0.02,
+      "place_rate": 0.064,
+      "courses": {
+        "沙田|1400": {
+          "races": 38,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 48,
+          "win_rate": 0.062
+        },
+        "沙田|1000": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 34,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 32,
+          "win_rate": 0.031
+        },
+        "沙田|1600": {
+          "races": 13,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 7,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "蘇兆輝": {
+      "races": 244,
+      "win_rate": 0.09,
+      "place_rate": 0.27,
+      "courses": {
+        "沙田|1400": {
+          "races": 35,
+          "win_rate": 0.114
+        },
+        "沙田|1200": {
+          "races": 53,
+          "win_rate": 0.113
+        },
+        "沙田|1000": {
+          "races": 10,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 17,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 13,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 30,
+          "win_rate": 0.1
+        },
+        "跑馬地|1200": {
+          "races": 40,
+          "win_rate": 0.075
+        },
+        "跑馬地|1000": {
+          "races": 8,
+          "win_rate": 0.125
+        },
+        "沙田|1650": {
+          "races": 14,
+          "win_rate": 0.214
+        },
+        "沙田|1800": {
+          "races": 9,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 3,
+          "win_rate": 0.333
+        },
+        "沙田|2000": {
+          "races": 6,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "賀銘年": {
+      "races": 829,
+      "win_rate": 0.052,
+      "place_rate": 0.177,
+      "courses": {
+        "沙田|1400": {
+          "races": 159,
+          "win_rate": 0.082
+        },
+        "沙田|1200": {
+          "races": 156,
+          "win_rate": 0.026
+        },
+        "沙田|1600": {
+          "races": 70,
+          "win_rate": 0.029
+        },
+        "沙田|1000": {
+          "races": 37,
+          "win_rate": 0.108
+        },
+        "跑馬地|1200": {
+          "races": 169,
+          "win_rate": 0.071
+        },
+        "跑馬地|1650": {
+          "races": 71,
+          "win_rate": 0.014
+        },
+        "沙田|1650": {
+          "races": 34,
+          "win_rate": 0.029
+        },
+        "沙田|1800": {
+          "races": 31,
+          "win_rate": 0.097
+        },
+        "跑馬地|2200": {
+          "races": 13,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 35,
+          "win_rate": 0.057
+        },
+        "沙田|2000": {
+          "races": 20,
+          "win_rate": 0.05
+        },
+        "沙田|None": {
+          "races": 9,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 25,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "馬雅": {
+      "races": 97,
+      "win_rate": 0.031,
+      "place_rate": 0.103,
+      "courses": {
+        "沙田|1400": {
+          "races": 17,
+          "win_rate": 0.059
+        },
+        "沙田|1200": {
+          "races": 22,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "沙田|1000": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 11,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 15,
+          "win_rate": 0.067
+        },
+        "跑馬地|1000": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 9,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 7,
+          "win_rate": 0.143
+        },
+        "跑馬地|1800": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "班德禮": {
+      "races": 1531,
+      "win_rate": 0.074,
+      "place_rate": 0.233,
+      "courses": {
+        "沙田|1400": {
+          "races": 258,
+          "win_rate": 0.078
+        },
+        "沙田|1200": {
+          "races": 302,
+          "win_rate": 0.056
+        },
+        "沙田|1000": {
+          "races": 62,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 104,
+          "win_rate": 0.087
+        },
+        "沙田|None": {
+          "races": 64,
+          "win_rate": 0.031
+        },
+        "跑馬地|1200": {
+          "races": 282,
+          "win_rate": 0.089
+        },
+        "跑馬地|1650": {
+          "races": 184,
+          "win_rate": 0.098
+        },
+        "跑馬地|1000": {
+          "races": 68,
+          "win_rate": 0.118
+        },
+        "沙田|1650": {
+          "races": 58,
+          "win_rate": 0.069
+        },
+        "沙田|1800": {
+          "races": 51,
+          "win_rate": 0.059
+        },
+        "跑馬地|None": {
+          "races": 4,
+          "win_rate": 0.25
+        },
+        "沙田|2000": {
+          "races": 30,
+          "win_rate": 0.1
+        },
+        "跑馬地|1800": {
+          "races": 43,
+          "win_rate": 0.047
+        },
+        "跑馬地|2200": {
+          "races": 21,
+          "win_rate": 0.095
+        }
+      }
+    },
+    "布文": {
+      "races": 1906,
+      "win_rate": 0.129,
+      "place_rate": 0.369,
+      "courses": {
+        "沙田|1400": {
+          "races": 322,
+          "win_rate": 0.137
+        },
+        "沙田|1200": {
+          "races": 387,
+          "win_rate": 0.101
+        },
+        "沙田|1000": {
+          "races": 76,
+          "win_rate": 0.092
+        },
+        "沙田|None": {
+          "races": 103,
+          "win_rate": 0.126
+        },
+        "跑馬地|1650": {
+          "races": 217,
+          "win_rate": 0.184
+        },
+        "跑馬地|1200": {
+          "races": 315,
+          "win_rate": 0.13
+        },
+        "跑馬地|1000": {
+          "races": 84,
+          "win_rate": 0.131
+        },
+        "沙田|1650": {
+          "races": 76,
+          "win_rate": 0.079
+        },
+        "沙田|1800": {
+          "races": 69,
+          "win_rate": 0.145
+        },
+        "沙田|1600": {
+          "races": 127,
+          "win_rate": 0.118
+        },
+        "跑馬地|1800": {
+          "races": 58,
+          "win_rate": 0.19
+        },
+        "跑馬地|None": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 27,
+          "win_rate": 0.074
+        },
+        "沙田|2000": {
+          "races": 41,
+          "win_rate": 0.146
+        }
+      }
+    },
+    "黃皓楠": {
+      "races": 45,
+      "win_rate": 0.0,
+      "place_rate": 0.044,
+      "courses": {
+        "沙田|1400": {
+          "races": 12,
+          "win_rate": 0.0
+        },
+        "沙田|1000": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 11,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "楊明綸": {
+      "races": 1377,
+      "win_rate": 0.041,
+      "place_rate": 0.153,
+      "courses": {
+        "沙田|1400": {
+          "races": 232,
+          "win_rate": 0.043
+        },
+        "沙田|1200": {
+          "races": 322,
+          "win_rate": 0.04
+        },
+        "沙田|1000": {
+          "races": 72,
+          "win_rate": 0.028
+        },
+        "沙田|1600": {
+          "races": 90,
+          "win_rate": 0.044
+        },
+        "跑馬地|1650": {
+          "races": 152,
+          "win_rate": 0.053
+        },
+        "跑馬地|1200": {
+          "races": 213,
+          "win_rate": 0.023
+        },
+        "跑馬地|1000": {
+          "races": 57,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 61,
+          "win_rate": 0.066
+        },
+        "沙田|1800": {
+          "races": 46,
+          "win_rate": 0.065
+        },
+        "沙田|None": {
+          "races": 38,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 45,
+          "win_rate": 0.111
+        },
+        "跑馬地|None": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 27,
+          "win_rate": 0.037
+        },
+        "跑馬地|2200": {
+          "races": 20,
+          "win_rate": 0.1
+        }
+      }
+    },
+    "巫顯東": {
+      "races": 521,
+      "win_rate": 0.025,
+      "place_rate": 0.073,
+      "courses": {
+        "沙田|1400": {
+          "races": 77,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 121,
+          "win_rate": 0.008
+        },
+        "跑馬地|1200": {
+          "races": 87,
+          "win_rate": 0.057
+        },
+        "跑馬地|1650": {
+          "races": 57,
+          "win_rate": 0.0
+        },
+        "跑馬地|None": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 27,
+          "win_rate": 0.0
+        },
+        "沙田|1000": {
+          "races": 36,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 21,
+          "win_rate": 0.143
+        },
+        "沙田|1650": {
+          "races": 24,
+          "win_rate": 0.083
+        },
+        "跑馬地|1800": {
+          "races": 10,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 36,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 11,
+          "win_rate": 0.182
+        }
+      }
+    },
+    "梁家俊": {
+      "races": 1665,
+      "win_rate": 0.068,
+      "place_rate": 0.195,
+      "courses": {
+        "沙田|1400": {
+          "races": 301,
+          "win_rate": 0.07
+        },
+        "沙田|1200": {
+          "races": 348,
+          "win_rate": 0.078
+        },
+        "沙田|1000": {
+          "races": 71,
+          "win_rate": 0.099
+        },
+        "沙田|1600": {
+          "races": 124,
+          "win_rate": 0.048
+        },
+        "跑馬地|1200": {
+          "races": 280,
+          "win_rate": 0.054
+        },
+        "跑馬地|1650": {
+          "races": 192,
+          "win_rate": 0.068
+        },
+        "跑馬地|1000": {
+          "races": 67,
+          "win_rate": 0.075
+        },
+        "沙田|1650": {
+          "races": 56,
+          "win_rate": 0.071
+        },
+        "沙田|1800": {
+          "races": 56,
+          "win_rate": 0.071
+        },
+        "沙田|None": {
+          "races": 79,
+          "win_rate": 0.051
+        },
+        "跑馬地|1800": {
+          "races": 52,
+          "win_rate": 0.096
+        },
+        "跑馬地|2200": {
+          "races": 12,
+          "win_rate": 0.083
+        },
+        "沙田|2000": {
+          "races": 25,
+          "win_rate": 0.08
+        },
+        "跑馬地|None": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "周俊樂": {
+      "races": 1497,
+      "win_rate": 0.081,
+      "place_rate": 0.224,
+      "courses": {
+        "沙田|1400": {
+          "races": 289,
+          "win_rate": 0.083
+        },
+        "沙田|1200": {
+          "races": 307,
+          "win_rate": 0.072
+        },
+        "沙田|1000": {
+          "races": 61,
+          "win_rate": 0.049
+        },
+        "沙田|1600": {
+          "races": 95,
+          "win_rate": 0.074
+        },
+        "跑馬地|1650": {
+          "races": 188,
+          "win_rate": 0.112
+        },
+        "跑馬地|1200": {
+          "races": 275,
+          "win_rate": 0.084
+        },
+        "沙田|1650": {
+          "races": 47,
+          "win_rate": 0.021
+        },
+        "沙田|1800": {
+          "races": 49,
+          "win_rate": 0.02
+        },
+        "沙田|2000": {
+          "races": 28,
+          "win_rate": 0.143
+        },
+        "跑馬地|1800": {
+          "races": 47,
+          "win_rate": 0.085
+        },
+        "跑馬地|1000": {
+          "races": 52,
+          "win_rate": 0.058
+        },
+        "跑馬地|2200": {
+          "races": 19,
+          "win_rate": 0.053
+        },
+        "沙田|None": {
+          "races": 40,
+          "win_rate": 0.2
+        }
+      }
+    },
+    "霍宏聲": {
+      "races": 1558,
+      "win_rate": 0.078,
+      "place_rate": 0.232,
+      "courses": {
+        "沙田|1400": {
+          "races": 278,
+          "win_rate": 0.079
+        },
+        "沙田|1200": {
+          "races": 327,
+          "win_rate": 0.07
+        },
+        "沙田|1000": {
+          "races": 55,
+          "win_rate": 0.018
+        },
+        "沙田|1600": {
+          "races": 104,
+          "win_rate": 0.048
+        },
+        "跑馬地|1650": {
+          "races": 188,
+          "win_rate": 0.096
+        },
+        "跑馬地|1200": {
+          "races": 269,
+          "win_rate": 0.1
+        },
+        "沙田|1650": {
+          "races": 59,
+          "win_rate": 0.119
+        },
+        "沙田|1800": {
+          "races": 54,
+          "win_rate": 0.056
+        },
+        "沙田|None": {
+          "races": 62,
+          "win_rate": 0.065
+        },
+        "跑馬地|1800": {
+          "races": 46,
+          "win_rate": 0.043
+        },
+        "跑馬地|2200": {
+          "races": 13,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 83,
+          "win_rate": 0.108
+        },
+        "沙田|2000": {
+          "races": 20,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "潘明輝": {
+      "races": 1657,
+      "win_rate": 0.053,
+      "place_rate": 0.177,
+      "courses": {
+        "沙田|1400": {
+          "races": 278,
+          "win_rate": 0.061
+        },
+        "沙田|1200": {
+          "races": 342,
+          "win_rate": 0.044
+        },
+        "沙田|1000": {
+          "races": 71,
+          "win_rate": 0.028
+        },
+        "跑馬地|1200": {
+          "races": 277,
+          "win_rate": 0.065
+        },
+        "跑馬地|1650": {
+          "races": 200,
+          "win_rate": 0.025
+        },
+        "沙田|1650": {
+          "races": 74,
+          "win_rate": 0.068
+        },
+        "沙田|1800": {
+          "races": 66,
+          "win_rate": 0.03
+        },
+        "沙田|1600": {
+          "races": 129,
+          "win_rate": 0.054
+        },
+        "沙田|None": {
+          "races": 47,
+          "win_rate": 0.064
+        },
+        "跑馬地|1800": {
+          "races": 50,
+          "win_rate": 0.06
+        },
+        "跑馬地|None": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 17,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 37,
+          "win_rate": 0.135
+        },
+        "跑馬地|1000": {
+          "races": 66,
+          "win_rate": 0.076
+        }
+      }
+    },
+    "黃俊": {
+      "races": 52,
+      "win_rate": 0.0,
+      "place_rate": 0.058,
+      "courses": {
+        "沙田|1400": {
+          "races": 12,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1000": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "鍾易禮": {
+      "races": 1669,
+      "win_rate": 0.064,
+      "place_rate": 0.194,
+      "courses": {
+        "沙田|1400": {
+          "races": 281,
+          "win_rate": 0.068
+        },
+        "沙田|1200": {
+          "races": 360,
+          "win_rate": 0.044
+        },
+        "沙田|1000": {
+          "races": 75,
+          "win_rate": 0.04
+        },
+        "沙田|1600": {
+          "races": 103,
+          "win_rate": 0.068
+        },
+        "跑馬地|1650": {
+          "races": 213,
+          "win_rate": 0.08
+        },
+        "跑馬地|1200": {
+          "races": 283,
+          "win_rate": 0.074
+        },
+        "跑馬地|1000": {
+          "races": 95,
+          "win_rate": 0.147
+        },
+        "沙田|1650": {
+          "races": 72,
+          "win_rate": 0.069
+        },
+        "沙田|1800": {
+          "races": 54,
+          "win_rate": 0.019
+        },
+        "跑馬地|1800": {
+          "races": 50,
+          "win_rate": 0.04
+        },
+        "跑馬地|2200": {
+          "races": 17,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 31,
+          "win_rate": 0.032
+        },
+        "沙田|None": {
+          "races": 34,
+          "win_rate": 0.029
+        }
+      }
+    },
+    "陳嘉熙": {
+      "races": 191,
+      "win_rate": 0.052,
+      "place_rate": 0.168,
+      "courses": {
+        "沙田|1000": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 22,
+          "win_rate": 0.091
+        },
+        "沙田|1200": {
+          "races": 40,
+          "win_rate": 0.075
+        },
+        "跑馬地|1200": {
+          "races": 49,
+          "win_rate": 0.061
+        },
+        "沙田|1400": {
+          "races": 29,
+          "win_rate": 0.034
+        },
+        "沙田|1600": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 14,
+          "win_rate": 0.071
+        },
+        "沙田|1650": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 6,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "波健士": {
+      "races": 130,
+      "win_rate": 0.031,
+      "place_rate": 0.138,
+      "courses": {
+        "跑馬地|1650": {
+          "races": 10,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 12,
+          "win_rate": 0.083
+        },
+        "跑馬地|1000": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 23,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 15,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 5,
+          "win_rate": 0.2
+        },
+        "沙田|1200": {
+          "races": 30,
+          "win_rate": 0.033
+        },
+        "沙田|1000": {
+          "races": 9,
+          "win_rate": 0.111
+        },
+        "沙田|2000": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "希威森": {
+      "races": 1866,
+      "win_rate": 0.066,
+      "place_rate": 0.23,
+      "courses": {
+        "跑馬地|1650": {
+          "races": 231,
+          "win_rate": 0.087
+        },
+        "跑馬地|1200": {
+          "races": 335,
+          "win_rate": 0.072
+        },
+        "沙田|1650": {
+          "races": 73,
+          "win_rate": 0.068
+        },
+        "沙田|1800": {
+          "races": 56,
+          "win_rate": 0.071
+        },
+        "沙田|1200": {
+          "races": 388,
+          "win_rate": 0.062
+        },
+        "沙田|1400": {
+          "races": 323,
+          "win_rate": 0.046
+        },
+        "沙田|1600": {
+          "races": 119,
+          "win_rate": 0.101
+        },
+        "沙田|None": {
+          "races": 54,
+          "win_rate": 0.056
+        },
+        "跑馬地|1800": {
+          "races": 55,
+          "win_rate": 0.036
+        },
+        "跑馬地|1000": {
+          "races": 89,
+          "win_rate": 0.034
+        },
+        "跑馬地|None": {
+          "races": 4,
+          "win_rate": 0.25
+        },
+        "沙田|1000": {
+          "races": 85,
+          "win_rate": 0.082
+        },
+        "跑馬地|2200": {
+          "races": 23,
+          "win_rate": 0.043
+        },
+        "沙田|2000": {
+          "races": 31,
+          "win_rate": 0.097
+        }
+      }
+    },
+    "巴度": {
+      "races": 1856,
+      "win_rate": 0.071,
+      "place_rate": 0.248,
+      "courses": {
+        "沙田|1800": {
+          "races": 63,
+          "win_rate": 0.127
+        },
+        "沙田|1650": {
+          "races": 56,
+          "win_rate": 0.054
+        },
+        "沙田|1600": {
+          "races": 133,
+          "win_rate": 0.068
+        },
+        "沙田|None": {
+          "races": 95,
+          "win_rate": 0.053
+        },
+        "跑馬地|1200": {
+          "races": 326,
+          "win_rate": 0.08
+        },
+        "跑馬地|None": {
+          "races": 4,
+          "win_rate": 0.25
+        },
+        "沙田|1200": {
+          "races": 368,
+          "win_rate": 0.062
+        },
+        "沙田|1400": {
+          "races": 307,
+          "win_rate": 0.075
+        },
+        "跑馬地|1650": {
+          "races": 212,
+          "win_rate": 0.057
+        },
+        "跑馬地|2200": {
+          "races": 27,
+          "win_rate": 0.074
+        },
+        "沙田|1000": {
+          "races": 79,
+          "win_rate": 0.038
+        },
+        "沙田|2000": {
+          "races": 49,
+          "win_rate": 0.061
+        },
+        "跑馬地|1800": {
+          "races": 59,
+          "win_rate": 0.119
+        },
+        "跑馬地|1000": {
+          "races": 78,
+          "win_rate": 0.077
+        }
+      }
+    },
+    "黎海榮": {
+      "races": 26,
+      "win_rate": 0.0,
+      "place_rate": 0.231,
+      "courses": {
+        "跑馬地|1000": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "麥道朗": {
+      "races": 328,
+      "win_rate": 0.174,
+      "place_rate": 0.415,
+      "courses": {
+        "沙田|1200": {
+          "races": 67,
+          "win_rate": 0.164
+        },
+        "沙田|1400": {
+          "races": 60,
+          "win_rate": 0.117
+        },
+        "沙田|None": {
+          "races": 42,
+          "win_rate": 0.405
+        },
+        "沙田|1600": {
+          "races": 24,
+          "win_rate": 0.167
+        },
+        "沙田|1000": {
+          "races": 16,
+          "win_rate": 0.188
+        },
+        "跑馬地|1000": {
+          "races": 12,
+          "win_rate": 0.083
+        },
+        "跑馬地|2200": {
+          "races": 7,
+          "win_rate": 0.143
+        },
+        "跑馬地|1200": {
+          "races": 37,
+          "win_rate": 0.189
+        },
+        "跑馬地|1800": {
+          "races": 9,
+          "win_rate": 0.111
+        },
+        "沙田|1800": {
+          "races": 10,
+          "win_rate": 0.2
+        },
+        "跑馬地|1650": {
+          "races": 23,
+          "win_rate": 0.087
+        },
+        "沙田|2000": {
+          "races": 11,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 10,
+          "win_rate": 0.1
+        }
+      }
+    },
+    "苗傑美": {
+      "races": 17,
+      "win_rate": 0.118,
+      "place_rate": 0.353,
+      "courses": {
+        "沙田|1200": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 3,
+          "win_rate": 0.333
+        },
+        "沙田|1600": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "莫雅": {
+      "races": 64,
+      "win_rate": 0.156,
+      "place_rate": 0.391,
+      "courses": {
+        "沙田|None": {
+          "races": 13,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 10,
+          "win_rate": 0.2
+        },
+        "沙田|1200": {
+          "races": 10,
+          "win_rate": 0.1
+        },
+        "沙田|2000": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 9,
+          "win_rate": 0.333
+        },
+        "跑馬地|1200": {
+          "races": 10,
+          "win_rate": 0.2
+        },
+        "跑馬地|2200": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "蔡明紹": {
+      "races": 1785,
+      "win_rate": 0.05,
+      "place_rate": 0.212,
+      "courses": {
+        "跑馬地|1000": {
+          "races": 78,
+          "win_rate": 0.064
+        },
+        "跑馬地|1200": {
+          "races": 304,
+          "win_rate": 0.053
+        },
+        "跑馬地|1650": {
+          "races": 198,
+          "win_rate": 0.076
+        },
+        "沙田|1200": {
+          "races": 377,
+          "win_rate": 0.048
+        },
+        "沙田|1600": {
+          "races": 133,
+          "win_rate": 0.023
+        },
+        "沙田|1400": {
+          "races": 296,
+          "win_rate": 0.03
+        },
+        "沙田|1800": {
+          "races": 53,
+          "win_rate": 0.038
+        },
+        "跑馬地|2200": {
+          "races": 24,
+          "win_rate": 0.083
+        },
+        "沙田|2000": {
+          "races": 35,
+          "win_rate": 0.029
+        },
+        "沙田|1000": {
+          "races": 86,
+          "win_rate": 0.105
+        },
+        "沙田|1650": {
+          "races": 73,
+          "win_rate": 0.055
+        },
+        "沙田|None": {
+          "races": 71,
+          "win_rate": 0.028
+        },
+        "跑馬地|1800": {
+          "races": 54,
+          "win_rate": 0.074
+        },
+        "跑馬地|None": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "薛恩": {
+      "races": 44,
+      "win_rate": 0.091,
+      "place_rate": 0.295,
+      "courses": {
+        "沙田|1200": {
+          "races": 10,
+          "win_rate": 0.2
+        },
+        "沙田|1400": {
+          "races": 10,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 11,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 5,
+          "win_rate": 0.2
+        },
+        "沙田|1000": {
+          "races": 3,
+          "win_rate": 0.333
+        }
+      }
+    },
+    "連達文": {
+      "races": 16,
+      "win_rate": 0.125,
+      "place_rate": 0.188,
+      "courses": {
+        "沙田|1200": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 11,
+          "win_rate": 0.091
+        }
+      }
+    },
+    "莫雷拉": {
+      "races": 229,
+      "win_rate": 0.162,
+      "place_rate": 0.319,
+      "courses": {
+        "沙田|2000": {
+          "races": 3,
+          "win_rate": 0.333
+        },
+        "沙田|1400": {
+          "races": 39,
+          "win_rate": 0.128
+        },
+        "沙田|None": {
+          "races": 21,
+          "win_rate": 0.048
+        },
+        "沙田|1600": {
+          "races": 12,
+          "win_rate": 0.25
+        },
+        "沙田|1800": {
+          "races": 9,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 41,
+          "win_rate": 0.098
+        },
+        "沙田|1650": {
+          "races": 9,
+          "win_rate": 0.111
+        },
+        "跑馬地|1650": {
+          "races": 29,
+          "win_rate": 0.276
+        },
+        "跑馬地|1200": {
+          "races": 38,
+          "win_rate": 0.237
+        },
+        "跑馬地|1000": {
+          "races": 12,
+          "win_rate": 0.25
+        },
+        "跑馬地|1800": {
+          "races": 8,
+          "win_rate": 0.125
+        },
+        "沙田|1000": {
+          "races": 7,
+          "win_rate": 0.143
+        }
+      }
+    },
+    "馬昆": {
+      "races": 23,
+      "win_rate": 0.043,
+      "place_rate": 0.13,
+      "courses": {
+        "沙田|2000": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "杜滿樂": {
+      "races": 7,
+      "win_rate": 0.0,
+      "place_rate": 0.286,
+      "courses": {
+        "沙田|None": {
+          "races": 5,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "艾道拿": {
+      "races": 1489,
+      "win_rate": 0.065,
+      "place_rate": 0.237,
+      "courses": {
+        "跑馬地|1200": {
+          "races": 238,
+          "win_rate": 0.05
+        },
+        "跑馬地|1650": {
+          "races": 158,
+          "win_rate": 0.076
+        },
+        "沙田|1200": {
+          "races": 314,
+          "win_rate": 0.061
+        },
+        "沙田|1600": {
+          "races": 114,
+          "win_rate": 0.114
+        },
+        "沙田|1400": {
+          "races": 276,
+          "win_rate": 0.051
+        },
+        "沙田|1650": {
+          "races": 49,
+          "win_rate": 0.061
+        },
+        "沙田|1000": {
+          "races": 62,
+          "win_rate": 0.081
+        },
+        "跑馬地|2200": {
+          "races": 15,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 60,
+          "win_rate": 0.033
+        },
+        "沙田|None": {
+          "races": 81,
+          "win_rate": 0.111
+        },
+        "跑馬地|1800": {
+          "races": 44,
+          "win_rate": 0.091
+        },
+        "沙田|1800": {
+          "races": 51,
+          "win_rate": 0.02
+        },
+        "沙田|2000": {
+          "races": 25,
+          "win_rate": 0.12
+        },
+        "跑馬地|None": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "黃智弘": {
+      "races": 818,
+      "win_rate": 0.083,
+      "place_rate": 0.24,
+      "courses": {
+        "沙田|None": {
+          "races": 9,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 25,
+          "win_rate": 0.04
+        },
+        "沙田|1200": {
+          "races": 175,
+          "win_rate": 0.097
+        },
+        "沙田|1400": {
+          "races": 147,
+          "win_rate": 0.02
+        },
+        "沙田|1600": {
+          "races": 39,
+          "win_rate": 0.077
+        },
+        "沙田|1000": {
+          "races": 43,
+          "win_rate": 0.093
+        },
+        "沙田|2000": {
+          "races": 10,
+          "win_rate": 0.1
+        },
+        "沙田|1650": {
+          "races": 53,
+          "win_rate": 0.132
+        },
+        "跑馬地|1000": {
+          "races": 48,
+          "win_rate": 0.188
+        },
+        "跑馬地|1200": {
+          "races": 147,
+          "win_rate": 0.075
+        },
+        "跑馬地|1650": {
+          "races": 91,
+          "win_rate": 0.099
+        },
+        "跑馬地|1800": {
+          "races": 28,
+          "win_rate": 0.107
+        },
+        "跑馬地|2200": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "張志立": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0,
+      "courses": null
+    },
+    "戴文高": {
+      "races": 94,
+      "win_rate": 0.043,
+      "place_rate": 0.149,
+      "courses": {
+        "跑馬地|1000": {
+          "races": 5,
+          "win_rate": 0.2
+        },
+        "跑馬地|1650": {
+          "races": 13,
+          "win_rate": 0.077
+        },
+        "跑馬地|1200": {
+          "races": 18,
+          "win_rate": 0.056
+        },
+        "沙田|1200": {
+          "races": 18,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 19,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 4,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "艾兆禮": {
+      "races": 1733,
+      "win_rate": 0.095,
+      "place_rate": 0.26,
+      "courses": {
+        "沙田|None": {
+          "races": 89,
+          "win_rate": 0.045
+        },
+        "沙田|1400": {
+          "races": 303,
+          "win_rate": 0.083
+        },
+        "沙田|1200": {
+          "races": 369,
+          "win_rate": 0.119
+        },
+        "跑馬地|1200": {
+          "races": 285,
+          "win_rate": 0.123
+        },
+        "跑馬地|1650": {
+          "races": 197,
+          "win_rate": 0.061
+        },
+        "跑馬地|1000": {
+          "races": 73,
+          "win_rate": 0.11
+        },
+        "沙田|1600": {
+          "races": 119,
+          "win_rate": 0.05
+        },
+        "跑馬地|1800": {
+          "races": 46,
+          "win_rate": 0.065
+        },
+        "沙田|1650": {
+          "races": 72,
+          "win_rate": 0.111
+        },
+        "沙田|1000": {
+          "races": 70,
+          "win_rate": 0.1
+        },
+        "沙田|2000": {
+          "races": 39,
+          "win_rate": 0.128
+        },
+        "沙田|1800": {
+          "races": 52,
+          "win_rate": 0.115
+        },
+        "跑馬地|2200": {
+          "races": 16,
+          "win_rate": 0.062
+        },
+        "跑馬地|None": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "董明朗": {
+      "races": 665,
+      "win_rate": 0.044,
+      "place_rate": 0.174,
+      "courses": {
+        "沙田|1200": {
+          "races": 146,
+          "win_rate": 0.048
+        },
+        "沙田|1400": {
+          "races": 117,
+          "win_rate": 0.06
+        },
+        "跑馬地|1200": {
+          "races": 127,
+          "win_rate": 0.039
+        },
+        "跑馬地|1000": {
+          "races": 22,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 82,
+          "win_rate": 0.061
+        },
+        "沙田|1600": {
+          "races": 46,
+          "win_rate": 0.0
+        },
+        "沙田|1000": {
+          "races": 21,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 15,
+          "win_rate": 0.133
+        },
+        "沙田|1650": {
+          "races": 22,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 7,
+          "win_rate": 0.286
+        },
+        "跑馬地|1800": {
+          "races": 23,
+          "win_rate": 0.043
+        },
+        "沙田|2000": {
+          "races": 14,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 22,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "蘇銘倫": {
+      "races": 24,
+      "win_rate": 0.0,
+      "place_rate": 0.208,
+      "courses": {
+        "沙田|1200": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 9,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "巴米高": {
+      "races": 34,
+      "win_rate": 0.118,
+      "place_rate": 0.235,
+      "courses": {
+        "沙田|1200": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 4,
+          "win_rate": 0.5
+        },
+        "跑馬地|1000": {
+          "races": 2,
+          "win_rate": 0.5
+        },
+        "沙田|1600": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "紀仁安": {
+      "races": 168,
+      "win_rate": 0.083,
+      "place_rate": 0.292,
+      "courses": {
+        "沙田|None": {
+          "races": 10,
+          "win_rate": 0.2
+        },
+        "沙田|1800": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 31,
+          "win_rate": 0.129
+        },
+        "沙田|1000": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 35,
+          "win_rate": 0.057
+        },
+        "沙田|1600": {
+          "races": 14,
+          "win_rate": 0.071
+        },
+        "跑馬地|1000": {
+          "races": 7,
+          "win_rate": 0.286
+        },
+        "跑馬地|2200": {
+          "races": 2,
+          "win_rate": 0.5
+        },
+        "跑馬地|1800": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 20,
+          "win_rate": 0.05
+        },
+        "沙田|1650": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 18,
+          "win_rate": 0.056
+        },
+        "沙田|2000": {
+          "races": 5,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "布宜學": {
+      "races": 13,
+      "win_rate": 0.154,
+      "place_rate": 0.308,
+      "courses": {
+        "沙田|None": {
+          "races": 4,
+          "win_rate": 0.25
+        },
+        "跑馬地|1000": {
+          "races": 2,
+          "win_rate": 0.5
+        },
+        "跑馬地|1650": {
+          "races": 4,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "川田將雅": {
+      "races": 10,
+      "win_rate": 0.0,
+      "place_rate": 0.1,
+      "courses": {
+        "沙田|None": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "湯普新": {
+      "races": 588,
+      "win_rate": 0.029,
+      "place_rate": 0.121,
+      "courses": {
+        "沙田|1200": {
+          "races": 127,
+          "win_rate": 0.024
+        },
+        "沙田|1600": {
+          "races": 47,
+          "win_rate": 0.021
+        },
+        "跑馬地|1200": {
+          "races": 95,
+          "win_rate": 0.011
+        },
+        "跑馬地|1650": {
+          "races": 65,
+          "win_rate": 0.031
+        },
+        "跑馬地|1000": {
+          "races": 21,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 19,
+          "win_rate": 0.053
+        },
+        "沙田|1400": {
+          "races": 99,
+          "win_rate": 0.03
+        },
+        "沙田|1650": {
+          "races": 31,
+          "win_rate": 0.097
+        },
+        "跑馬地|1800": {
+          "races": 20,
+          "win_rate": 0.1
+        },
+        "沙田|2000": {
+          "races": 19,
+          "win_rate": 0.053
+        },
+        "沙田|1000": {
+          "races": 21,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 18,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 6,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "莫萊斯": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0,
+      "courses": {
+        "沙田|1400": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "黃寶妮": {
+      "races": 432,
+      "win_rate": 0.069,
+      "place_rate": 0.181,
+      "courses": {
+        "沙田|1000": {
+          "races": 40,
+          "win_rate": 0.1
+        },
+        "沙田|1600": {
+          "races": 25,
+          "win_rate": 0.04
+        },
+        "沙田|1400": {
+          "races": 89,
+          "win_rate": 0.034
+        },
+        "沙田|1200": {
+          "races": 151,
+          "win_rate": 0.106
+        },
+        "沙田|1650": {
+          "races": 30,
+          "win_rate": 0.067
+        },
+        "沙田|None": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 9,
+          "win_rate": 0.222
+        },
+        "跑馬地|1200": {
+          "races": 40,
+          "win_rate": 0.025
+        },
+        "跑馬地|1000": {
+          "races": 15,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 17,
+          "win_rate": 0.059
+        },
+        "沙田|2000": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "貝知仁": {
+      "races": 102,
+      "win_rate": 0.02,
+      "place_rate": 0.137,
+      "courses": {
+        "沙田|1650": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 24,
+          "win_rate": 0.0
+        },
+        "沙田|1000": {
+          "races": 5,
+          "win_rate": 0.2
+        },
+        "沙田|1800": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 17,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 19,
+          "win_rate": 0.053
+        },
+        "沙田|1600": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "杜苑欣": {
+      "races": 96,
+      "win_rate": 0.052,
+      "place_rate": 0.208,
+      "courses": {
+        "跑馬地|1650": {
+          "races": 18,
+          "win_rate": 0.056
+        },
+        "跑馬地|1200": {
+          "races": 26,
+          "win_rate": 0.038
+        },
+        "跑馬地|1000": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 12,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 8,
+          "win_rate": 0.125
+        },
+        "沙田|None": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 2,
+          "win_rate": 0.5
+        },
+        "沙田|1000": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 3,
+          "win_rate": 0.333
+        }
+      }
+    },
+    "簡國能": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.4,
+      "courses": {
+        "跑馬地|1650": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "金美琪": {
+      "races": 8,
+      "win_rate": 0.0,
+      "place_rate": 0.125,
+      "courses": {
+        "跑馬地|1000": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "韋紀力": {
+      "races": 40,
+      "win_rate": 0.125,
+      "place_rate": 0.3,
+      "courses": {
+        "沙田|1200": {
+          "races": 6,
+          "win_rate": 0.167
+        },
+        "沙田|1600": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 12,
+          "win_rate": 0.25
+        },
+        "沙田|None": {
+          "races": 12,
+          "win_rate": 0.083
+        },
+        "沙田|2000": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "奧爾民": {
+      "races": 683,
+      "win_rate": 0.057,
+      "place_rate": 0.223,
+      "courses": {
+        "跑馬地|1200": {
+          "races": 111,
+          "win_rate": 0.099
+        },
+        "沙田|1200": {
+          "races": 170,
+          "win_rate": 0.065
+        },
+        "沙田|1400": {
+          "races": 120,
+          "win_rate": 0.067
+        },
+        "沙田|1000": {
+          "races": 31,
+          "win_rate": 0.065
+        },
+        "跑馬地|1800": {
+          "races": 14,
+          "win_rate": 0.071
+        },
+        "跑馬地|1650": {
+          "races": 71,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 48,
+          "win_rate": 0.062
+        },
+        "沙田|None": {
+          "races": 18,
+          "win_rate": 0.056
+        },
+        "沙田|1800": {
+          "races": 26,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 27,
+          "win_rate": 0.037
+        },
+        "沙田|1650": {
+          "races": 29,
+          "win_rate": 0.034
+        },
+        "沙田|2000": {
+          "races": 11,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 7,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "金誠剛": {
+      "races": 507,
+      "win_rate": 0.041,
+      "place_rate": 0.181,
+      "courses": {
+        "跑馬地|1000": {
+          "races": 18,
+          "win_rate": 0.167
+        },
+        "沙田|1400": {
+          "races": 108,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 51,
+          "win_rate": 0.02
+        },
+        "沙田|1000": {
+          "races": 18,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 75,
+          "win_rate": 0.08
+        },
+        "跑馬地|1800": {
+          "races": 13,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 34,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 130,
+          "win_rate": 0.046
+        },
+        "沙田|1650": {
+          "races": 27,
+          "win_rate": 0.185
+        },
+        "沙田|None": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 15,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 7,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "麥當能": {
+      "races": 35,
+      "win_rate": 0.029,
+      "place_rate": 0.057,
+      "courses": {
+        "沙田|1400": {
+          "races": 11,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 3,
+          "win_rate": 0.333
+        },
+        "跑馬地|1650": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "潘大衛": {
+      "races": 131,
+      "win_rate": 0.0,
+      "place_rate": 0.053,
+      "courses": {
+        "沙田|1200": {
+          "races": 29,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 11,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 28,
+          "win_rate": 0.0
+        },
+        "沙田|1000": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 25,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 10,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "李寶利": {
+      "races": 12,
+      "win_rate": 0.0,
+      "place_rate": 0.083,
+      "courses": {
+        "跑馬地|1200": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|1400": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "李慕華": {
+      "races": 9,
+      "win_rate": 0.0,
+      "place_rate": 0.222,
+      "courses": {
+        "跑馬地|1650": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 4,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "麥文堅": {
+      "races": 141,
+      "win_rate": 0.071,
+      "place_rate": 0.22,
+      "courses": {
+        "沙田|1400": {
+          "races": 24,
+          "win_rate": 0.083
+        },
+        "沙田|None": {
+          "races": 10,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 36,
+          "win_rate": 0.028
+        },
+        "沙田|2000": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 12,
+          "win_rate": 0.167
+        },
+        "跑馬地|1800": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 19,
+          "win_rate": 0.105
+        },
+        "沙田|1800": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 12,
+          "win_rate": 0.083
+        },
+        "沙田|1650": {
+          "races": 6,
+          "win_rate": 0.167
+        },
+        "跑馬地|1000": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1000": {
+          "races": 2,
+          "win_rate": 0.5
+        },
+        "跑馬地|2200": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "莫艾誠": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.0,
+      "courses": {
+        "沙田|None": {
+          "races": 4,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "袁幸堯": {
+      "races": 140,
+      "win_rate": 0.157,
+      "place_rate": 0.329,
+      "courses": {
+        "沙田|1200": {
+          "races": 55,
+          "win_rate": 0.218
+        },
+        "沙田|1650": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "沙田|1000": {
+          "races": 12,
+          "win_rate": 0.167
+        },
+        "沙田|1400": {
+          "races": 32,
+          "win_rate": 0.094
+        },
+        "沙田|1600": {
+          "races": 10,
+          "win_rate": 0.2
+        },
+        "沙田|1800": {
+          "races": 9,
+          "win_rate": 0.222
+        },
+        "沙田|2000": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 6,
+          "win_rate": 0.167
+        },
+        "跑馬地|1000": {
+          "races": 2,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "布浩榮": {
+      "races": 133,
+      "win_rate": 0.068,
+      "place_rate": 0.188,
+      "courses": {
+        "跑馬地|1200": {
+          "races": 18,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 10,
+          "win_rate": 0.2
+        },
+        "跑馬地|1000": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 34,
+          "win_rate": 0.059
+        },
+        "沙田|1600": {
+          "races": 12,
+          "win_rate": 0.083
+        },
+        "沙田|1400": {
+          "races": 31,
+          "win_rate": 0.097
+        },
+        "沙田|None": {
+          "races": 6,
+          "win_rate": 0.167
+        },
+        "沙田|1800": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|1000": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "薛凱華": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.25,
+      "courses": {
+        "沙田|1200": {
+          "races": 2,
+          "win_rate": 0.0
+        }
+      }
+    }
+  },
+  "trainers": {
+    "蘇偉賢": {
+      "races": 1605,
+      "win_rate": 0.065,
+      "place_rate": 0.214,
+      "courses": {
+        "沙田|1400": {
+          "races": 332,
+          "win_rate": 0.105
+        },
+        "沙田|1000": {
+          "races": 89,
+          "win_rate": 0.067
+        },
+        "沙田|1200": {
+          "races": 365,
+          "win_rate": 0.071
+        },
+        "跑馬地|1650": {
+          "races": 161,
+          "win_rate": 0.056
+        },
+        "跑馬地|1200": {
+          "races": 220,
+          "win_rate": 0.032
+        },
+        "沙田|1650": {
+          "races": 49,
+          "win_rate": 0.02
+        },
+        "跑馬地|1800": {
+          "races": 41,
+          "win_rate": 0.024
+        },
+        "跑馬地|1000": {
+          "races": 54,
+          "win_rate": 0.019
+        },
+        "沙田|1600": {
+          "races": 130,
+          "win_rate": 0.077
+        },
+        "沙田|2000": {
+          "races": 39,
+          "win_rate": 0.077
+        },
+        "沙田|1800": {
+          "races": 72,
+          "win_rate": 0.056
+        },
+        "跑馬地|2200": {
+          "races": 29,
+          "win_rate": 0.069
+        },
+        "沙田|None": {
+          "races": 23,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 407,
+          "win_rate": 0.064
+        },
+        "第四班": {
+          "races": 724,
+          "win_rate": 0.075
+        },
+        "第二班": {
+          "races": 46,
+          "win_rate": 0.13
+        },
+        "第三班": {
+          "races": 397,
+          "win_rate": 0.048
+        },
+        "第一班": {
+          "races": 4,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "賀賢": {
+      "races": 1558,
+      "win_rate": 0.083,
+      "place_rate": 0.263,
+      "courses": {
+        "沙田|1400": {
+          "races": 312,
+          "win_rate": 0.054
+        },
+        "沙田|1200": {
+          "races": 353,
+          "win_rate": 0.11
+        },
+        "沙田|1000": {
+          "races": 84,
+          "win_rate": 0.131
+        },
+        "沙田|1600": {
+          "races": 106,
+          "win_rate": 0.104
+        },
+        "跑馬地|1650": {
+          "races": 146,
+          "win_rate": 0.055
+        },
+        "跑馬地|1200": {
+          "races": 232,
+          "win_rate": 0.073
+        },
+        "沙田|1800": {
+          "races": 53,
+          "win_rate": 0.057
+        },
+        "沙田|1650": {
+          "races": 39,
+          "win_rate": 0.103
+        },
+        "跑馬地|1800": {
+          "races": 50,
+          "win_rate": 0.1
+        },
+        "跑馬地|2200": {
+          "races": 38,
+          "win_rate": 0.105
+        },
+        "沙田|2000": {
+          "races": 52,
+          "win_rate": 0.038
+        },
+        "沙田|None": {
+          "races": 40,
+          "win_rate": 0.125
+        },
+        "跑馬地|1000": {
+          "races": 52,
+          "win_rate": 0.058
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 259,
+          "win_rate": 0.1
+        },
+        "第四班": {
+          "races": 801,
+          "win_rate": 0.079
+        },
+        "第三班": {
+          "races": 407,
+          "win_rate": 0.071
+        },
+        "第一班": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "第二班": {
+          "races": 39,
+          "win_rate": 0.103
+        },
+        "第四班（條件限制）": {
+          "races": 3,
+          "win_rate": 0.667
+        }
+      }
+    },
+    "文家良": {
+      "races": 1622,
+      "win_rate": 0.087,
+      "place_rate": 0.228,
+      "courses": {
+        "沙田|1400": {
+          "races": 328,
+          "win_rate": 0.07
+        },
+        "沙田|1200": {
+          "races": 409,
+          "win_rate": 0.09
+        },
+        "沙田|1000": {
+          "races": 77,
+          "win_rate": 0.117
+        },
+        "沙田|None": {
+          "races": 61,
+          "win_rate": 0.197
+        },
+        "跑馬地|1200": {
+          "races": 271,
+          "win_rate": 0.081
+        },
+        "跑馬地|1650": {
+          "races": 164,
+          "win_rate": 0.085
+        },
+        "沙田|1650": {
+          "races": 60,
+          "win_rate": 0.05
+        },
+        "沙田|1800": {
+          "races": 32,
+          "win_rate": 0.062
+        },
+        "沙田|1600": {
+          "races": 99,
+          "win_rate": 0.081
+        },
+        "跑馬地|1000": {
+          "races": 76,
+          "win_rate": 0.092
+        },
+        "沙田|2000": {
+          "races": 18,
+          "win_rate": 0.111
+        },
+        "跑馬地|2200": {
+          "races": 11,
+          "win_rate": 0.091
+        },
+        "跑馬地|1800": {
+          "races": 15,
+          "win_rate": 0.067
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 320,
+          "win_rate": 0.094
+        },
+        "第四班": {
+          "races": 845,
+          "win_rate": 0.082
+        },
+        "第二班": {
+          "races": 72,
+          "win_rate": 0.083
+        },
+        "第三班": {
+          "races": 316,
+          "win_rate": 0.07
+        },
+        "第四班（條件限制）": {
+          "races": 5,
+          "win_rate": 0.2
+        }
+      }
+    },
+    "鄭俊偉": {
+      "races": 1267,
+      "win_rate": 0.059,
+      "place_rate": 0.199,
+      "courses": {
+        "沙田|1400": {
+          "races": 231,
+          "win_rate": 0.039
+        },
+        "沙田|1600": {
+          "races": 110,
+          "win_rate": 0.127
+        },
+        "跑馬地|1650": {
+          "races": 115,
+          "win_rate": 0.035
+        },
+        "沙田|1650": {
+          "races": 92,
+          "win_rate": 0.076
+        },
+        "沙田|1800": {
+          "races": 52,
+          "win_rate": 0.058
+        },
+        "沙田|1200": {
+          "races": 268,
+          "win_rate": 0.063
+        },
+        "跑馬地|1800": {
+          "races": 42,
+          "win_rate": 0.024
+        },
+        "跑馬地|2200": {
+          "races": 16,
+          "win_rate": 0.062
+        },
+        "沙田|1000": {
+          "races": 49,
+          "win_rate": 0.082
+        },
+        "跑馬地|1200": {
+          "races": 189,
+          "win_rate": 0.063
+        },
+        "跑馬地|1000": {
+          "races": 48,
+          "win_rate": 0.062
+        },
+        "沙田|2000": {
+          "races": 25,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 29,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 357,
+          "win_rate": 0.062
+        },
+        "第四班": {
+          "races": 550,
+          "win_rate": 0.055
+        },
+        "第一班": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "第三班": {
+          "races": 273,
+          "win_rate": 0.073
+        },
+        "第二班": {
+          "races": 42,
+          "win_rate": 0.071
+        },
+        "第四班（條件限制）": {
+          "races": 10,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "黎昭昇": {
+      "races": 1454,
+      "win_rate": 0.073,
+      "place_rate": 0.222,
+      "courses": {
+        "沙田|1400": {
+          "races": 228,
+          "win_rate": 0.026
+        },
+        "沙田|1200": {
+          "races": 352,
+          "win_rate": 0.068
+        },
+        "沙田|1000": {
+          "races": 72,
+          "win_rate": 0.069
+        },
+        "跑馬地|1650": {
+          "races": 179,
+          "win_rate": 0.095
+        },
+        "跑馬地|1200": {
+          "races": 313,
+          "win_rate": 0.077
+        },
+        "跑馬地|1000": {
+          "races": 94,
+          "win_rate": 0.117
+        },
+        "沙田|1600": {
+          "races": 71,
+          "win_rate": 0.07
+        },
+        "沙田|1650": {
+          "races": 44,
+          "win_rate": 0.091
+        },
+        "跑馬地|1800": {
+          "races": 29,
+          "win_rate": 0.034
+        },
+        "沙田|1800": {
+          "races": 31,
+          "win_rate": 0.161
+        },
+        "沙田|2000": {
+          "races": 18,
+          "win_rate": 0.056
+        },
+        "沙田|None": {
+          "races": 12,
+          "win_rate": 0.25
+        },
+        "跑馬地|2200": {
+          "races": 11,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 234,
+          "win_rate": 0.064
+        },
+        "第四班": {
+          "races": 811,
+          "win_rate": 0.074
+        },
+        "第三班": {
+          "races": 358,
+          "win_rate": 0.075
+        },
+        "第二班": {
+          "races": 35,
+          "win_rate": 0.029
+        },
+        "第四班（條件限制）": {
+          "races": 4,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "呂健威": {
+      "races": 1789,
+      "win_rate": 0.108,
+      "place_rate": 0.307,
+      "courses": {
+        "沙田|1400": {
+          "races": 348,
+          "win_rate": 0.126
+        },
+        "沙田|1000": {
+          "races": 74,
+          "win_rate": 0.095
+        },
+        "沙田|1600": {
+          "races": 118,
+          "win_rate": 0.127
+        },
+        "沙田|1200": {
+          "races": 410,
+          "win_rate": 0.112
+        },
+        "跑馬地|1650": {
+          "races": 211,
+          "win_rate": 0.109
+        },
+        "跑馬地|1200": {
+          "races": 302,
+          "win_rate": 0.093
+        },
+        "沙田|1650": {
+          "races": 47,
+          "win_rate": 0.043
+        },
+        "跑馬地|1800": {
+          "races": 47,
+          "win_rate": 0.106
+        },
+        "跑馬地|1000": {
+          "races": 44,
+          "win_rate": 0.068
+        },
+        "跑馬地|None": {
+          "races": 5,
+          "win_rate": 0.2
+        },
+        "沙田|1800": {
+          "races": 30,
+          "win_rate": 0.133
+        },
+        "沙田|None": {
+          "races": 140,
+          "win_rate": 0.093
+        },
+        "跑馬地|2200": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 10,
+          "win_rate": 0.2
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 149,
+          "win_rate": 0.047
+        },
+        "第四班": {
+          "races": 723,
+          "win_rate": 0.107
+        },
+        "第二班": {
+          "races": 174,
+          "win_rate": 0.086
+        },
+        "第三班": {
+          "races": 572,
+          "win_rate": 0.133
+        },
+        "第一班": {
+          "races": 15,
+          "win_rate": 0.267
+        },
+        "第三班（條件限制）": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "第四班（條件限制）": {
+          "races": 4,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "高伯新": {
+      "races": 138,
+      "win_rate": 0.043,
+      "place_rate": 0.188,
+      "courses": {
+        "沙田|1400": {
+          "races": 29,
+          "win_rate": 0.103
+        },
+        "沙田|1000": {
+          "races": 10,
+          "win_rate": 0.0
+        },
+        "跑馬地|1200": {
+          "races": 15,
+          "win_rate": 0.133
+        },
+        "跑馬地|1650": {
+          "races": 22,
+          "win_rate": 0.0
+        },
+        "跑馬地|1000": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 9,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 11,
+          "win_rate": 0.091
+        },
+        "沙田|None": {
+          "races": 9,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 10,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 40,
+          "win_rate": 0.075
+        },
+        "第三班": {
+          "races": 25,
+          "win_rate": 0.04
+        },
+        "第四班": {
+          "races": 62,
+          "win_rate": 0.032
+        }
+      }
+    },
+    "葉楚航": {
+      "races": 1483,
+      "win_rate": 0.059,
+      "place_rate": 0.173,
+      "courses": {
+        "沙田|1400": {
+          "races": 266,
+          "win_rate": 0.053
+        },
+        "沙田|1200": {
+          "races": 350,
+          "win_rate": 0.057
+        },
+        "沙田|1000": {
+          "races": 79,
+          "win_rate": 0.101
+        },
+        "沙田|1600": {
+          "races": 99,
+          "win_rate": 0.051
+        },
+        "跑馬地|1650": {
+          "races": 120,
+          "win_rate": 0.058
+        },
+        "跑馬地|1200": {
+          "races": 242,
+          "win_rate": 0.045
+        },
+        "跑馬地|1800": {
+          "races": 39,
+          "win_rate": 0.026
+        },
+        "跑馬地|2200": {
+          "races": 30,
+          "win_rate": 0.133
+        },
+        "跑馬地|1000": {
+          "races": 70,
+          "win_rate": 0.057
+        },
+        "沙田|1800": {
+          "races": 59,
+          "win_rate": 0.034
+        },
+        "沙田|1650": {
+          "races": 57,
+          "win_rate": 0.053
+        },
+        "沙田|2000": {
+          "races": 35,
+          "win_rate": 0.143
+        },
+        "沙田|None": {
+          "races": 37,
+          "win_rate": 0.108
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 384,
+          "win_rate": 0.047
+        },
+        "第四班": {
+          "races": 800,
+          "win_rate": 0.059
+        },
+        "第三班": {
+          "races": 228,
+          "win_rate": 0.075
+        },
+        "第二班": {
+          "races": 23,
+          "win_rate": 0.087
+        },
+        "第四班（條件限制）": {
+          "races": 9,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "徐雨石": {
+      "races": 1179,
+      "win_rate": 0.051,
+      "place_rate": 0.171,
+      "courses": {
+        "沙田|1400": {
+          "races": 140,
+          "win_rate": 0.036
+        },
+        "沙田|1000": {
+          "races": 70,
+          "win_rate": 0.057
+        },
+        "跑馬地|1200": {
+          "races": 226,
+          "win_rate": 0.035
+        },
+        "跑馬地|1000": {
+          "races": 106,
+          "win_rate": 0.104
+        },
+        "沙田|1650": {
+          "races": 58,
+          "win_rate": 0.052
+        },
+        "跑馬地|1800": {
+          "races": 30,
+          "win_rate": 0.1
+        },
+        "沙田|1200": {
+          "races": 290,
+          "win_rate": 0.034
+        },
+        "跑馬地|1650": {
+          "races": 127,
+          "win_rate": 0.071
+        },
+        "沙田|1800": {
+          "races": 27,
+          "win_rate": 0.0
+        },
+        "沙田|1600": {
+          "races": 54,
+          "win_rate": 0.056
+        },
+        "跑馬地|2200": {
+          "races": 19,
+          "win_rate": 0.211
+        },
+        "沙田|None": {
+          "races": 13,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 18,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 362,
+          "win_rate": 0.052
+        },
+        "第四班": {
+          "races": 500,
+          "win_rate": 0.056
+        },
+        "第一班": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "第三班": {
+          "races": 255,
+          "win_rate": 0.043
+        },
+        "第二班": {
+          "races": 35,
+          "win_rate": 0.057
+        },
+        "第四班（條件限制）": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "第三班（條件限制）": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "沈集成": {
+      "races": 1729,
+      "win_rate": 0.106,
+      "place_rate": 0.255,
+      "courses": {
+        "沙田|1400": {
+          "races": 244,
+          "win_rate": 0.02
+        },
+        "沙田|1200": {
+          "races": 357,
+          "win_rate": 0.115
+        },
+        "沙田|1600": {
+          "races": 78,
+          "win_rate": 0.064
+        },
+        "跑馬地|1650": {
+          "races": 242,
+          "win_rate": 0.132
+        },
+        "跑馬地|1200": {
+          "races": 353,
+          "win_rate": 0.108
+        },
+        "沙田|1650": {
+          "races": 90,
+          "win_rate": 0.067
+        },
+        "沙田|1800": {
+          "races": 66,
+          "win_rate": 0.152
+        },
+        "跑馬地|1800": {
+          "races": 59,
+          "win_rate": 0.203
+        },
+        "跑馬地|1000": {
+          "races": 68,
+          "win_rate": 0.103
+        },
+        "跑馬地|None": {
+          "races": 7,
+          "win_rate": 0.143
+        },
+        "沙田|1000": {
+          "races": 45,
+          "win_rate": 0.067
+        },
+        "跑馬地|2200": {
+          "races": 30,
+          "win_rate": 0.167
+        },
+        "沙田|None": {
+          "races": 53,
+          "win_rate": 0.264
+        },
+        "沙田|2000": {
+          "races": 37,
+          "win_rate": 0.108
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 156,
+          "win_rate": 0.122
+        },
+        "第四班": {
+          "races": 849,
+          "win_rate": 0.104
+        },
+        "第三班": {
+          "races": 516,
+          "win_rate": 0.089
+        },
+        "第二班": {
+          "races": 133,
+          "win_rate": 0.098
+        },
+        "第一班": {
+          "races": 6,
+          "win_rate": 0.167
+        },
+        "第四班（條件限制）": {
+          "races": 6,
+          "win_rate": 0.167
+        },
+        "第三班（條件限制）": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "姚本輝": {
+      "races": 1794,
+      "win_rate": 0.104,
+      "place_rate": 0.294,
+      "courses": {
+        "沙田|1400": {
+          "races": 317,
+          "win_rate": 0.114
+        },
+        "沙田|1200": {
+          "races": 335,
+          "win_rate": 0.099
+        },
+        "沙田|1000": {
+          "races": 75,
+          "win_rate": 0.093
+        },
+        "沙田|1600": {
+          "races": 172,
+          "win_rate": 0.07
+        },
+        "跑馬地|1200": {
+          "races": 308,
+          "win_rate": 0.11
+        },
+        "跑馬地|1650": {
+          "races": 215,
+          "win_rate": 0.088
+        },
+        "跑馬地|1000": {
+          "races": 49,
+          "win_rate": 0.082
+        },
+        "沙田|1650": {
+          "races": 67,
+          "win_rate": 0.134
+        },
+        "沙田|1800": {
+          "races": 66,
+          "win_rate": 0.167
+        },
+        "跑馬地|2200": {
+          "races": 23,
+          "win_rate": 0.174
+        },
+        "沙田|2000": {
+          "races": 42,
+          "win_rate": 0.119
+        },
+        "沙田|None": {
+          "races": 66,
+          "win_rate": 0.136
+        },
+        "跑馬地|1800": {
+          "races": 57,
+          "win_rate": 0.053
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 209,
+          "win_rate": 0.1
+        },
+        "第四班": {
+          "races": 836,
+          "win_rate": 0.1
+        },
+        "第三班": {
+          "races": 559,
+          "win_rate": 0.102
+        },
+        "第二班": {
+          "races": 102,
+          "win_rate": 0.118
+        },
+        "第一班": {
+          "races": 8,
+          "win_rate": 0.25
+        },
+        "第四班（條件限制）": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "第三班（條件限制）": {
+          "races": 4,
+          "win_rate": 0.25
+        }
+      }
+    },
+    "容天鵬": {
+      "races": 1052,
+      "win_rate": 0.062,
+      "place_rate": 0.217,
+      "courses": {
+        "沙田|1400": {
+          "races": 224,
+          "win_rate": 0.076
+        },
+        "沙田|1200": {
+          "races": 272,
+          "win_rate": 0.077
+        },
+        "沙田|1000": {
+          "races": 34,
+          "win_rate": 0.088
+        },
+        "沙田|1600": {
+          "races": 70,
+          "win_rate": 0.043
+        },
+        "跑馬地|1650": {
+          "races": 108,
+          "win_rate": 0.009
+        },
+        "跑馬地|1200": {
+          "races": 174,
+          "win_rate": 0.092
+        },
+        "跑馬地|1000": {
+          "races": 35,
+          "win_rate": 0.029
+        },
+        "沙田|1650": {
+          "races": 45,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 30,
+          "win_rate": 0.033
+        },
+        "跑馬地|1800": {
+          "races": 28,
+          "win_rate": 0.071
+        },
+        "沙田|2000": {
+          "races": 16,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 9,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 225,
+          "win_rate": 0.044
+        },
+        "第四班": {
+          "races": 529,
+          "win_rate": 0.064
+        },
+        "第二班": {
+          "races": 38,
+          "win_rate": 0.053
+        },
+        "第一班": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "第三班": {
+          "races": 244,
+          "win_rate": 0.078
+        },
+        "第四班（條件限制）": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "丁冠豪": {
+      "races": 971,
+      "win_rate": 0.068,
+      "place_rate": 0.2,
+      "courses": {
+        "沙田|1400": {
+          "races": 202,
+          "win_rate": 0.074
+        },
+        "沙田|1200": {
+          "races": 199,
+          "win_rate": 0.05
+        },
+        "沙田|1000": {
+          "races": 28,
+          "win_rate": 0.036
+        },
+        "沙田|1600": {
+          "races": 74,
+          "win_rate": 0.068
+        },
+        "跑馬地|1650": {
+          "races": 110,
+          "win_rate": 0.064
+        },
+        "跑馬地|1200": {
+          "races": 131,
+          "win_rate": 0.076
+        },
+        "沙田|1800": {
+          "races": 55,
+          "win_rate": 0.036
+        },
+        "沙田|1650": {
+          "races": 35,
+          "win_rate": 0.029
+        },
+        "沙田|None": {
+          "races": 24,
+          "win_rate": 0.292
+        },
+        "跑馬地|1800": {
+          "races": 38,
+          "win_rate": 0.053
+        },
+        "跑馬地|1000": {
+          "races": 37,
+          "win_rate": 0.108
+        },
+        "沙田|2000": {
+          "races": 18,
+          "win_rate": 0.111
+        },
+        "跑馬地|2200": {
+          "races": 19,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 226,
+          "win_rate": 0.058
+        },
+        "第四班": {
+          "races": 535,
+          "win_rate": 0.062
+        },
+        "第三班": {
+          "races": 161,
+          "win_rate": 0.056
+        },
+        "第二班": {
+          "races": 19,
+          "win_rate": 0.158
+        },
+        "第四班（條件限制）": {
+          "races": 4,
+          "win_rate": 0.25
+        }
+      }
+    },
+    "苗禮德": {
+      "races": 183,
+      "win_rate": 0.038,
+      "place_rate": 0.18,
+      "courses": {
+        "沙田|1400": {
+          "races": 40,
+          "win_rate": 0.05
+        },
+        "跑馬地|1650": {
+          "races": 20,
+          "win_rate": 0.1
+        },
+        "跑馬地|1200": {
+          "races": 30,
+          "win_rate": 0.033
+        },
+        "沙田|1800": {
+          "races": 12,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 26,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 8,
+          "win_rate": 0.125
+        },
+        "沙田|1600": {
+          "races": 14,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 10,
+          "win_rate": 0.1
+        },
+        "沙田|None": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 8,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 36,
+          "win_rate": 0.028
+        },
+        "第四班": {
+          "races": 80,
+          "win_rate": 0.075
+        },
+        "第三班": {
+          "races": 57,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "伍鵬志": {
+      "races": 2023,
+      "win_rate": 0.08,
+      "place_rate": 0.23,
+      "courses": {
+        "沙田|1400": {
+          "races": 328,
+          "win_rate": 0.085
+        },
+        "沙田|1200": {
+          "races": 371,
+          "win_rate": 0.097
+        },
+        "沙田|1000": {
+          "races": 87,
+          "win_rate": 0.023
+        },
+        "沙田|1600": {
+          "races": 134,
+          "win_rate": 0.112
+        },
+        "跑馬地|1200": {
+          "races": 275,
+          "win_rate": 0.073
+        },
+        "跑馬地|1650": {
+          "races": 237,
+          "win_rate": 0.063
+        },
+        "跑馬地|1000": {
+          "races": 117,
+          "win_rate": 0.103
+        },
+        "沙田|1800": {
+          "races": 89,
+          "win_rate": 0.101
+        },
+        "沙田|1650": {
+          "races": 120,
+          "win_rate": 0.042
+        },
+        "跑馬地|2200": {
+          "races": 37,
+          "win_rate": 0.054
+        },
+        "跑馬地|1800": {
+          "races": 74,
+          "win_rate": 0.081
+        },
+        "沙田|None": {
+          "races": 97,
+          "win_rate": 0.082
+        },
+        "沙田|2000": {
+          "races": 56,
+          "win_rate": 0.071
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 250,
+          "win_rate": 0.08
+        },
+        "第四班": {
+          "races": 934,
+          "win_rate": 0.076
+        },
+        "第三班": {
+          "races": 605,
+          "win_rate": 0.083
+        },
+        "第一班": {
+          "races": 10,
+          "win_rate": 0.1
+        },
+        "第三班（條件限制）": {
+          "races": 5,
+          "win_rate": 0.2
+        },
+        "第二班": {
+          "races": 114,
+          "win_rate": 0.096
+        },
+        "第四班（條件限制）": {
+          "races": 7,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "告東尼": {
+      "races": 2156,
+      "win_rate": 0.079,
+      "place_rate": 0.255,
+      "courses": {
+        "沙田|1200": {
+          "races": 365,
+          "win_rate": 0.047
+        },
+        "沙田|None": {
+          "races": 176,
+          "win_rate": 0.051
+        },
+        "沙田|1000": {
+          "races": 74,
+          "win_rate": 0.054
+        },
+        "沙田|1400": {
+          "races": 347,
+          "win_rate": 0.061
+        },
+        "跑馬地|1650": {
+          "races": 282,
+          "win_rate": 0.103
+        },
+        "跑馬地|1200": {
+          "races": 293,
+          "win_rate": 0.109
+        },
+        "跑馬地|1000": {
+          "races": 100,
+          "win_rate": 0.12
+        },
+        "沙田|1800": {
+          "races": 97,
+          "win_rate": 0.103
+        },
+        "沙田|1650": {
+          "races": 72,
+          "win_rate": 0.042
+        },
+        "沙田|1600": {
+          "races": 167,
+          "win_rate": 0.09
+        },
+        "跑馬地|None": {
+          "races": 8,
+          "win_rate": 0.0
+        },
+        "沙田|2000": {
+          "races": 59,
+          "win_rate": 0.085
+        },
+        "跑馬地|1800": {
+          "races": 87,
+          "win_rate": 0.126
+        },
+        "跑馬地|2200": {
+          "races": 29,
+          "win_rate": 0.069
+        }
+      },
+      "classes": {
+        "第四班": {
+          "races": 707,
+          "win_rate": 0.081
+        },
+        "第二班": {
+          "races": 244,
+          "win_rate": 0.082
+        },
+        "第三班": {
+          "races": 739,
+          "win_rate": 0.077
+        },
+        "第五班": {
+          "races": 252,
+          "win_rate": 0.091
+        },
+        "第一班": {
+          "races": 24,
+          "win_rate": 0.125
+        },
+        "第三班（條件限制）": {
+          "races": 3,
+          "win_rate": 0.333
+        },
+        "第四班（條件限制）": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "方嘉柏": {
+      "races": 1952,
+      "win_rate": 0.098,
+      "place_rate": 0.283,
+      "courses": {
+        "沙田|1200": {
+          "races": 321,
+          "win_rate": 0.081
+        },
+        "沙田|1000": {
+          "races": 65,
+          "win_rate": 0.062
+        },
+        "沙田|1600": {
+          "races": 126,
+          "win_rate": 0.079
+        },
+        "沙田|1400": {
+          "races": 318,
+          "win_rate": 0.057
+        },
+        "跑馬地|1650": {
+          "races": 278,
+          "win_rate": 0.147
+        },
+        "跑馬地|1200": {
+          "races": 371,
+          "win_rate": 0.124
+        },
+        "跑馬地|1000": {
+          "races": 100,
+          "win_rate": 0.15
+        },
+        "沙田|1650": {
+          "races": 97,
+          "win_rate": 0.124
+        },
+        "沙田|1800": {
+          "races": 71,
+          "win_rate": 0.056
+        },
+        "沙田|None": {
+          "races": 61,
+          "win_rate": 0.066
+        },
+        "跑馬地|1800": {
+          "races": 81,
+          "win_rate": 0.086
+        },
+        "跑馬地|2200": {
+          "races": 21,
+          "win_rate": 0.095
+        },
+        "沙田|2000": {
+          "races": 40,
+          "win_rate": 0.075
+        }
+      },
+      "classes": {
+        "第四班": {
+          "races": 838,
+          "win_rate": 0.106
+        },
+        "第三班": {
+          "races": 610,
+          "win_rate": 0.095
+        },
+        "第五班": {
+          "races": 275,
+          "win_rate": 0.113
+        },
+        "第三班（條件限制）": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "第二班": {
+          "races": 148,
+          "win_rate": 0.061
+        },
+        "第一班": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "第四班（條件限制）": {
+          "races": 7,
+          "win_rate": 0.143
+        }
+      }
+    },
+    "大衛希斯": {
+      "races": 2103,
+      "win_rate": 0.083,
+      "place_rate": 0.255,
+      "courses": {
+        "沙田|1200": {
+          "races": 437,
+          "win_rate": 0.073
+        },
+        "沙田|1000": {
+          "races": 96,
+          "win_rate": 0.062
+        },
+        "沙田|1600": {
+          "races": 143,
+          "win_rate": 0.049
+        },
+        "沙田|None": {
+          "races": 107,
+          "win_rate": 0.178
+        },
+        "沙田|1400": {
+          "races": 363,
+          "win_rate": 0.069
+        },
+        "跑馬地|1650": {
+          "races": 288,
+          "win_rate": 0.087
+        },
+        "跑馬地|1200": {
+          "races": 315,
+          "win_rate": 0.092
+        },
+        "沙田|1800": {
+          "races": 71,
+          "win_rate": 0.099
+        },
+        "沙田|1650": {
+          "races": 90,
+          "win_rate": 0.111
+        },
+        "跑馬地|1800": {
+          "races": 69,
+          "win_rate": 0.116
+        },
+        "跑馬地|2200": {
+          "races": 15,
+          "win_rate": 0.133
+        },
+        "跑馬地|1000": {
+          "races": 68,
+          "win_rate": 0.059
+        },
+        "沙田|2000": {
+          "races": 39,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第四班": {
+          "races": 989,
+          "win_rate": 0.075
+        },
+        "第二班": {
+          "races": 137,
+          "win_rate": 0.08
+        },
+        "第三班": {
+          "races": 628,
+          "win_rate": 0.07
+        },
+        "第三班（條件限制）": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "第五班": {
+          "races": 218,
+          "win_rate": 0.115
+        },
+        "第一班": {
+          "races": 7,
+          "win_rate": 0.143
+        },
+        "第四班（條件限制）": {
+          "races": 10,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "蔡約翰": {
+      "races": 2035,
+      "win_rate": 0.106,
+      "place_rate": 0.325,
+      "courses": {
+        "沙田|1200": {
+          "races": 475,
+          "win_rate": 0.12
+        },
+        "沙田|1600": {
+          "races": 149,
+          "win_rate": 0.087
+        },
+        "沙田|None": {
+          "races": 150,
+          "win_rate": 0.133
+        },
+        "沙田|1000": {
+          "races": 98,
+          "win_rate": 0.112
+        },
+        "沙田|1400": {
+          "races": 352,
+          "win_rate": 0.131
+        },
+        "跑馬地|1650": {
+          "races": 141,
+          "win_rate": 0.071
+        },
+        "跑馬地|1200": {
+          "races": 330,
+          "win_rate": 0.079
+        },
+        "跑馬地|1000": {
+          "races": 80,
+          "win_rate": 0.05
+        },
+        "沙田|1800": {
+          "races": 69,
+          "win_rate": 0.101
+        },
+        "沙田|1650": {
+          "races": 69,
+          "win_rate": 0.116
+        },
+        "沙田|2000": {
+          "races": 50,
+          "win_rate": 0.14
+        },
+        "跑馬地|1800": {
+          "races": 49,
+          "win_rate": 0.102
+        },
+        "跑馬地|2200": {
+          "races": 22,
+          "win_rate": 0.045
+        }
+      },
+      "classes": {
+        "第四班": {
+          "races": 801,
+          "win_rate": 0.095
+        },
+        "第二班": {
+          "races": 200,
+          "win_rate": 0.14
+        },
+        "第三班": {
+          "races": 654,
+          "win_rate": 0.11
+        },
+        "第五班": {
+          "races": 197,
+          "win_rate": 0.091
+        },
+        "第一班": {
+          "races": 20,
+          "win_rate": 0.05
+        },
+        "第三班（條件限制）": {
+          "races": 7,
+          "win_rate": 0.0
+        },
+        "第四班（條件限制）": {
+          "races": 5,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "韋達": {
+      "races": 1694,
+      "win_rate": 0.07,
+      "place_rate": 0.238,
+      "courses": {
+        "沙田|1200": {
+          "races": 315,
+          "win_rate": 0.041
+        },
+        "沙田|1000": {
+          "races": 106,
+          "win_rate": 0.057
+        },
+        "沙田|1600": {
+          "races": 108,
+          "win_rate": 0.037
+        },
+        "沙田|1400": {
+          "races": 271,
+          "win_rate": 0.059
+        },
+        "跑馬地|1650": {
+          "races": 196,
+          "win_rate": 0.066
+        },
+        "跑馬地|1200": {
+          "races": 366,
+          "win_rate": 0.107
+        },
+        "跑馬地|1000": {
+          "races": 129,
+          "win_rate": 0.132
+        },
+        "沙田|1650": {
+          "races": 35,
+          "win_rate": 0.029
+        },
+        "沙田|1800": {
+          "races": 48,
+          "win_rate": 0.062
+        },
+        "沙田|None": {
+          "races": 30,
+          "win_rate": 0.033
+        },
+        "跑馬地|2200": {
+          "races": 16,
+          "win_rate": 0.125
+        },
+        "沙田|2000": {
+          "races": 28,
+          "win_rate": 0.036
+        },
+        "跑馬地|1800": {
+          "races": 46,
+          "win_rate": 0.065
+        }
+      },
+      "classes": {
+        "第四班": {
+          "races": 815,
+          "win_rate": 0.069
+        },
+        "第三班": {
+          "races": 439,
+          "win_rate": 0.062
+        },
+        "第五班": {
+          "races": 320,
+          "win_rate": 0.084
+        },
+        "第三班（條件限制）": {
+          "races": 4,
+          "win_rate": 0.0
+        },
+        "第二班": {
+          "races": 76,
+          "win_rate": 0.105
+        },
+        "第一班": {
+          "races": 3,
+          "win_rate": 0.0
+        },
+        "第四班（條件限制）": {
+          "races": 7,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "羅富全": {
+      "races": 1908,
+      "win_rate": 0.083,
+      "place_rate": 0.249,
+      "courses": {
+        "沙田|1600": {
+          "races": 149,
+          "win_rate": 0.067
+        },
+        "沙田|1200": {
+          "races": 425,
+          "win_rate": 0.085
+        },
+        "沙田|None": {
+          "races": 133,
+          "win_rate": 0.053
+        },
+        "沙田|1000": {
+          "races": 87,
+          "win_rate": 0.092
+        },
+        "沙田|1400": {
+          "races": 305,
+          "win_rate": 0.102
+        },
+        "跑馬地|1200": {
+          "races": 300,
+          "win_rate": 0.083
+        },
+        "跑馬地|1650": {
+          "races": 190,
+          "win_rate": 0.068
+        },
+        "沙田|1650": {
+          "races": 86,
+          "win_rate": 0.151
+        },
+        "沙田|1800": {
+          "races": 55,
+          "win_rate": 0.055
+        },
+        "跑馬地|1000": {
+          "races": 90,
+          "win_rate": 0.056
+        },
+        "跑馬地|None": {
+          "races": 9,
+          "win_rate": 0.222
+        },
+        "沙田|2000": {
+          "races": 31,
+          "win_rate": 0.032
+        },
+        "跑馬地|1800": {
+          "races": 45,
+          "win_rate": 0.089
+        },
+        "跑馬地|2200": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第四班": {
+          "races": 795,
+          "win_rate": 0.079
+        },
+        "第二班": {
+          "races": 206,
+          "win_rate": 0.102
+        },
+        "第三班": {
+          "races": 618,
+          "win_rate": 0.083
+        },
+        "第一班": {
+          "races": 26,
+          "win_rate": 0.115
+        },
+        "第三班（條件限制）": {
+          "races": 6,
+          "win_rate": 0.167
+        },
+        "第五班": {
+          "races": 110,
+          "win_rate": 0.073
+        },
+        "第四班（條件限制）": {
+          "races": 5,
+          "win_rate": 0.4
+        }
+      }
+    },
+    "何良": {
+      "races": 176,
+      "win_rate": 0.04,
+      "place_rate": 0.17,
+      "courses": {
+        "沙田|1400": {
+          "races": 27,
+          "win_rate": 0.0
+        },
+        "跑馬地|1650": {
+          "races": 27,
+          "win_rate": 0.074
+        },
+        "跑馬地|1200": {
+          "races": 38,
+          "win_rate": 0.053
+        },
+        "跑馬地|1000": {
+          "races": 11,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "沙田|1200": {
+          "races": 36,
+          "win_rate": 0.028
+        },
+        "跑馬地|1800": {
+          "races": 3,
+          "win_rate": 0.333
+        },
+        "沙田|1000": {
+          "races": 9,
+          "win_rate": 0.0
+        },
+        "沙田|1800": {
+          "races": 4,
+          "win_rate": 0.25
+        },
+        "沙田|1600": {
+          "races": 9,
+          "win_rate": 0.0
+        },
+        "跑馬地|2200": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第三班": {
+          "races": 32,
+          "win_rate": 0.062
+        },
+        "第四班": {
+          "races": 91,
+          "win_rate": 0.022
+        },
+        "第五班": {
+          "races": 42,
+          "win_rate": 0.071
+        },
+        "第二班": {
+          "races": 8,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "安田隆行": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.0,
+      "courses": {
+        "沙田|None": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      },
+      "classes": null
+    },
+    "中內田充正": {
+      "races": 5,
+      "win_rate": 0.0,
+      "place_rate": 0.6,
+      "courses": {
+        "沙田|None": {
+          "races": 5,
+          "win_rate": 0.0
+        }
+      },
+      "classes": null
+    },
+    "廖康銘": {
+      "races": 1323,
+      "win_rate": 0.102,
+      "place_rate": 0.275,
+      "courses": {
+        "跑馬地|1200": {
+          "races": 256,
+          "win_rate": 0.113
+        },
+        "沙田|1400": {
+          "races": 196,
+          "win_rate": 0.082
+        },
+        "沙田|1200": {
+          "races": 325,
+          "win_rate": 0.092
+        },
+        "沙田|1650": {
+          "races": 57,
+          "win_rate": 0.193
+        },
+        "沙田|1000": {
+          "races": 51,
+          "win_rate": 0.039
+        },
+        "跑馬地|1650": {
+          "races": 155,
+          "win_rate": 0.116
+        },
+        "沙田|None": {
+          "races": 36,
+          "win_rate": 0.167
+        },
+        "跑馬地|1000": {
+          "races": 69,
+          "win_rate": 0.058
+        },
+        "沙田|1600": {
+          "races": 85,
+          "win_rate": 0.094
+        },
+        "沙田|1800": {
+          "races": 24,
+          "win_rate": 0.042
+        },
+        "跑馬地|1800": {
+          "races": 31,
+          "win_rate": 0.065
+        },
+        "沙田|2000": {
+          "races": 26,
+          "win_rate": 0.269
+        },
+        "跑馬地|2200": {
+          "races": 11,
+          "win_rate": 0.091
+        }
+      },
+      "classes": {
+        "第三班": {
+          "races": 405,
+          "win_rate": 0.096
+        },
+        "第五班": {
+          "races": 137,
+          "win_rate": 0.146
+        },
+        "第四班": {
+          "races": 644,
+          "win_rate": 0.092
+        },
+        "第四班（條件限制）": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "第二班": {
+          "races": 89,
+          "win_rate": 0.112
+        },
+        "第三班（條件限制）": {
+          "races": 5,
+          "win_rate": 0.2
+        }
+      }
+    },
+    "巫偉傑": {
+      "races": 1278,
+      "win_rate": 0.082,
+      "place_rate": 0.247,
+      "courses": {
+        "沙田|1400": {
+          "races": 259,
+          "win_rate": 0.069
+        },
+        "跑馬地|1650": {
+          "races": 167,
+          "win_rate": 0.102
+        },
+        "跑馬地|1200": {
+          "races": 251,
+          "win_rate": 0.096
+        },
+        "沙田|1200": {
+          "races": 267,
+          "win_rate": 0.082
+        },
+        "沙田|1600": {
+          "races": 87,
+          "win_rate": 0.057
+        },
+        "沙田|1650": {
+          "races": 26,
+          "win_rate": 0.0
+        },
+        "跑馬地|1800": {
+          "races": 30,
+          "win_rate": 0.033
+        },
+        "跑馬地|1000": {
+          "races": 54,
+          "win_rate": 0.148
+        },
+        "沙田|1000": {
+          "races": 56,
+          "win_rate": 0.125
+        },
+        "沙田|2000": {
+          "races": 9,
+          "win_rate": 0.111
+        },
+        "沙田|1800": {
+          "races": 22,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 44,
+          "win_rate": 0.023
+        },
+        "跑馬地|2200": {
+          "races": 5,
+          "win_rate": 0.2
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 203,
+          "win_rate": 0.079
+        },
+        "第四班": {
+          "races": 643,
+          "win_rate": 0.084
+        },
+        "第三班": {
+          "races": 339,
+          "win_rate": 0.083
+        },
+        "第二班": {
+          "races": 37,
+          "win_rate": 0.135
+        },
+        "第四班（條件限制）": {
+          "races": 5,
+          "win_rate": 0.2
+        },
+        "第三班（條件限制）": {
+          "races": 4,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "費伯華": {
+      "races": 4,
+      "win_rate": 0.5,
+      "place_rate": 0.75,
+      "courses": {
+        "沙田|None": {
+          "races": 4,
+          "win_rate": 0.5
+        }
+      },
+      "classes": null
+    },
+    "池江泰壽": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.75,
+      "courses": {
+        "沙田|None": {
+          "races": 4,
+          "win_rate": 0.0
+        }
+      },
+      "classes": null
+    },
+    "岳伯仁": {
+      "races": 6,
+      "win_rate": 0.0,
+      "place_rate": 0.333,
+      "courses": {
+        "沙田|None": {
+          "races": 6,
+          "win_rate": 0.0
+        }
+      },
+      "classes": null
+    },
+    "田中博康": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0,
+      "courses": {
+        "沙田|None": {
+          "races": 4,
+          "win_rate": 0.0
+        }
+      },
+      "classes": null
+    },
+    "堀宣行": {
+      "races": 6,
+      "win_rate": 0.167,
+      "place_rate": 0.667,
+      "courses": {
+        "沙田|None": {
+          "races": 6,
+          "win_rate": 0.167
+        }
+      },
+      "classes": null
+    },
+    "杉山晴紀": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.0,
+      "courses": {
+        "沙田|None": {
+          "races": 4,
+          "win_rate": 0.0
+        }
+      },
+      "classes": null
+    },
+    "游達榮": {
+      "races": 792,
+      "win_rate": 0.082,
+      "place_rate": 0.236,
+      "courses": {
+        "沙田|1400": {
+          "races": 160,
+          "win_rate": 0.087
+        },
+        "沙田|1650": {
+          "races": 50,
+          "win_rate": 0.1
+        },
+        "跑馬地|1000": {
+          "races": 22,
+          "win_rate": 0.045
+        },
+        "跑馬地|1650": {
+          "races": 137,
+          "win_rate": 0.117
+        },
+        "跑馬地|1200": {
+          "races": 102,
+          "win_rate": 0.098
+        },
+        "沙田|1600": {
+          "races": 70,
+          "win_rate": 0.043
+        },
+        "跑馬地|1800": {
+          "races": 27,
+          "win_rate": 0.148
+        },
+        "沙田|1200": {
+          "races": 132,
+          "win_rate": 0.061
+        },
+        "沙田|2000": {
+          "races": 19,
+          "win_rate": 0.053
+        },
+        "跑馬地|2200": {
+          "races": 5,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 21,
+          "win_rate": 0.048
+        },
+        "沙田|1800": {
+          "races": 35,
+          "win_rate": 0.0
+        },
+        "沙田|1000": {
+          "races": 12,
+          "win_rate": 0.167
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 100,
+          "win_rate": 0.15
+        },
+        "第四班": {
+          "races": 384,
+          "win_rate": 0.068
+        },
+        "第二班": {
+          "races": 32,
+          "win_rate": 0.125
+        },
+        "第三班": {
+          "races": 250,
+          "win_rate": 0.072
+        },
+        "第三班（條件限制）": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    },
+    "葛威法": {
+      "races": 3,
+      "win_rate": 0.0,
+      "place_rate": 0.667,
+      "courses": {
+        "沙田|None": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      },
+      "classes": null
+    },
+    "桂福特": {
+      "races": 392,
+      "win_rate": 0.087,
+      "place_rate": 0.268,
+      "courses": {
+        "沙田|1200": {
+          "races": 112,
+          "win_rate": 0.134
+        },
+        "沙田|1400": {
+          "races": 95,
+          "win_rate": 0.074
+        },
+        "跑馬地|1650": {
+          "races": 19,
+          "win_rate": 0.053
+        },
+        "沙田|1600": {
+          "races": 33,
+          "win_rate": 0.061
+        },
+        "跑馬地|1000": {
+          "races": 8,
+          "win_rate": 0.125
+        },
+        "跑馬地|1800": {
+          "races": 13,
+          "win_rate": 0.154
+        },
+        "跑馬地|1200": {
+          "races": 53,
+          "win_rate": 0.038
+        },
+        "沙田|1000": {
+          "races": 16,
+          "win_rate": 0.0
+        },
+        "沙田|None": {
+          "races": 7,
+          "win_rate": 0.286
+        },
+        "沙田|1800": {
+          "races": 15,
+          "win_rate": 0.067
+        },
+        "沙田|2000": {
+          "races": 6,
+          "win_rate": 0.0
+        },
+        "沙田|1650": {
+          "races": 11,
+          "win_rate": 0.091
+        },
+        "跑馬地|2200": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      },
+      "classes": {
+        "第五班": {
+          "races": 97,
+          "win_rate": 0.144
+        },
+        "第二班": {
+          "races": 20,
+          "win_rate": 0.05
+        },
+        "第四班": {
+          "races": 176,
+          "win_rate": 0.062
+        },
+        "第三班": {
+          "races": 88,
+          "win_rate": 0.068
+        }
+      }
+    },
+    "甘敏斯": {
+      "races": 4,
+      "win_rate": 0.0,
+      "place_rate": 0.25,
+      "courses": null,
+      "classes": {
+        "第四班": {
+          "races": 3,
+          "win_rate": 0.0
+        }
+      }
+    }
+  }
+}

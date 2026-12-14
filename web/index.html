@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>香港赛马分析智能体</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>香港赛马分析智能体</h1>
+        <p>按赛事底、马匹条件、步速形势、骑师马房、赔率值博生成赛前判断。</p>
+      </div>
+      <div class="status" id="status">准备就绪</div>
+    </header>
+
+    <main class="workspace">
+      <section class="panel input-panel" aria-label="赛事抓取与资料">
+        <div class="panel-head">
+          <div>
+            <h2>抓取赛事</h2>
+            <p>从 HKJC 官方 Race Card 抓取排位资料，再补赔率与复盘资料。</p>
+          </div>
+          <div class="actions">
+            <button id="refreshAll" type="button" class="primary">刷新全部</button>
+            <button id="refreshCurrent" type="button">刷新最新资料</button>
+            <button id="analyze" type="button">一键分析当前场</button>
+          </div>
+        </div>
+
+        <section class="race-selector" aria-label="最新赛事">
+          <div class="race-selector-head">
+            <div>
+              <h3 id="raceListTitle">最近赛事</h3>
+              <p id="raceListSubtitle">打开系统自动更新 HKJC 最新排位场次</p>
+            </div>
+            <div class="race-selector-controls">
+              <select id="raceMeetingSelect" aria-label="选择赛日"></select>
+              <span id="raceListStatus">正在读取</span>
+            </div>
+          </div>
+          <div class="cache-status" id="cacheStatus">正在检查缓存状态。</div>
+          <div class="race-list" id="raceList">正在读取 HKJC 最新赛事。</div>
+        </section>
+
+        <details class="manual-selector">
+          <summary>备用手动选场</summary>
+          <div class="fetch-form">
+            <label>
+              日期
+              <input id="raceDate" type="date" value="2026-06-03">
+            </label>
+            <label>
+              马场
+              <select id="course">
+                <option value="HV">跑马地</option>
+                <option value="ST">沙田</option>
+              </select>
+            </label>
+            <label>
+              场次
+              <input id="raceNo" type="number" min="1" max="12" value="1">
+            </label>
+          </div>
+        </details>
+
+        <div class="race-strip" id="raceStrip">尚未抓取官方赛事。</div>
+
+        <section class="manual-odds" aria-label="手动赔率">
+          <div>
+            <h3>手动赔率</h3>
+            <p>HKJC 赔率接口受限时，可临场粘贴赔率。每行：马号 独赢 位置。</p>
+          </div>
+          <textarea id="oddsInput" spellcheck="false" placeholder="例：&#10;1 5.2 1.8&#10;2 12 3.1&#10;3 2.8 1.3"></textarea>
+          <div class="actions">
+            <button id="applyOdds" type="button">套用赔率</button>
+            <button id="fetchOdds" type="button">抓赔率</button>
+            <button id="clearOdds" type="button">清空赔率</button>
+          </div>
+        </section>
+
+        <details class="raw-data">
+          <summary>原始结构化资料</summary>
+          <textarea id="jsonInput" spellcheck="false" aria-label="赛事 JSON"></textarea>
+        </details>
+
+        <details class="history-panel" aria-label="历史预测">
+          <summary class="history-head">
+            <h3>历史预测</h3>
+            <span>点击展开</span>
+          </summary>
+          <button id="refreshHistory" type="button">刷新历史</button>
+          <div class="history-list" id="historyList">暂无历史预测。</div>
+        </details>
+
+        <div class="hint" id="inputHint">当前会自动抓官方 Race Card。赔率可自动尝试，失败时用手动赔率补齐。</div>
+      </section>
+
+      <section class="panel output-panel" aria-label="分析结果">
+        <div class="panel-head">
+          <div>
+            <h2>分析工作台</h2>
+            <p>赛前报告、复盘学习和训练样本分区查看。</p>
+          </div>
+          <div class="actions">
+            <button id="copyReport" type="button">复制报告</button>
+            <button id="savePrediction" type="button">保存预测</button>
+          </div>
+        </div>
+
+        <nav class="tabs" aria-label="工作台分区">
+          <button class="tab-button active" type="button" data-tab="analysis">赛前分析</button>
+          <button class="tab-button" type="button" data-tab="learning">复盘学习</button>
+          <button class="tab-button" type="button" data-tab="samples">训练样本</button>
+        </nav>
+
+        <section class="tab-panel active" data-tab-panel="analysis">
+          <div class="summary-grid" id="summaryGrid"></div>
+          <pre id="report" class="report">等待生成分析。</pre>
+          <section class="chat-panel" aria-label="赛马分析聊天助手">
+            <div class="chat-head">
+              <h3>分析副驾驶</h3>
+              <div class="chat-prompts">
+                <button type="button" data-chat-prompt="解释首选">解释首选</button>
+                <button type="button" data-chat-prompt="直接给前四名排序和理由。">前四排序</button>
+                <button type="button" data-chat-prompt="赔率怎么看？">赔率怎么看</button>
+                <button type="button" data-chat-prompt="这场怎么投注？给保守和平衡方案。">投注方案</button>
+                <button type="button" data-chat-prompt="有什么冷门需要防守？">冷门防守</button>
+                <button type="button" data-chat-prompt="哪些热门不宜高追？">防热门</button>
+              </div>
+            </div>
+            <div class="chat-log" id="chatLog">先完成一场分析，然后可以问赔率、首选、投注组合或复盘问题。</div>
+            <form class="chat-form" id="chatForm">
+              <input id="chatInput" type="text" autocomplete="off" placeholder="问：这场位置Q怎么配？">
+              <button type="submit">发送</button>
+            </form>
+          </section>
+        </section>
+
+        <section class="tab-panel" data-tab-panel="learning">
+          <section class="stats-panel" aria-label="复盘统计">
+            <div class="stats-head">
+              <h3>复盘统计</h3>
+              <button id="refreshStats" type="button">刷新统计</button>
+            </div>
+            <div class="stats-grid" id="statsGrid">
+              <article><strong>0</strong><span>已复盘</span></article>
+              <article><strong>0%</strong><span>首选胜率</span></article>
+              <article><strong>0%</strong><span>首选入位率</span></article>
+              <article><strong>0</strong><span>前四平均命中</span></article>
+            </div>
+          </section>
+
+          <section class="reviews-panel" aria-label="复盘列表">
+            <div class="reviews-head">
+              <h3>复盘列表</h3>
+              <div class="actions">
+                <button id="autoReview" type="button">自动复盘</button>
+                <button id="refreshReviews" type="button">刷新复盘</button>
+              </div>
+            </div>
+            <div class="reviews-list" id="reviewsList">暂无复盘记录。</div>
+          </section>
+
+          <section class="patterns-panel" aria-label="差距规律">
+            <div class="patterns-head">
+              <h3>差距规律</h3>
+              <button id="refreshPatterns" type="button">刷新规律</button>
+            </div>
+            <div class="patterns-list" id="patternsList">暂无差距规律。</div>
+          </section>
+
+          <section class="tuning-panel" aria-label="调参建议">
+            <div class="tuning-head">
+              <h3>调参建议</h3>
+              <button id="refreshTuning" type="button">刷新建议</button>
+            </div>
+            <div class="tuning-list" id="tuningList">暂无调参建议。</div>
+          </section>
+        </section>
+
+        <section class="tab-panel" data-tab-panel="samples">
+          <section class="samples-panel" aria-label="训练样本">
+            <div class="samples-head">
+              <h3>训练样本</h3>
+              <div class="actions">
+                <button id="refreshSamples" type="button">刷新样本</button>
+                <button id="downloadSamples" type="button">下载 CSV</button>
+              </div>
+            </div>
+            <div class="samples-grid" id="samplesGrid">
+              <article><strong>0</strong><span>样本行</span></article>
+              <article><strong>0</strong><span>胜出样本</span></article>
+              <article><strong>0</strong><span>前四样本</span></article>
+              <article><strong>0%</strong><span>前四占比</span></article>
+            </div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

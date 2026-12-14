@@ -1,0 +1,139 @@
+{
+  "source": "18 races from data/reviews/",
+  "draw_stats": {
+    "沙田|草地|1400": {
+      "1": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 0.5
+      },
+      "2": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "3": {
+        "races": 8,
+        "win_rate": 0.5,
+        "place_rate": 0.5
+      },
+      "4": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 0.5
+      },
+      "5": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 1.0
+      },
+      "6": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "7": {
+        "races": 8,
+        "win_rate": 0.5,
+        "place_rate": 0.5
+      },
+      "8": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "9": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "10": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "11": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "12": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "13": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "14": {
+        "races": 8,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      }
+    },
+    "沙田|全天候泥地|1800": {
+      "1": {
+        "races": 5,
+        "win_rate": 1.0,
+        "place_rate": 1.0
+      },
+      "3": {
+        "races": 5,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "4": {
+        "races": 5,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "5": {
+        "races": 5,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "7": {
+        "races": 5,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "8": {
+        "races": 5,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "9": {
+        "races": 5,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "10": {
+        "races": 5,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "11": {
+        "races": 5,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      },
+      "12": {
+        "races": 5,
+        "win_rate": 0.0,
+        "place_rate": 0.0
+      }
+    }
+  },
+  "favorite_stats": {
+    "第五班": {
+      "races": 11,
+      "fav_win_rate": 0.545
+    },
+    "第三班": {
+      "races": 7,
+      "fav_win_rate": 0.571
+    }
+  }
+}
